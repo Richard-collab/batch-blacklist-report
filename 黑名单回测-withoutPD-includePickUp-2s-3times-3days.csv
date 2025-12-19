@@ -1,0 +1,2306 @@
+dt,account,province,group,total_outbound_count,black_outbound_count,total_pickup_count,black_pickup_count,total_pay_count,black_pay_count,total_complain_count,black_complain_count
+2025-12-04,jixianghua888,吉林,short_call_duration 2s-3times-3days,7368,7368,93,93,1,1,0,0
+2025-12-04,haofenqi888,湖南,short_call_duration 2s-3times-3days,53184,53184,474,474,0,0,0,0
+2025-12-04,miduoduo888,广西,未触发黑名单部分,111581,0,10027,0,7,0,1,0
+2025-12-04,baotai27,云南,short_call_duration 2s-3times-3days,35643,35643,2282,2282,13,13,0,0
+2025-12-04,jiuwuhua888,福建,未触发黑名单部分,22223,0,1619,0,4,0,1,0
+2025-12-04,xinyongfei666,黑龙江,short_call_duration 2s-3times-3days,1680,1680,30,30,0,0,0,0
+2025-12-04,shuxunda01,上海,未触发黑名单部分,1516,0,196,0,0,0,0,0
+2025-12-04,meixin888,广西,short_call_duration 2s-3times-3days,107783,107783,2004,2004,5,5,1,1
+2025-12-04,zhongandai999,四川,short_call_duration 2s-3times-3days,131740,131740,4483,4483,0,0,1,1
+2025-12-04,jirong666,江苏,未触发黑名单部分,26048,0,2794,0,2,0,0,0
+2025-12-04,jirong666,山西,short_call_duration 2s-3times-3days,21188,21188,472,472,0,0,0,0
+2025-12-04,haihua888,湖北,未触发黑名单部分,8,0,0,0,0,0,0,0
+2025-12-04,weiqianbao555,云南,未触发黑名单部分,127557,0,11554,0,6,0,2,0
+2025-12-04,huirong888,陕西,short_call_duration 2s-3times-3days,10015,10015,93,93,0,0,0,0
+2025-12-04,xiaohuifu888,吉林,short_call_duration 2s-3times-3days,1266,1266,34,34,0,0,0,0
+2025-12-04,jirong666,天津,short_call_duration 2s-3times-3days,13194,13194,238,238,0,0,0,0
+2025-12-04,meixin888,重庆,未触发黑名单部分,9479,0,1513,0,0,0,0,0
+2025-12-04,baotai04,重庆,未触发黑名单部分,10237,0,1194,0,2,0,0,0
+2025-12-04,yunshenghua888,甘肃,short_call_duration 2s-3times-3days,7,7,0,0,0,0,0,0
+2025-12-04,yuedaibao999,湖北,未触发黑名单部分,71983,0,6028,0,3,0,1,0
+2025-12-04,zhongandai666,河北,未触发黑名单部分,1851,0,258,0,0,0,0,0
+2025-12-04,yuanxiaohua888,陕西,short_call_duration 2s-3times-3days,12633,12633,228,228,3,3,0,0
+2025-12-04,huirong888,贵州,未触发黑名单部分,4587,0,427,0,0,0,0,0
+2025-12-04,langshun20,湖北,short_call_duration 2s-3times-3days,9838,9838,126,126,0,0,0,0
+2025-12-04,xiaohuifu666,辽宁,未触发黑名单部分,1950,0,212,0,0,0,0,0
+2025-12-04,miduoduo888,河北,short_call_duration 2s-3times-3days,130398,130398,2088,2088,0,0,0,0
+2025-12-04,meixin888,江西,未触发黑名单部分,21291,0,2762,0,3,0,0,0
+2025-12-04,yunshenghua888,辽宁,未触发黑名单部分,3144,0,338,0,0,0,0,0
+2025-12-04,miduoduo888,青海,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,langshun16,山东,short_call_duration 2s-3times-3days,10319,10319,122,122,1,1,0,0
+2025-12-04,YSH,天津,未触发黑名单部分,10075,0,2183,0,0,0,0,0
+2025-12-04,kaishi01,海南,未触发黑名单部分,1,0,1,0,0,0,0,0
+2025-12-04,taoyirong666,山东,short_call_duration 2s-3times-3days,30908,30908,349,349,3,3,0,0
+2025-12-04,weiqianbao333,甘肃,未触发黑名单部分,7258,0,572,0,0,0,0,0
+2025-12-04,weiqianbao661,甘肃,未触发黑名单部分,5730,0,538,0,0,0,0,0
+2025-12-04,baotai52,江西,short_call_duration 2s-3times-3days,471,471,23,23,0,0,0,0
+2025-12-04,langshun06,湖南,未触发黑名单部分,36343,0,2686,0,4,0,0,0
+2025-12-04,jixianghua888,陕西,short_call_duration 2s-3times-3days,15715,15715,153,153,1,1,0,0
+2025-12-04,cuncunhua888,广东,未触发黑名单部分,8829,0,1372,0,1,0,0,0
+2025-12-04,langshun08,河北,short_call_duration 2s-3times-3days,13009,13009,356,356,0,0,0,0
+2025-12-04,mayiprd01,云南,未触发黑名单部分,36340,0,1659,0,3,0,0,0
+2025-12-04,xiaohuifu888,浙江,short_call_duration 2s-3times-3days,6132,6132,281,281,0,0,0,0
+2025-12-04,zhongandai999,贵州,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,langshun08,吉林,short_call_duration 2s-3times-3days,3512,3512,85,85,0,0,0,0
+2025-12-04,taoyirong999,海南,未触发黑名单部分,9446,0,513,0,1,0,0,0
+2025-12-04,haofenqi888,陕西,short_call_duration 2s-3times-3days,41241,41241,300,300,1,1,0,0
+2025-12-04,weiqianbao555,湖南,short_call_duration 2s-3times-3days,204107,204107,3999,3999,7,7,0,0
+2025-12-04,haozhouzhuan888,湖北,未触发黑名单部分,99097,0,2371,0,3,0,1,0
+2025-12-04,baotai52,陕西,short_call_duration 2s-3times-3days,488,488,17,17,0,0,0,0
+2025-12-04,huirong888,湖南,short_call_duration 2s-3times-3days,15722,15722,177,177,1,1,1,1
+2025-12-04,meixin888,浙江,未触发黑名单部分,22967,0,4140,0,8,0,0,0
+2025-12-04,baotai10,天津,short_call_duration 2s-3times-3days,6754,6754,128,128,0,0,0,0
+2025-12-04,haihua888,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,anying888,天津,未触发黑名单部分,61,0,5,0,0,0,0,0
+2025-12-04,yuedaibao666,河南,short_call_duration 2s-3times-3days,63625,63625,1418,1418,5,5,1,1
+2025-12-04,zhongandai666,安徽,short_call_duration 2s-3times-3days,3023,3023,97,97,0,0,0,0
+2025-12-04,miduoduo888,河南,未触发黑名单部分,63982,0,5651,0,9,0,0,0
+2025-12-04,yuanxiaohua888,湖北,short_call_duration 2s-3times-3days,13182,13182,199,199,3,3,0,0
+2025-12-04,langshun17,湖南,未触发黑名单部分,2425,0,137,0,0,0,0,0
+2025-12-04,weiqianbao888,山东,未触发黑名单部分,17915,0,2334,0,0,0,0,0
+2025-12-04,cuncunhua888,湖南,未触发黑名单部分,3241,0,566,0,2,0,0,0
+2025-12-04,miduoduo888,宁夏,short_call_duration 2s-3times-3days,12950,12950,365,365,0,0,0,0
+2025-12-04,fenqile888,宁夏,short_call_duration 2s-3times-3days,304,304,3,3,0,0,0,0
+2025-12-04,langshun20,黑龙江,short_call_duration 2s-3times-3days,11,11,0,0,0,0,0,0
+2025-12-04,weiqianbao661,江西,short_call_duration 2s-3times-3days,23689,23689,359,359,3,3,0,0
+2025-12-04,weiqianbao555,宁夏,未触发黑名单部分,11814,0,1026,0,0,0,0,0
+2025-12-04,langshun16,辽宁,short_call_duration 2s-3times-3days,4746,4746,69,69,0,0,0,0
+2025-12-04,mayiprd01,湖南,short_call_duration 2s-3times-3days,4343,4343,105,105,2,2,0,0
+2025-12-04,weiqianbao888,青海,未触发黑名单部分,6346,0,721,0,0,0,0,0
+2025-12-04,baotaitest01,江苏,未触发黑名单部分,131,0,122,0,0,0,0,0
+2025-12-04,fenqile888,河南,未触发黑名单部分,5811,0,596,0,1,0,0,0
+2025-12-04,baotai04,四川,short_call_duration 2s-3times-3days,2321,2321,127,127,0,0,0,0
+2025-12-04,kaishi01,内蒙古,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,meixin888,安徽,short_call_duration 2s-3times-3days,40700,40700,800,800,1,1,0,0
+2025-12-04,yuedaibao666,江西,未触发黑名单部分,13349,0,1245,0,4,0,0,0
+2025-12-04,meixin888,上海,未触发黑名单部分,5285,0,760,0,0,0,0,0
+2025-12-04,mayiprd01,广西,short_call_duration 2s-3times-3days,3382,3382,82,82,1,1,0,0
+2025-12-04,yuedaibao666,浙江,short_call_duration 2s-3times-3days,51289,51289,1947,1947,4,4,0,0
+2025-12-04,baotai27,四川,short_call_duration 2s-3times-3days,33503,33503,1312,1312,12,12,0,0
+2025-12-04,weiqianbao888,云南,short_call_duration 2s-3times-3days,45556,45556,687,687,7,7,0,0
+2025-12-04,jixianghua888,浙江,short_call_duration 2s-3times-3days,18669,18669,360,360,2,2,0,0
+2025-12-04,haofenqi888,山东,short_call_duration 2s-3times-3days,101043,101043,872,872,2,2,0,0
+2025-12-04,mayiprd01,青海,未触发黑名单部分,2827,0,232,0,1,0,0,0
+2025-12-04,youqian888,上海,未触发黑名单部分,7695,0,502,0,0,0,0,0
+2025-12-04,xinyongfei666,辽宁,short_call_duration 2s-3times-3days,3016,3016,89,89,0,0,0,0
+2025-12-04,fenqile888,青海,short_call_duration 2s-3times-3days,255,255,4,4,0,0,0,0
+2025-12-04,shuxunda01,云南,short_call_duration 2s-3times-3days,5533,5533,166,166,0,0,0,0
+2025-12-04,mayiprd01,重庆,未触发黑名单部分,16440,0,1014,0,6,0,0,0
+2025-12-04,yuedaibao999,福建,未触发黑名单部分,60474,0,5089,0,2,0,0,0
+2025-12-04,youqian888,安徽,short_call_duration 2s-3times-3days,1183,1183,9,9,0,0,0,0
+2025-12-04,xiaohuifu888,河北,未触发黑名单部分,10487,0,600,0,0,0,0,0
+2025-12-04,langshun06,江西,未触发黑名单部分,5319,0,336,0,1,0,0,0
+2025-12-04,baotai04,辽宁,未触发黑名单部分,9734,0,740,0,8,0,0,0
+2025-12-04,weiqianbao661,吉林,未触发黑名单部分,3737,0,352,0,1,0,0,0
+2025-12-04,baotai10,海南,未触发黑名单部分,7521,0,762,0,0,0,0,0
+2025-12-04,huirong888,吉林,short_call_duration 2s-3times-3days,4676,4676,54,54,0,0,0,0
+2025-12-04,weiqianbao661,云南,short_call_duration 2s-3times-3days,34527,34527,435,435,1,1,0,0
+2025-12-04,anying888,河南,未触发黑名单部分,8908,0,1213,0,1,0,0,0
+2025-12-04,paipaidai661,甘肃,未触发黑名单部分,887,0,88,0,0,0,0,0
+2025-12-04,haihua888,山西,未触发黑名单部分,1185,0,186,0,0,0,0,0
+2025-12-04,anying888,重庆,short_call_duration 2s-3times-3days,42,42,0,0,0,0,0,0
+2025-12-04,huirong888,甘肃,short_call_duration 2s-3times-3days,5773,5773,69,69,0,0,0,0
+2025-12-04,meixin888,重庆,short_call_duration 2s-3times-3days,26292,26292,430,430,4,4,1,1
+2025-12-04,xiaohuifu888,河南,short_call_duration 2s-3times-3days,6185,6185,123,123,0,0,0,0
+2025-12-04,youqian888,湖北,short_call_duration 2s-3times-3days,1233,1233,12,12,0,0,0,0
+2025-12-04,langshun17,河北,short_call_duration 2s-3times-3days,1189,1189,20,20,0,0,0,0
+2025-12-04,huirong888,宁夏,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,miduoduo888,天津,未触发黑名单部分,5079,0,867,0,0,0,0,0
+2025-12-04,taoyirong999,安徽,未触发黑名单部分,14389,0,1069,0,0,0,0,0
+2025-12-04,langshun06,宁夏,未触发黑名单部分,7231,0,651,0,1,0,0,0
+2025-12-04,langshun06,甘肃,未触发黑名单部分,15814,0,1452,0,0,0,0,0
+2025-12-04,yuanxiaohua888,天津,short_call_duration 2s-3times-3days,1834,1834,25,25,0,0,0,0
+2025-12-04,xiaohuifu888,湖南,short_call_duration 2s-3times-3days,4217,4217,117,117,0,0,0,0
+2025-12-04,baotai27,江西,未触发黑名单部分,349620,0,27682,0,231,0,1,0
+2025-12-04,langshun06,广西,short_call_duration 2s-3times-3days,22468,22468,329,329,1,1,0,0
+2025-12-04,zhongandai666,吉林,未触发黑名单部分,511,0,55,0,1,0,0,0
+2025-12-04,yunshenghua888,广东,short_call_duration 2s-3times-3days,158,158,0,0,0,0,0,0
+2025-12-04,xiaohuifu666,黑龙江,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,baotai52,湖北,short_call_duration 2s-3times-3days,562,562,17,17,0,0,0,0
+2025-12-04,baotai27,宁夏,未触发黑名单部分,37808,0,3144,0,15,0,0,0
+2025-12-04,cuncunhua888,海南,未触发黑名单部分,1198,0,163,0,0,0,0,0
+2025-12-04,haihua888,贵州,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,shuxunda01,浙江,short_call_duration 2s-3times-3days,7022,7022,376,376,1,1,0,0
+2025-12-04,shuxunda01,湖北,未触发黑名单部分,2883,0,358,0,0,0,0,0
+2025-12-04,meixin888,吉林,未触发黑名单部分,6610,0,912,0,0,0,0,0
+2025-12-04,cuncunhua888,重庆,未触发黑名单部分,1256,0,245,0,0,0,0,0
+2025-12-04,baotai52,安徽,未触发黑名单部分,1332,0,252,0,0,0,0,0
+2025-12-04,youqian888,重庆,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,yunshenghua888,广西,short_call_duration 2s-3times-3days,8,8,0,0,0,0,0,0
+2025-12-04,weiqianbao888,浙江,short_call_duration 2s-3times-3days,41063,41063,760,760,5,5,0,0
+2025-12-04,jixianghua888,湖南,未触发黑名单部分,9074,0,1093,0,1,0,0,0
+2025-12-04,yunshenghua888,福建,short_call_duration 2s-3times-3days,23,23,1,1,0,0,0,0
+2025-12-04,weiqianbao555,江西,未触发黑名单部分,60950,0,5571,0,3,0,0,0
+2025-12-04,shuxunda01,重庆,short_call_duration 2s-3times-3days,1959,1959,70,70,0,0,0,0
+2025-12-04,cuncunhua888,辽宁,short_call_duration 2s-3times-3days,1503,1503,28,28,1,1,0,0
+2025-12-04,langshun08,天津,未触发黑名单部分,1672,0,152,0,0,0,0,0
+2025-12-04,baotai10,辽宁,未触发黑名单部分,27403,0,3181,0,0,0,0,0
+2025-12-04,YSH,甘肃,未触发黑名单部分,5,0,0,0,0,0,0,0
+2025-12-04,haihua888,吉林,未触发黑名单部分,4,0,0,0,0,0,0,0
+2025-12-04,jirong666,黑龙江,short_call_duration 2s-3times-3days,23063,23063,559,559,0,0,0,0
+2025-12-04,weiqianbao555,贵州,short_call_duration 2s-3times-3days,162802,162802,3040,3040,1,1,0,0
+2025-12-04,weiqianbao555,陕西,short_call_duration 2s-3times-3days,162587,162587,2509,2509,6,6,0,0
+2025-12-04,paipaidai661,四川,short_call_duration 2s-3times-3days,2318,2318,71,71,0,0,0,0
+2025-12-04,paipaidai661,青海,short_call_duration 2s-3times-3days,112,112,4,4,0,0,0,0
+2025-12-04,jirong666,湖南,short_call_duration 2s-3times-3days,60622,60622,1506,1506,1,1,0,0
+2025-12-04,youqian888,山西,未触发黑名单部分,2924,0,233,0,0,0,0,0
+2025-12-04,meixin888,天津,未触发黑名单部分,4476,0,1378,0,0,0,0,0
+2025-12-04,weiqianbao555,甘肃,未触发黑名单部分,54763,0,4532,0,0,0,0,0
+2025-12-04,taoyirong666,浙江,short_call_duration 2s-3times-3days,25228,25228,401,401,1,1,0,0
+2025-12-04,weiqianbao888,青海,short_call_duration 2s-3times-3days,5712,5712,135,135,1,1,0,0
+2025-12-04,baotai04,福建,未触发黑名单部分,17524,0,1384,0,12,0,0,0
+2025-12-04,langshun17,贵州,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,zhongandai999,河北,short_call_duration 2s-3times-3days,131255,131255,4653,4653,0,0,0,0
+2025-12-04,jiuwuhua888,贵州,未触发黑名单部分,31833,0,3083,0,2,0,0,0
+2025-12-04,yuanxiaohua888,上海,short_call_duration 2s-3times-3days,2851,2851,43,43,0,0,0,0
+2025-12-04,baotai04,吉林,未触发黑名单部分,3736,0,188,0,2,0,0,0
+2025-12-04,jirong666,贵州,未触发黑名单部分,6998,0,937,0,0,0,0,0
+2025-12-04,weiqianbao333,吉林,short_call_duration 2s-3times-3days,17224,17224,143,143,2,2,0,0
+2025-12-04,taoyirong999,浙江,short_call_duration 2s-3times-3days,40705,40705,1078,1078,6,6,0,0
+2025-12-04,baotaitest01,四川,未触发黑名单部分,1,0,1,0,0,0,0,0
+2025-12-04,yuanxiaohua888,广西,short_call_duration 2s-3times-3days,19102,19102,354,354,2,2,0,0
+2025-12-04,baotai10,江苏,未触发黑名单部分,83765,0,10373,0,1,0,0,0
+2025-12-04,jixianghua888,河南,未触发黑名单部分,1891,0,229,0,1,0,0,0
+2025-12-04,xinyongfei666,浙江,short_call_duration 2s-3times-3days,8842,8842,416,416,0,0,0,0
+2025-12-04,YSH,浙江,未触发黑名单部分,19601,0,3888,0,3,0,0,0
+2025-12-04,yunshenghua888,湖南,short_call_duration 2s-3times-3days,60,60,0,0,0,0,0,0
+2025-12-04,langshun06,江苏,未触发黑名单部分,84273,0,6155,0,3,0,0,0
+2025-12-04,haofenqi888,浙江,未触发黑名单部分,31812,0,1994,0,0,0,0,0
+2025-12-04,baotai27,广西,short_call_duration 2s-3times-3days,32786,32786,1528,1528,5,5,0,0
+2025-12-04,kaishi01,陕西,未触发黑名单部分,8,0,1,0,0,0,0,0
+2025-12-04,yuedaibao666,云南,short_call_duration 2s-3times-3days,31824,31824,631,631,3,3,0,0
+2025-12-04,zhongandai999,湖南,未触发黑名单部分,33950,0,5299,0,0,0,0,0
+2025-12-04,mayiprd01,内蒙古,short_call_duration 2s-3times-3days,393,393,14,14,0,0,0,0
+2025-12-04,YSH,海南,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,taoyirong999,四川,未触发黑名单部分,28803,0,2197,0,1,0,0,0
+2025-12-04,qiansandai888,重庆,short_call_duration 2s-3times-3days,1647,1647,22,22,0,0,0,0
+2025-12-04,jirong666,江西,short_call_duration 2s-3times-3days,32456,32456,763,763,2,2,0,0
+2025-12-04,yuedaibao999,辽宁,未触发黑名单部分,31175,0,2827,0,1,0,0,0
+2025-12-04,xinyongfei666,辽宁,未触发黑名单部分,7809,0,534,0,0,0,0,0
+2025-12-04,weiqianbao333,宁夏,未触发黑名单部分,3320,0,261,0,0,0,0,0
+2025-12-04,yuedaibao999,宁夏,未触发黑名单部分,8024,0,714,0,0,0,0,0
+2025-12-04,cuncunhua888,宁夏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,yunshenghua888,吉林,未触发黑名单部分,34,0,0,0,0,0,0,0
+2025-12-04,xiaohuifu888,四川,未触发黑名单部分,11437,0,705,0,0,0,0,0
+2025-12-04,yuedaibao666,黑龙江,未触发黑名单部分,8812,0,863,0,0,0,0,0
+2025-12-04,haozhouzhuan888,贵州,未触发黑名单部分,91307,0,2629,0,2,0,0,0
+2025-12-04,taoyirong666,海南,未触发黑名单部分,2390,0,236,0,0,0,0,0
+2025-12-04,jirong666,内蒙古,未触发黑名单部分,9152,0,1089,0,0,0,0,0
+2025-12-04,yuedaibao666,宁夏,short_call_duration 2s-3times-3days,3221,3221,70,70,0,0,0,0
+2025-12-04,weiqianbao555,内蒙古,未触发黑名单部分,47725,0,3339,0,2,0,0,0
+2025-12-04,langshun06,山东,未触发黑名单部分,69841,0,4579,0,0,0,2,0
+2025-12-04,weiqianbao555,山东,short_call_duration 2s-3times-3days,196523,196523,2724,2724,2,2,1,1
+2025-12-04,meixin888,江苏,未触发黑名单部分,21483,0,2932,0,2,0,1,0
+2025-12-04,xiaohuifu666,吉林,short_call_duration 2s-3times-3days,837,837,26,26,1,1,0,0
+2025-12-04,yuedaibao666,山东,未触发黑名单部分,33842,0,2925,0,1,0,0,0
+2025-12-04,weiqianbao888,河南,short_call_duration 2s-3times-3days,52157,52157,923,923,5,5,0,0
+2025-12-04,weiqianbao333,云南,short_call_duration 2s-3times-3days,60566,60566,652,652,2,2,0,0
+2025-12-04,langshun08,安徽,未触发黑名单部分,6862,0,905,0,0,0,0,0
+2025-12-04,weiqianbao888,广西,未触发黑名单部分,23237,0,3177,0,1,0,0,0
+2025-12-04,fenqile888,福建,未触发黑名单部分,2460,0,253,0,0,0,0,0
+2025-12-04,jirong666,广东,未触发黑名单部分,46982,0,5864,0,0,0,0,0
+2025-12-04,langshun06,青海,未触发黑名单部分,6791,0,546,0,0,0,0,0
+2025-12-04,langshun17,江西,short_call_duration 2s-3times-3days,687,687,11,11,0,0,0,0
+2025-12-04,qiansandai888,江西,未触发黑名单部分,342,0,38,0,0,0,0,0
+2025-12-04,weiqianbao555,广东,short_call_duration 2s-3times-3days,385226,385226,6267,6267,11,11,0,0
+2025-12-04,haozhouzhuan888,江苏,short_call_duration 2s-3times-3days,240633,240633,764,764,3,3,0,0
+2025-12-04,baotai10,河南,short_call_duration 2s-3times-3days,39558,39558,913,913,0,0,0,0
+2025-12-04,yuedaibao999,重庆,未触发黑名单部分,37684,0,3967,0,0,0,0,0
+2025-12-04,YSH,四川,未触发黑名单部分,41700,0,5732,0,1,0,0,0
+2025-12-04,taoyirong666,山西,short_call_duration 2s-3times-3days,10036,10036,115,115,1,1,0,0
+2025-12-04,langshun16,上海,short_call_duration 2s-3times-3days,21484,21484,155,155,0,0,0,0
+2025-12-04,langshun06,湖北,short_call_duration 2s-3times-3days,21475,21475,205,205,3,3,1,1
+2025-12-04,baotai10,辽宁,short_call_duration 2s-3times-3days,12653,12653,309,309,0,0,0,0
+2025-12-04,huirong888,辽宁,short_call_duration 2s-3times-3days,5936,5936,82,82,0,0,0,0
+2025-12-04,kaishi01,福建,未触发黑名单部分,14,0,3,0,0,0,0,0
+2025-12-04,weiqianbao661,青海,short_call_duration 2s-3times-3days,3625,3625,83,83,0,0,0,0
+2025-12-04,miduoduo888,新疆,未触发黑名单部分,0,0,0,0,1,0,0,0
+2025-12-04,taoyirong666,甘肃,未触发黑名单部分,984,0,94,0,0,0,0,0
+2025-12-04,xiaohuifu666,宁夏,short_call_duration 2s-3times-3days,437,437,15,15,0,0,0,0
+2025-12-04,langshun06,江苏,short_call_duration 2s-3times-3days,74764,74764,833,833,7,7,1,1
+2025-12-04,zhongandai666,陕西,short_call_duration 2s-3times-3days,3043,3043,66,66,1,1,0,0
+2025-12-04,qiansandai888,天津,short_call_duration 2s-3times-3days,563,563,7,7,0,0,0,0
+2025-12-04,youqian888,内蒙古,short_call_duration 2s-3times-3days,9,9,0,0,0,0,0,0
+2025-12-04,meixin888,广东,未触发黑名单部分,92046,0,13421,0,13,0,2,0
+2025-12-04,cuncunhua888,云南,short_call_duration 2s-3times-3days,4501,4501,110,110,0,0,0,0
+2025-12-04,langshun16,福建,short_call_duration 2s-3times-3days,3246,3246,39,39,1,1,0,0
+2025-12-04,langshun08,黑龙江,未触发黑名单部分,1986,0,192,0,0,0,0,0
+2025-12-04,baotaitest01,北京,未触发黑名单部分,1,0,1,0,0,0,0,0
+2025-12-04,jirong666,吉林,未触发黑名单部分,5480,0,553,0,0,0,0,0
+2025-12-04,baotai10,内蒙古,未触发黑名单部分,23906,0,2602,0,0,0,0,0
+2025-12-04,weiqianbao888,浙江,未触发黑名单部分,18631,0,2691,0,1,0,0,0
+2025-12-04,yuedaibao999,天津,short_call_duration 2s-3times-3days,37583,37583,654,654,0,0,0,0
+2025-12-04,cuncunhua888,青海,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,haofenqi888,江苏,未触发黑名单部分,43989,0,1820,0,0,0,0,0
+2025-12-04,taoyirong999,山东,short_call_duration 2s-3times-3days,46948,46948,511,511,0,0,0,0
+2025-12-04,fenqile888,贵州,未触发黑名单部分,4964,0,586,0,0,0,0,0
+2025-12-04,anying888,江苏,未触发黑名单部分,5722,0,881,0,1,0,0,0
+2025-12-04,baotai27,浙江,short_call_duration 2s-3times-3days,44562,44562,2446,2446,23,23,0,0
+2025-12-04,yuedaibao666,贵州,short_call_duration 2s-3times-3days,24315,24315,355,355,2,2,0,0
+2025-12-04,huirong888,湖北,未触发黑名单部分,2665,0,267,0,1,0,0,0
+2025-12-04,paipaidai661,宁夏,未触发黑名单部分,381,0,34,0,0,0,0,0
+2025-12-04,mayiprd01,山东,未触发黑名单部分,22343,0,1061,0,4,0,0,0
+2025-12-04,kaishi01,上海,未触发黑名单部分,58,0,14,0,0,0,0,0
+2025-12-04,yuanxiaohua888,山东,short_call_duration 2s-3times-3days,12620,12620,180,180,3,3,0,0
+2025-12-04,weiqianbao661,上海,未触发黑名单部分,3122,0,321,0,0,0,0,0
+2025-12-04,haozhouzhuan888,内蒙古,short_call_duration 2s-3times-3days,75,75,0,0,0,0,0,0
+2025-12-04,shuxunda01,湖南,short_call_duration 2s-3times-3days,5272,5272,163,163,0,0,0,0
+2025-12-04,baotai27,黑龙江,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,广东,未触发黑名单部分,453453,0,10763,0,6,0,3,0
+2025-12-04,miduoduo888,广西,short_call_duration 2s-3times-3days,229548,229548,4351,4351,3,3,0,0
+2025-12-04,zhongandai999,甘肃,short_call_duration 2s-3times-3days,36629,36629,1400,1400,0,0,0,0
+2025-12-04,yuedaibao999,安徽,short_call_duration 2s-3times-3days,126506,126506,2938,2938,1,1,1,1
+2025-12-04,zhongandai666,辽宁,未触发黑名单部分,1162,0,205,0,0,0,0,0
+2025-12-04,langshun16,浙江,未触发黑名单部分,11625,0,866,0,1,0,0,0
+2025-12-04,paipaidai661,甘肃,short_call_duration 2s-3times-3days,686,686,21,21,0,0,0,0
+2025-12-04,xiaohuifu888,青海,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,miduoduo888,浙江,short_call_duration 2s-3times-3days,117641,117641,3366,3366,8,8,2,2
+2025-12-04,yuedaibao999,贵州,short_call_duration 2s-3times-3days,127638,127638,2369,2369,2,2,0,0
+2025-12-04,mayiprd01,江西,未触发黑名单部分,27643,0,1240,0,10,0,0,0
+2025-12-04,xiaohuifu666,山东,未触发黑名单部分,6442,0,511,0,0,0,0,0
+2025-12-04,cuncunhua888,湖南,short_call_duration 2s-3times-3days,5164,5164,147,147,1,1,0,0
+2025-12-04,youqian888,广西,未触发黑名单部分,8,0,2,0,0,0,0,0
+2025-12-04,yuedaibao666,海南,short_call_duration 2s-3times-3days,17300,17300,312,312,2,2,0,0
+2025-12-04,baotai10,青海,未触发黑名单部分,5918,0,695,0,0,0,0,0
+2025-12-04,langshun20,福建,未触发黑名单部分,463,0,57,0,0,0,0,0
+2025-12-04,langshun17,云南,short_call_duration 2s-3times-3days,13,13,0,0,0,0,0,0
+2025-12-04,taoyirong666,广东,short_call_duration 2s-3times-3days,60780,60780,668,668,3,3,0,0
+2025-12-04,jirong666,黑龙江,未触发黑名单部分,8207,0,758,0,0,0,0,0
+2025-12-04,taoyirong999,宁夏,未触发黑名单部分,1453,0,100,0,0,0,0,0
+2025-12-04,zhongandai999,黑龙江,未触发黑名单部分,12386,0,1622,0,0,0,0,0
+2025-12-04,baotai10,湖南,未触发黑名单部分,46872,0,4998,0,0,0,0,0
+2025-12-04,mayiprd01,甘肃,未触发黑名单部分,3135,0,168,0,0,0,0,0
+2025-12-04,baotai04,云南,未触发黑名单部分,45724,0,3015,0,29,0,0,0
+2025-12-04,jirong666,江西,未触发黑名单部分,10499,0,1186,0,1,0,0,0
+2025-12-04,taoyirong666,青海,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,yuedaibao666,陕西,未触发黑名单部分,16113,0,1496,0,1,0,0,0
+2025-12-04,weiqianbao888,湖北,未触发黑名单部分,14301,0,1837,0,2,0,0,0
+2025-12-04,langshun20,河北,未触发黑名单部分,1,0,1,0,0,0,0,0
+2025-12-04,jiuwuhua888,浙江,short_call_duration 2s-3times-3days,68623,68623,1389,1389,8,8,0,0
+2025-12-04,taoyirong999,辽宁,short_call_duration 2s-3times-3days,11970,11970,150,150,0,0,0,0
+2025-12-04,baotai04,江苏,short_call_duration 2s-3times-3days,3334,3334,238,238,1,1,0,0
+2025-12-04,yuedaibao999,福建,short_call_duration 2s-3times-3days,157792,157792,3333,3333,5,5,1,1
+2025-12-04,huirong888,江苏,short_call_duration 2s-3times-3days,15202,15202,123,123,0,0,0,0
+2025-12-04,jixianghua888,贵州,short_call_duration 2s-3times-3days,13134,13134,107,107,0,0,0,0
+2025-12-04,zhongandai666,四川,short_call_duration 2s-3times-3days,5411,5411,145,145,0,0,0,0
+2025-12-04,huirong888,辽宁,未触发黑名单部分,1553,0,189,0,0,0,0,0
+2025-12-04,YSH,广西,未触发黑名单部分,19,0,1,0,0,0,0,0
+2025-12-04,zhongandai666,甘肃,未触发黑名单部分,528,0,59,0,0,0,0,0
+2025-12-04,taoyirong999,山西,short_call_duration 2s-3times-3days,14540,14540,180,180,0,0,0,0
+2025-12-04,weiqianbao888,内蒙古,short_call_duration 2s-3times-3days,18331,18331,413,413,2,2,0,0
+2025-12-04,weiqianbao333,辽宁,short_call_duration 2s-3times-3days,18434,18434,201,201,1,1,0,0
+2025-12-04,taoyirong666,贵州,未触发黑名单部分,4889,0,442,0,0,0,0,0
+2025-12-04,YSH,山西,short_call_duration 2s-3times-3days,922,922,24,24,0,0,0,0
+2025-12-04,haofenqi888,上海,未触发黑名单部分,13805,0,617,0,0,0,0,0
+2025-12-04,kaishi01,宁夏,未触发黑名单部分,1,0,1,0,0,0,0,0
+2025-12-04,youqian888,陕西,未触发黑名单部分,13874,0,1084,0,0,0,0,0
+2025-12-04,mayiprd01,浙江,short_call_duration 2s-3times-3days,4087,4087,83,83,0,0,0,0
+2025-12-04,baotai52,贵州,未触发黑名单部分,165,0,17,0,0,0,0,0
+2025-12-04,langshun08,江苏,short_call_duration 2s-3times-3days,14283,14283,283,283,1,1,0,0
+2025-12-04,langshun08,江西,未触发黑名单部分,3473,0,505,0,3,0,0,0
+2025-12-04,xiaohuifu666,安徽,short_call_duration 2s-3times-3days,2168,2168,79,79,0,0,0,0
+2025-12-04,kaishi01,广东,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,baotai27,福建,未触发黑名单部分,180463,0,14779,0,112,0,1,0
+2025-12-04,weiqianbao333,天津,short_call_duration 2s-3times-3days,8951,8951,61,61,0,0,0,0
+2025-12-04,paipaidai661,安徽,short_call_duration 2s-3times-3days,2355,2355,85,85,0,0,0,0
+2025-12-04,baotai27,四川,未触发黑名单部分,423822,0,41915,0,234,0,1,0
+2025-12-04,haozhouzhuan888,山东,short_call_duration 2s-3times-3days,216097,216097,974,974,0,0,2,2
+2025-12-04,cuncunhua888,河南,short_call_duration 2s-3times-3days,4903,4903,115,115,0,0,0,0
+2025-12-04,shuxunda01,湖南,未触发黑名单部分,3479,0,524,0,1,0,1,0
+2025-12-04,cuncunhua888,湖北,short_call_duration 2s-3times-3days,3382,3382,73,73,1,1,0,0
+2025-12-04,langshun08,海南,未触发黑名单部分,6235,0,626,0,2,0,0,0
+2025-12-04,yunshenghua888,山西,short_call_duration 2s-3times-3days,10847,10847,236,236,1,1,0,0
+2025-12-04,yuedaibao999,青海,short_call_duration 2s-3times-3days,11,11,0,0,0,0,0,0
+2025-12-04,xinyongfei666,江西,未触发黑名单部分,13009,0,865,0,1,0,0,0
+2025-12-04,weiqianbao661,内蒙古,short_call_duration 2s-3times-3days,13298,13298,209,209,2,2,0,0
+2025-12-04,langshun17,湖南,short_call_duration 2s-3times-3days,2610,2610,40,40,0,0,0,0
+2025-12-04,cuncunhua888,黑龙江,未触发黑名单部分,701,0,99,0,0,0,0,0
+2025-12-04,zhongandai666,黑龙江,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,taoyirong999,陕西,short_call_duration 2s-3times-3days,45796,45796,507,507,4,4,1,1
+2025-12-04,xiaohuifu888,天津,short_call_duration 2s-3times-3days,1170,1170,22,22,0,0,0,0
+2025-12-04,YSH,内蒙古,未触发黑名单部分,32,0,0,0,0,0,0,0
+2025-12-04,taoyirong999,云南,未触发黑名单部分,14629,0,1001,0,4,0,0,0
+2025-12-04,langshun16,湖北,short_call_duration 2s-3times-3days,11748,11748,138,138,1,1,0,0
+2025-12-04,yuanxiaohua888,海南,未触发黑名单部分,1961,0,252,0,2,0,0,0
+2025-12-04,YSH,宁夏,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,huirong888,广东,short_call_duration 2s-3times-3days,69316,69316,727,727,4,4,1,1
+2025-12-04,langshun20,辽宁,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,huirong888,青海,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,miduoduo888,甘肃,未触发黑名单部分,31283,0,3501,0,0,0,0,0
+2025-12-04,fenqile888,河北,short_call_duration 2s-3times-3days,3495,3495,48,48,0,0,0,0
+2025-12-04,haofenqi888,宁夏,short_call_duration 2s-3times-3days,11907,11907,124,124,0,0,0,0
+2025-12-04,xinyongfei666,重庆,未触发黑名单部分,8626,0,682,0,0,0,0,0
+2025-12-04,zhongandai666,福建,未触发黑名单部分,1495,0,170,0,0,0,0,0
+2025-12-04,langshun08,浙江,short_call_duration 2s-3times-3days,17528,17528,774,774,2,2,0,0
+2025-12-04,weiqianbao333,重庆,short_call_duration 2s-3times-3days,23261,23261,164,164,5,5,0,0
+2025-12-04,mayiprd01,吉林,short_call_duration 2s-3times-3days,551,551,19,19,0,0,0,0
+2025-12-04,langshun06,上海,short_call_duration 2s-3times-3days,51543,51543,418,418,0,0,1,1
+2025-12-04,zhongandai999,陕西,未触发黑名单部分,22142,0,3115,0,0,0,1,0
+2025-12-04,anying888,宁夏,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,jiuwuhua888,陕西,short_call_duration 2s-3times-3days,66022,66022,641,641,3,3,0,0
+2025-12-04,youqian888,青海,short_call_duration 2s-3times-3days,428,428,14,14,0,0,0,0
+2025-12-04,langshun06,新疆,未触发黑名单部分,0,0,0,0,5,0,0,0
+2025-12-04,taoyirong666,安徽,未触发黑名单部分,3940,0,402,0,1,0,0,0
+2025-12-04,miduoduo888,湖北,short_call_duration 2s-3times-3days,121184,121184,1777,1777,5,5,0,0
+2025-12-04,langshun20,吉林,short_call_duration 2s-3times-3days,7,7,0,0,0,0,0,0
+2025-12-04,fenqile888,安徽,short_call_duration 2s-3times-3days,1986,1986,30,30,0,0,0,0
+2025-12-04,haofenqi888,广西,short_call_duration 2s-3times-3days,16,16,0,0,0,0,0,0
+2025-12-04,baotai10,云南,未触发黑名单部分,34408,0,4008,0,0,0,0,0
+2025-12-04,haofenqi888,云南,未触发黑名单部分,20229,0,826,0,0,0,0,0
+2025-12-04,xinyongfei666,河北,short_call_duration 2s-3times-3days,8861,8861,225,225,0,0,0,0
+2025-12-04,zhongandai999,宁夏,未触发黑名单部分,4567,0,796,0,0,0,0,0
+2025-12-04,taoyirong999,河北,未触发黑名单部分,13825,0,957,0,0,0,0,0
+2025-12-04,meixin888,湖南,short_call_duration 2s-3times-3days,103422,103422,2138,2138,8,8,1,1
+2025-12-04,haofenqi888,甘肃,未触发黑名单部分,10373,0,356,0,0,0,0,0
+2025-12-04,baotai52,宁夏,short_call_duration 2s-3times-3days,92,92,7,7,0,0,0,0
+2025-12-04,mayiprd01,安徽,short_call_duration 2s-3times-3days,1648,1648,29,29,1,1,0,0
+2025-12-04,kaishi01,河北,未触发黑名单部分,7,0,1,0,0,0,0,0
+2025-12-04,meixin888,山西,未触发黑名单部分,17836,0,2589,0,0,0,0,0
+2025-12-04,langshun06,河南,未触发黑名单部分,32508,0,2814,0,1,0,0,0
+2025-12-04,haozhouzhuan888,宁夏,未触发黑名单部分,27,0,1,0,0,0,0,0
+2025-12-04,weiqianbao888,宁夏,short_call_duration 2s-3times-3days,8978,8978,154,154,0,0,0,0
+2025-12-04,zhongandai666,安徽,未触发黑名单部分,1620,0,368,0,0,0,0,0
+2025-12-04,langshun08,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,youqian888,广东,short_call_duration 2s-3times-3days,93236,93236,821,821,1,1,0,0
+2025-12-04,haozhouzhuan888,上海,未触发黑名单部分,29829,0,439,0,0,0,1,0
+2025-12-04,jiuwuhua888,河北,未触发黑名单部分,22487,0,1998,0,0,0,0,0
+2025-12-04,weiqianbao661,贵州,short_call_duration 2s-3times-3days,37759,37759,434,434,3,3,0,0
+2025-12-04,qiansandai888,广东,short_call_duration 2s-3times-3days,7306,7306,77,77,0,0,0,0
+2025-12-04,xiaohuifu666,辽宁,short_call_duration 2s-3times-3days,1386,1386,36,36,0,0,0,0
+2025-12-04,kaishi01,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,fenqile888,陕西,short_call_duration 2s-3times-3days,2425,2425,29,29,3,3,0,0
+2025-12-04,langshun17,安徽,short_call_duration 2s-3times-3days,1624,1624,21,21,0,0,0,0
+2025-12-04,YSH,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,yunshenghua888,内蒙古,short_call_duration 2s-3times-3days,14644,14644,302,302,2,2,0,0
+2025-12-04,xiaohuifu666,天津,short_call_duration 2s-3times-3days,711,711,16,16,0,0,0,0
+2025-12-04,youqian888,辽宁,未触发黑名单部分,4660,0,373,0,0,0,0,0
+2025-12-04,cuncunhua888,云南,未触发黑名单部分,2726,0,442,0,0,0,0,0
+2025-12-04,langshun08,福建,未触发黑名单部分,11913,0,1086,0,2,0,1,0
+2025-12-04,yuanxiaohua888,云南,未触发黑名单部分,6840,0,888,0,0,0,0,0
+2025-12-04,cuncunhua888,贵州,short_call_duration 2s-3times-3days,5042,5042,74,74,0,0,0,0
+2025-12-04,YSH,云南,未触发黑名单部分,7650,0,1712,0,3,0,0,0
+2025-12-04,haofenqi888,宁夏,未触发黑名单部分,5002,0,172,0,0,0,0,0
+2025-12-04,meixin888,陕西,未触发黑名单部分,15737,0,1964,0,2,0,0,0
+2025-12-04,yunshenghua888,四川,未触发黑名单部分,58021,0,7660,0,2,0,0,0
+2025-12-04,langshun08,山东,未触发黑名单部分,11391,0,820,0,0,0,0,0
+2025-12-04,yuedaibao999,云南,short_call_duration 2s-3times-3days,143226,143226,4000,4000,7,7,1,1
+2025-12-04,anying888,内蒙古,short_call_duration 2s-3times-3days,5520,5520,124,124,1,1,0,0
+2025-12-04,weiqianbao888,山西,short_call_duration 2s-3times-3days,36058,36058,553,553,1,1,0,0
+2025-12-04,zhongandai666,山东,short_call_duration 2s-3times-3days,6505,6505,174,174,0,0,0,0
+2025-12-04,yuanxiaohua888,重庆,未触发黑名单部分,2022,0,381,0,1,0,0,0
+2025-12-04,baotai52,上海,未触发黑名单部分,667,0,88,0,0,0,0,0
+2025-12-04,meixin888,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,shuxunda01,广东,short_call_duration 2s-3times-3days,16079,16079,492,492,0,0,1,1
+2025-12-04,jiuwuhua888,辽宁,short_call_duration 2s-3times-3days,25326,25326,307,307,4,4,0,0
+2025-12-04,zhongandai999,广东,short_call_duration 2s-3times-3days,264944,264944,11125,11125,4,4,1,1
+2025-12-04,weiqianbao888,河北,未触发黑名单部分,18240,0,2585,0,0,0,0,0
+2025-12-04,paipaidai661,重庆,未触发黑名单部分,1744,0,177,0,0,0,0,0
+2025-12-04,weiqianbao661,天津,未触发黑名单部分,1551,0,176,0,0,0,0,0
+2025-12-04,yuanxiaohua888,河南,short_call_duration 2s-3times-3days,20762,20762,412,412,3,3,0,0
+2025-12-04,langshun06,吉林,short_call_duration 2s-3times-3days,9073,9073,129,129,1,1,0,0
+2025-12-04,haofenqi888,江苏,short_call_duration 2s-3times-3days,94963,94963,897,897,6,6,0,0
+2025-12-04,langshun20,山东,未触发黑名单部分,2596,0,92,0,0,0,0,0
+2025-12-04,YSH,福建,short_call_duration 2s-3times-3days,14,14,0,0,0,0,0,0
+2025-12-04,jixianghua888,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,weiqianbao333,甘肃,short_call_duration 2s-3times-3days,34005,34005,364,364,0,0,0,0
+2025-12-04,mayiprd01,河南,short_call_duration 2s-3times-3days,3073,3073,91,91,0,0,0,0
+2025-12-04,YSH,吉林,short_call_duration 2s-3times-3days,17,17,0,0,0,0,0,0
+2025-12-04,yuedaibao666,山西,未触发黑名单部分,19524,0,1665,0,1,0,0,0
+2025-12-04,yuedaibao666,贵州,未触发黑名单部分,15750,0,1321,0,1,0,0,0
+2025-12-04,baotai04,海南,未触发黑名单部分,6055,0,447,0,3,0,0,0
+2025-12-04,qiansandai888,江苏,short_call_duration 2s-3times-3days,2372,2372,16,16,0,0,0,0
+2025-12-04,weiqianbao555,山西,short_call_duration 2s-3times-3days,132074,132074,2254,2254,1,1,0,0
+2025-12-04,yuanxiaohua888,青海,short_call_duration 2s-3times-3days,2284,2284,62,62,1,1,0,0
+2025-12-04,meixin888,青海,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,jirong666,浙江,未触发黑名单部分,22581,0,3153,0,0,0,0,0
+2025-12-04,haofenqi888,四川,未触发黑名单部分,25447,0,1073,0,2,0,0,0
+2025-12-04,fenqile888,江苏,未触发黑名单部分,2581,0,294,0,0,0,0,0
+2025-12-04,cuncunhua888,河南,未触发黑名单部分,2937,0,498,0,2,0,0,0
+2025-12-04,weiqianbao661,福建,short_call_duration 2s-3times-3days,31541,31541,360,360,7,7,1,1
+2025-12-04,haofenqi888,福建,未触发黑名单部分,23349,0,791,0,1,0,0,0
+2025-12-04,langshun06,重庆,未触发黑名单部分,38713,0,3456,0,2,0,0,0
+2025-12-04,meixin888,河南,未触发黑名单部分,28278,0,3999,0,3,0,0,0
+2025-12-04,jixianghua888,辽宁,未触发黑名单部分,1865,0,195,0,0,0,0,0
+2025-12-04,qiansandai888,浙江,未触发黑名单部分,1971,0,259,0,0,0,0,0
+2025-12-04,langshun17,辽宁,short_call_duration 2s-3times-3days,2119,2119,22,22,0,0,0,0
+2025-12-04,paipaidai661,天津,未触发黑名单部分,916,0,90,0,0,0,0,0
+2025-12-04,taoyirong666,湖北,short_call_duration 2s-3times-3days,18061,18061,205,205,1,1,0,0
+2025-12-04,baotai10,广西,未触发黑名单部分,10483,0,1107,0,0,0,0,0
+2025-12-04,zhongandai666,广东,未触发黑名单部分,6577,0,892,0,0,0,1,0
+2025-12-04,jixianghua888,海南,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,baotai27,安徽,未触发黑名单部分,119397,0,7074,0,57,0,1,0
+2025-12-04,jiuwuhua888,江苏,short_call_duration 2s-3times-3days,83263,83263,724,724,7,7,0,0
+2025-12-04,haofenqi888,浙江,short_call_duration 2s-3times-3days,59800,59800,983,983,3,3,0,0
+2025-12-04,weiqianbao333,福建,未触发黑名单部分,12628,0,796,0,2,0,0,0
+2025-12-04,baotai04,云南,short_call_duration 2s-3times-3days,3921,3921,256,256,3,3,0,0
+2025-12-04,weiqianbao555,黑龙江,未触发黑名单部分,25317,0,1925,0,0,0,0,0
+2025-12-04,haozhouzhuan888,内蒙古,未触发黑名单部分,189,0,1,0,0,0,0,0
+2025-12-04,yunshenghua888,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,zhongandai666,河南,未触发黑名单部分,2508,0,331,0,0,0,0,0
+2025-12-04,mayiprd01,辽宁,未触发黑名单部分,5885,0,365,0,3,0,0,0
+2025-12-04,jixianghua888,江西,未触发黑名单部分,5167,0,511,0,3,0,0,0
+2025-12-04,anying888,河南,short_call_duration 2s-3times-3days,17612,17612,362,362,0,0,0,0
+2025-12-04,anying888,天津,short_call_duration 2s-3times-3days,31,31,0,0,0,0,0,0
+2025-12-04,yuanxiaohua888,黑龙江,short_call_duration 2s-3times-3days,6047,6047,129,129,0,0,0,0
+2025-12-04,langshun06,贵州,short_call_duration 2s-3times-3days,11221,11221,112,112,2,2,0,0
+2025-12-04,haozhouzhuan888,安徽,未触发黑名单部分,75238,0,2201,0,1,0,0,0
+2025-12-04,jirong666,陕西,short_call_duration 2s-3times-3days,41866,41866,808,808,0,0,0,0
+2025-12-04,langshun06,江西,short_call_duration 2s-3times-3days,4688,4688,59,59,1,1,1,1
+2025-12-04,youqian888,贵州,未触发黑名单部分,3474,0,403,0,0,0,0,0
+2025-12-04,yunshenghua888,河北,未触发黑名单部分,12308,0,1078,0,0,0,0,0
+2025-12-04,huirong888,福建,未触发黑名单部分,5058,0,522,0,2,0,0,0
+2025-12-04,YSH,黑龙江,未触发黑名单部分,25,0,1,0,0,0,0,0
+2025-12-04,xiaohuifu888,江苏,short_call_duration 2s-3times-3days,10634,10634,243,243,1,1,0,0
+2025-12-04,jiuwuhua888,宁夏,未触发黑名单部分,6665,0,604,0,1,0,0,0
+2025-12-04,jixianghua888,安徽,未触发黑名单部分,2451,0,272,0,0,0,0,0
+2025-12-04,langshun06,海南,未触发黑名单部分,8449,0,875,0,3,0,0,0
+2025-12-04,miduoduo888,贵州,未触发黑名单部分,57374,0,5042,0,1,0,0,0
+2025-12-04,yuedaibao999,湖南,short_call_duration 2s-3times-3days,245533,245533,5839,5839,10,10,2,2
+2025-12-04,haozhouzhuan888,山西,未触发黑名单部分,92678,0,2435,0,0,0,1,0
+2025-12-04,jiuwuhua888,湖北,未触发黑名单部分,21226,0,2071,0,1,0,2,0
+2025-12-04,miduoduo888,黑龙江,short_call_duration 2s-3times-3days,33719,33719,690,690,0,0,0,0
+2025-12-04,yuanxiaohua888,辽宁,short_call_duration 2s-3times-3days,5420,5420,104,104,4,4,0,0
+2025-12-04,fenqile888,四川,short_call_duration 2s-3times-3days,3449,3449,54,54,1,1,0,0
+2025-12-04,huirong888,上海,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,haihua888,江西,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,jixianghua888,宁夏,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,mayiprd01,贵州,未触发黑名单部分,21333,0,938,0,6,0,0,0
+2025-12-04,baotai10,广东,short_call_duration 2s-3times-3days,51657,51657,1501,1501,0,0,0,0
+2025-12-04,baotai10,上海,short_call_duration 2s-3times-3days,14257,14257,445,445,0,0,0,0
+2025-12-04,langshun20,广东,未触发黑名单部分,7399,0,763,0,0,0,0,0
+2025-12-04,jirong666,云南,short_call_duration 2s-3times-3days,21489,21489,589,589,0,0,0,0
+2025-12-04,zhongandai999,吉林,short_call_duration 2s-3times-3days,36875,36875,1312,1312,1,1,0,0
+2025-12-04,baotai27,内蒙古,short_call_duration 2s-3times-3days,7509,7509,474,474,4,4,0,0
+2025-12-04,anying888,上海,short_call_duration 2s-3times-3days,8829,8829,120,120,0,0,0,0
+2025-12-04,baotai52,浙江,未触发黑名单部分,2456,0,482,0,0,0,0,0
+2025-12-04,xinyongfei666,甘肃,short_call_duration 2s-3times-3days,2488,2488,64,64,0,0,0,0
+2025-12-04,taoyirong999,上海,未触发黑名单部分,6857,0,383,0,0,0,0,0
+2025-12-04,miduoduo888,甘肃,short_call_duration 2s-3times-3days,62343,62343,1481,1481,0,0,0,0
+2025-12-04,miduoduo888,江西,short_call_duration 2s-3times-3days,62190,62190,1308,1308,3,3,0,0
+2025-12-04,taoyirong666,江西,short_call_duration 2s-3times-3days,4097,4097,57,57,1,1,0,0
+2025-12-04,mayiprd01,安徽,未触发黑名单部分,17467,0,699,0,8,0,1,0
+2025-12-04,baotai10,甘肃,short_call_duration 2s-3times-3days,10340,10340,327,327,0,0,0,0
+2025-12-04,xinyongfei666,四川,short_call_duration 2s-3times-3days,6148,6148,198,198,0,0,0,0
+2025-12-04,baotai04,陕西,short_call_duration 2s-3times-3days,2504,2504,110,110,2,2,1,1
+2025-12-04,paipaidai661,辽宁,short_call_duration 2s-3times-3days,1094,1094,46,46,0,0,0,0
+2025-12-04,fenqile888,陕西,未触发黑名单部分,2433,0,297,0,1,0,0,0
+2025-12-04,langshun06,安徽,short_call_duration 2s-3times-3days,20519,20519,236,236,0,0,0,0
+2025-12-04,kaishi01,浙江,未触发黑名单部分,2590,0,642,0,0,0,0,0
+2025-12-04,langshun16,河北,未触发黑名单部分,3966,0,309,0,0,0,0,0
+2025-12-04,qiansandai888,河北,未触发黑名单部分,441,0,44,0,0,0,0,0
+2025-12-04,meixin888,内蒙古,未触发黑名单部分,60,0,0,0,0,0,0,0
+2025-12-04,xiaohuifu888,青海,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,山东,未触发黑名单部分,154571,0,3850,0,1,0,0,0
+2025-12-04,yuedaibao666,上海,未触发黑名单部分,12745,0,1037,0,0,0,0,0
+2025-12-04,baotai10,浙江,未触发黑名单部分,59206,0,8228,0,0,0,0,0
+2025-12-04,baotai04,湖北,short_call_duration 2s-3times-3days,2069,2069,116,116,0,0,0,0
+2025-12-04,weiqianbao661,海南,short_call_duration 2s-3times-3days,13143,13143,108,108,2,2,0,0
+2025-12-04,taoyirong666,广西,未触发黑名单部分,2975,0,252,0,1,0,0,0
+2025-12-04,cuncunhua888,内蒙古,未触发黑名单部分,5,0,0,0,0,0,0,0
+2025-12-04,haofenqi888,河南,未触发黑名单部分,42628,0,1369,0,0,0,0,0
+2025-12-04,yuedaibao999,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,meixin888,云南,short_call_duration 2s-3times-3days,61946,61946,1410,1410,4,4,0,0
+2025-12-04,haofenqi888,贵州,未触发黑名单部分,15,0,1,0,0,0,0,0
+2025-12-04,weiqianbao661,湖北,short_call_duration 2s-3times-3days,30996,30996,362,362,3,3,0,0
+2025-12-04,miduoduo888,安徽,未触发黑名单部分,36103,0,3615,0,0,0,0,0
+2025-12-04,jixianghua888,海南,未触发黑名单部分,5,0,0,0,0,0,0,0
+2025-12-04,zhongandai999,山东,未触发黑名单部分,48884,0,6838,0,0,0,0,0
+2025-12-04,jixianghua888,湖北,未触发黑名单部分,2407,0,280,0,0,0,0,0
+2025-12-04,fenqile888,甘肃,未触发黑名单部分,617,0,54,0,0,0,0,0
+2025-12-04,haihua888,河北,未触发黑名单部分,14,0,0,0,0,0,0,0
+2025-12-04,yuedaibao999,山东,未触发黑名单部分,98910,0,8458,0,3,0,1,0
+2025-12-04,langshun16,福建,未触发黑名单部分,4486,0,282,0,0,0,0,0
+2025-12-04,YSH,福建,未触发黑名单部分,4,0,0,0,0,0,0,0
+2025-12-04,shuxunda01,陕西,未触发黑名单部分,2930,0,401,0,2,0,0,0
+2025-12-04,baotai04,山东,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,yuanxiaohua888,山东,未触发黑名单部分,4701,0,646,0,3,0,1,0
+2025-12-04,langshun08,内蒙古,未触发黑名单部分,2637,0,221,0,0,0,0,0
+2025-12-04,haihua888,重庆,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,meixin888,吉林,short_call_duration 2s-3times-3days,19514,19514,344,344,1,1,1,1
+2025-12-04,yuanxiaohua888,贵州,short_call_duration 2s-3times-3days,18991,18991,389,389,2,2,0,0
+2025-12-04,yuanxiaohua888,安徽,short_call_duration 2s-3times-3days,10267,10267,227,227,0,0,0,0
+2025-12-04,qiansandai888,浙江,short_call_duration 2s-3times-3days,1674,1674,48,48,0,0,0,0
+2025-12-04,haozhouzhuan888,甘肃,short_call_duration 2s-3times-3days,20,20,0,0,0,0,0,0
+2025-12-04,jirong666,山西,未触发黑名单部分,5779,0,629,0,0,0,0,0
+2025-12-04,jixianghua888,黑龙江,short_call_duration 2s-3times-3days,8,8,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,河北,short_call_duration 2s-3times-3days,183926,183926,851,851,1,1,2,2
+2025-12-04,baotai52,宁夏,未触发黑名单部分,286,0,45,0,0,0,0,0
+2025-12-04,meixin888,湖北,short_call_duration 2s-3times-3days,64044,64044,1048,1048,8,8,0,0
+2025-12-04,taoyirong666,山东,未触发黑名单部分,10695,0,796,0,2,0,0,0
+2025-12-04,haihua888,安徽,未触发黑名单部分,4101,0,657,0,0,0,0,0
+2025-12-04,zhongandai666,云南,short_call_duration 2s-3times-3days,825,825,20,20,0,0,0,0
+2025-12-04,qiansandai888,江西,short_call_duration 2s-3times-3days,374,374,3,3,0,0,0,0
+2025-12-04,YSH,贵州,未触发黑名单部分,4,0,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,广东,short_call_duration 2s-3times-3days,482389,482389,1763,1763,5,5,2,2
+2025-12-04,xiaohuifu666,宁夏,未触发黑名单部分,589,0,65,0,0,0,0,0
+2025-12-04,langshun06,辽宁,未触发黑名单部分,14908,0,1176,0,0,0,0,0
+2025-12-04,yunshenghua888,甘肃,未触发黑名单部分,14,0,5,0,0,0,0,0
+2025-12-04,jixianghua888,浙江,未触发黑名单部分,6037,0,746,0,2,0,0,0
+2025-12-04,yunshenghua888,贵州,未触发黑名单部分,8,0,0,0,0,0,0,0
+2025-12-04,langshun08,福建,short_call_duration 2s-3times-3days,9502,9502,224,224,1,1,0,0
+2025-12-04,baotai52,安徽,short_call_duration 2s-3times-3days,449,449,23,23,0,0,0,0
+2025-12-04,paipaidai661,宁夏,short_call_duration 2s-3times-3days,272,272,6,6,0,0,0,0
+2025-12-04,xinyongfei666,江苏,short_call_duration 2s-3times-3days,14072,14072,283,283,1,1,0,0
+2025-12-04,YSH,云南,short_call_duration 2s-3times-3days,3871,3871,151,151,3,3,0,0
+2025-12-04,yuedaibao999,陕西,未触发黑名单部分,65335,0,5984,0,5,0,0,0
+2025-12-04,zhongandai666,福建,short_call_duration 2s-3times-3days,2601,2601,43,43,0,0,0,0
+2025-12-04,yuedaibao999,四川,未触发黑名单部分,145504,0,23210,0,5,0,0,0
+2025-12-04,haofenqi888,山东,未触发黑名单部分,43792,0,1533,0,1,0,0,0
+2025-12-04,weiqianbao333,辽宁,未触发黑名单部分,4986,0,371,0,2,0,0,0
+2025-12-04,anying888,甘肃,short_call_duration 2s-3times-3days,67,67,0,0,0,0,0,0
+2025-12-04,huirong888,宁夏,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,miduoduo888,河北,未触发黑名单部分,52150,0,4567,0,0,0,1,0
+2025-12-04,youqian888,黑龙江,未触发黑名单部分,23,0,0,0,0,0,0,0
+2025-12-04,yuedaibao666,江苏,short_call_duration 2s-3times-3days,53074,53074,1057,1057,7,7,1,1
+2025-12-04,langshun08,广东,未触发黑名单部分,50502,0,6068,0,2,0,1,0
+2025-12-04,xiaohuifu888,陕西,short_call_duration 2s-3times-3days,3359,3359,72,72,0,0,0,0
+2025-12-04,anying888,辽宁,未触发黑名单部分,1170,0,177,0,0,0,0,0
+2025-12-04,langshun17,贵州,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,weiqianbao333,重庆,未触发黑名单部分,5137,0,358,0,0,0,0,0
+2025-12-04,paipaidai661,四川,未触发黑名单部分,3054,0,291,0,0,0,0,0
+2025-12-04,qiansandai888,上海,未触发黑名单部分,1113,0,118,0,0,0,0,0
+2025-12-04,meixin888,海南,short_call_duration 2s-3times-3days,26871,26871,467,467,2,2,0,0
+2025-12-04,mayiprd01,四川,short_call_duration 2s-3times-3days,3138,3138,71,71,0,0,0,0
+2025-12-04,YSH,陕西,未触发黑名单部分,12,0,0,0,0,0,0,0
+2025-12-04,yuedaibao666,重庆,short_call_duration 2s-3times-3days,18200,18200,383,383,1,1,0,0
+2025-12-04,jixianghua888,广东,未触发黑名单部分,28477,0,3813,0,5,0,0,0
+2025-12-04,jixianghua888,贵州,未触发黑名单部分,2699,0,238,0,0,0,0,0
+2025-12-04,baotai52,海南,short_call_duration 2s-3times-3days,10,10,1,1,0,0,0,0
+2025-12-04,baotai27,山西,未触发黑名单部分,219719,0,15370,0,62,0,2,0
+2025-12-04,langshun16,广西,short_call_duration 2s-3times-3days,24,24,0,0,0,0,0,0
+2025-12-04,yunshenghua888,江西,未触发黑名单部分,8,0,0,0,0,0,0,0
+2025-12-04,langshun20,黑龙江,未触发黑名单部分,2,0,1,0,0,0,0,0
+2025-12-04,xinyongfei666,广东,未触发黑名单部分,54348,0,3935,0,0,0,0,0
+2025-12-04,zhongandai666,广东,short_call_duration 2s-3times-3days,12474,12474,362,362,1,1,0,0
+2025-12-04,yunshenghua888,山西,未触发黑名单部分,6632,0,585,0,0,0,0,0
+2025-12-04,langshun08,安徽,short_call_duration 2s-3times-3days,4788,4788,111,111,0,0,0,0
+2025-12-04,cuncunhua888,山东,short_call_duration 2s-3times-3days,4709,4709,86,86,0,0,0,0
+2025-12-04,langshun08,湖北,short_call_duration 2s-3times-3days,4164,4164,78,78,3,3,0,0
+2025-12-04,fenqile888,安徽,未触发黑名单部分,2425,0,282,0,0,0,0,0
+2025-12-04,paipaidai661,江西,未触发黑名单部分,2001,0,215,0,0,0,0,0
+2025-12-04,qiansandai888,吉林,未触发黑名单部分,392,0,51,0,0,0,0,0
+2025-12-04,cuncunhua888,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,baotai04,山西,未触发黑名单部分,45845,0,3020,0,7,0,0,0
+2025-12-04,langshun16,湖南,未触发黑名单部分,5248,0,301,0,0,0,1,0
+2025-12-04,yuanxiaohua888,吉林,short_call_duration 2s-3times-3days,4777,4777,79,79,1,1,1,1
+2025-12-04,xiaohuifu888,湖南,未触发黑名单部分,8801,0,631,0,0,0,0,0
+2025-12-04,yunshenghua888,黑龙江,short_call_duration 2s-3times-3days,17,17,0,0,0,0,0,0
+2025-12-04,weiqianbao333,浙江,short_call_duration 2s-3times-3days,51259,51259,694,694,3,3,0,0
+2025-12-04,yunshenghua888,江苏,未触发黑名单部分,68945,0,7850,0,7,0,2,0
+2025-12-04,fenqile888,山西,未触发黑名单部分,2435,0,234,0,0,0,0,0
+2025-12-04,jirong666,重庆,未触发黑名单部分,7969,0,921,0,0,0,0,0
+2025-12-04,baotai27,湖南,short_call_duration 2s-3times-3days,38710,38710,1540,1540,14,14,0,0
+2025-12-04,langshun20,山西,short_call_duration 2s-3times-3days,3,3,0,0,0,0,0,0
+2025-12-04,miduoduo888,云南,short_call_duration 2s-3times-3days,154674,154674,3511,3511,10,10,0,0
+2025-12-04,weiqianbao661,四川,short_call_duration 2s-3times-3days,40932,40932,520,520,3,3,0,0
+2025-12-04,YSH,上海,未触发黑名单部分,82274,0,6244,0,1,0,1,0
+2025-12-04,baotai10,上海,未触发黑名单部分,26064,0,3488,0,0,0,0,0
+2025-12-04,haofenqi888,重庆,未触发黑名单部分,12222,0,590,0,0,0,0,0
+2025-12-04,baotai10,海南,short_call_duration 2s-3times-3days,2333,2333,49,49,0,0,0,0
+2025-12-04,langshun20,河南,未触发黑名单部分,1956,0,265,0,0,0,0,0
+2025-12-04,YSH,海南,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,YSH,江西,未触发黑名单部分,7,0,1,0,0,0,0,0
+2025-12-04,haihua888,福建,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,jiuwuhua888,河北,short_call_duration 2s-3times-3days,67539,67539,706,706,0,0,0,0
+2025-12-04,baotai10,广西,short_call_duration 2s-3times-3days,3261,3261,127,127,0,0,0,0
+2025-12-04,langshun08,四川,未触发黑名单部分,10376,0,1200,0,0,0,0,0
+2025-12-04,langshun06,贵州,未触发黑名单部分,17428,0,1180,0,2,0,0,0
+2025-12-04,baotai04,江西,short_call_duration 2s-3times-3days,2019,2019,145,145,1,1,0,0
+2025-12-04,baotai52,吉林,short_call_duration 2s-3times-3days,157,157,4,4,0,0,0,0
+2025-12-04,shuxunda01,河南,未触发黑名单部分,6111,0,791,0,1,0,0,0
+2025-12-04,haihua888,天津,未触发黑名单部分,5187,0,626,0,0,0,0,0
+2025-12-04,langshun16,安徽,short_call_duration 2s-3times-3days,4660,4660,54,54,0,0,1,1
+2025-12-04,baotai52,辽宁,short_call_duration 2s-3times-3days,247,247,8,8,0,0,0,0
+2025-12-04,xiaohuifu666,湖北,未触发黑名单部分,3583,0,316,0,0,0,0,0
+2025-12-04,xinyongfei666,天津,short_call_duration 2s-3times-3days,1886,1886,58,58,0,0,0,0
+2025-12-04,anying888,广东,未触发黑名单部分,1678,0,180,0,0,0,0,0
+2025-12-04,langshun17,甘肃,short_call_duration 2s-3times-3days,667,667,11,11,0,0,0,0
+2025-12-04,kaishi01,湖北,未触发黑名单部分,20,0,4,0,0,0,0,0
+2025-12-04,jiuwuhua888,贵州,short_call_duration 2s-3times-3days,76639,76639,793,793,3,3,0,0
+2025-12-04,weiqianbao661,湖北,未触发黑名单部分,9724,0,974,0,2,0,0,0
+2025-12-04,meixin888,宁夏,未触发黑名单部分,5,0,0,0,0,0,0,0
+2025-12-04,zhongandai999,安徽,short_call_duration 2s-3times-3days,91960,91960,3909,3909,0,0,0,0
+2025-12-04,zhongandai666,江苏,short_call_duration 2s-3times-3days,8121,8121,231,231,0,0,0,0
+2025-12-04,weiqianbao888,甘肃,short_call_duration 2s-3times-3days,28896,28896,432,432,0,0,0,0
+2025-12-04,jirong666,河北,未触发黑名单部分,18798,0,1918,0,0,0,0,0
+2025-12-04,langshun16,江西,未触发黑名单部分,2647,0,160,0,0,0,0,0
+2025-12-04,kaishi01,内蒙古,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,zhongandai999,河南,short_call_duration 2s-3times-3days,168213,168213,6189,6189,3,3,0,0
+2025-12-04,taoyirong999,黑龙江,short_call_duration 2s-3times-3days,8773,8773,134,134,0,0,0,0
+2025-12-04,langshun20,浙江,未触发黑名单部分,4492,0,377,0,0,0,0,0
+2025-12-04,haofenqi888,山西,short_call_duration 2s-3times-3days,55374,55374,470,470,1,1,0,0
+2025-12-04,weiqianbao333,江西,short_call_duration 2s-3times-3days,37926,37926,504,504,3,3,0,0
+2025-12-04,langshun06,陕西,short_call_duration 2s-3times-3days,35930,35930,449,449,5,5,1,1
+2025-12-04,zhongandai999,山西,short_call_duration 2s-3times-3days,96750,96750,2923,2923,0,0,1,1
+2025-12-04,huirong888,福建,short_call_duration 2s-3times-3days,22113,22113,193,193,2,2,0,0
+2025-12-04,baotai04,山西,short_call_duration 2s-3times-3days,3594,3594,270,270,0,0,0,0
+2025-12-04,taoyirong666,内蒙古,short_call_duration 2s-3times-3days,8,8,0,0,0,0,0,0
+2025-12-04,shuxunda01,北京,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,yuedaibao999,辽宁,short_call_duration 2s-3times-3days,56541,56541,1281,1281,2,2,0,0
+2025-12-04,yuanxiaohua888,福建,short_call_duration 2s-3times-3days,13094,13094,265,265,3,3,1,1
+2025-12-04,baotai10,陕西,short_call_duration 2s-3times-3days,20776,20776,475,475,0,0,0,0
+2025-12-04,jiuwuhua888,重庆,未触发黑名单部分,11756,0,1217,0,0,0,0,0
+2025-12-04,xiaohuifu888,福建,未触发黑名单部分,9699,0,504,0,0,0,0,0
+2025-12-04,baotai27,湖南,未触发黑名单部分,485708,0,39611,0,276,0,3,0
+2025-12-04,jixianghua888,江西,short_call_duration 2s-3times-3days,16698,16698,221,221,1,1,0,0
+2025-12-04,weiqianbao661,重庆,short_call_duration 2s-3times-3days,12554,12554,127,127,0,0,0,0
+2025-12-04,youqian888,江苏,short_call_duration 2s-3times-3days,25403,25403,188,188,1,1,0,0
+2025-12-04,YSH,河北,未触发黑名单部分,7835,0,1671,0,0,0,0,0
+2025-12-04,youqian888,广东,未触发黑名单部分,100164,0,8781,0,1,0,1,0
+2025-12-04,zhongandai999,浙江,未触发黑名单部分,48988,0,7236,0,2,0,0,0
+2025-12-04,baotai52,湖南,未触发黑名单部分,1282,0,245,0,0,0,0,0
+2025-12-04,yunshenghua888,四川,short_call_duration 2s-3times-3days,104062,104062,1987,1987,3,3,1,1
+2025-12-04,haofenqi888,广东,未触发黑名单部分,70413,0,2543,0,0,0,0,0
+2025-12-04,fenqile888,浙江,short_call_duration 2s-3times-3days,2840,2840,55,55,2,2,0,0
+2025-12-04,zhongandai666,辽宁,short_call_duration 2s-3times-3days,2482,2482,66,66,0,0,0,0
+2025-12-04,mayiprd01,内蒙古,未触发黑名单部分,6009,0,373,0,0,0,0,0
+2025-12-04,langshun17,天津,short_call_duration 2s-3times-3days,2004,2004,19,19,0,0,0,0
+2025-12-04,meixin888,江西,short_call_duration 2s-3times-3days,44300,44300,1103,1103,1,1,0,0
+2025-12-04,mayiprd01,山西,未触发黑名单部分,8802,0,419,0,0,0,0,0
+2025-12-04,haihua888,广西,short_call_duration 2s-3times-3days,1803,1803,75,75,0,0,0,0
+2025-12-04,kaishi01,河南,未触发黑名单部分,34,0,11,0,0,0,0,0
+2025-12-04,jiuwuhua888,江西,未触发黑名单部分,20656,0,1994,0,6,0,0,0
+2025-12-04,jiuwuhua888,天津,short_call_duration 2s-3times-3days,11589,11589,90,90,0,0,0,0
+2025-12-04,baotai52,福建,short_call_duration 2s-3times-3days,343,343,10,10,0,0,0,0
+2025-12-04,huirong888,内蒙古,未触发黑名单部分,24,0,0,0,0,0,0,0
+2025-12-04,baotai10,湖北,未触发黑名单部分,45092,0,4874,0,0,0,0,0
+2025-12-04,langshun17,山东,未触发黑名单部分,2504,0,158,0,0,0,0,0
+2025-12-04,yuedaibao666,河南,未触发黑名单部分,31014,0,3184,0,4,0,1,0
+2025-12-04,shuxunda01,天津,short_call_duration 2s-3times-3days,1215,1215,34,34,0,0,0,0
+2025-12-04,qiansandai888,四川,short_call_duration 2s-3times-3days,1421,1421,19,19,0,0,0,0
+2025-12-04,baotai04,甘肃,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,miduoduo888,福建,short_call_duration 2s-3times-3days,125299,125299,1870,1870,2,2,1,1
+2025-12-04,weiqianbao333,上海,未触发黑名单部分,2700,0,176,0,0,0,0,0
+2025-12-04,yuedaibao999,浙江,short_call_duration 2s-3times-3days,202369,202369,7905,7905,3,3,2,2
+2025-12-04,cuncunhua888,内蒙古,short_call_duration 2s-3times-3days,4,4,0,0,0,0,0,0
+2025-12-04,kaishi01,江西,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,zhongandai666,宁夏,short_call_duration 2s-3times-3days,575,575,9,9,0,0,0,0
+2025-12-04,fenqile888,内蒙古,short_call_duration 2s-3times-3days,516,516,11,11,0,0,0,0
+2025-12-04,langshun06,四川,未触发黑名单部分,65174,0,6583,0,4,0,0,0
+2025-12-04,langshun20,安徽,未触发黑名单部分,2634,0,305,0,0,0,0,0
+2025-12-04,langshun17,黑龙江,short_call_duration 2s-3times-3days,11,11,0,0,0,0,0,0
+2025-12-04,langshun08,广东,short_call_duration 2s-3times-3days,35174,35174,1163,1163,1,1,1,1
+2025-12-04,xiaohuifu666,河北,short_call_duration 2s-3times-3days,2900,2900,83,83,0,0,0,0
+2025-12-04,weiqianbao888,上海,未触发黑名单部分,5654,0,774,0,0,0,0,0
+2025-12-04,YSH,重庆,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,weiqianbao888,宁夏,未触发黑名单部分,5580,0,547,0,1,0,0,0
+2025-12-04,shuxunda01,浙江,未触发黑名单部分,8591,0,1405,0,0,0,0,0
+2025-12-04,qiansandai888,重庆,未触发黑名单部分,4672,0,753,0,0,0,0,0
+2025-12-04,yunshenghua888,湖南,未触发黑名单部分,70,0,2,0,0,0,0,0
+2025-12-04,haihua888,吉林,short_call_duration 2s-3times-3days,4,4,0,0,0,0,0,0
+2025-12-04,weiqianbao555,浙江,short_call_duration 2s-3times-3days,163591,163591,6156,6156,7,7,0,0
+2025-12-04,qiansandai888,湖南,short_call_duration 2s-3times-3days,811,811,5,5,0,0,0,0
+2025-12-04,fenqile888,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,baotaitest01,湖南,未触发黑名单部分,2,0,2,0,0,0,0,0
+2025-12-04,kaishi01,重庆,未触发黑名单部分,4,0,1,0,0,0,0,0
+2025-12-04,jirong666,四川,short_call_duration 2s-3times-3days,66094,66094,1483,1483,1,1,0,0
+2025-12-04,zhongandai999,福建,short_call_duration 2s-3times-3days,57283,57283,1786,1786,0,0,0,0
+2025-12-04,weiqianbao333,黑龙江,未触发黑名单部分,4184,0,298,0,0,0,0,0
+2025-12-04,fenqile888,云南,short_call_duration 2s-3times-3days,2471,2471,42,42,0,0,0,0
+2025-12-04,xiaohuifu888,湖北,short_call_duration 2s-3times-3days,4226,4226,105,105,0,0,0,0
+2025-12-04,xiaohuifu888,江苏,未触发黑名单部分,22464,0,1469,0,0,0,0,0
+2025-12-04,jiuwuhua888,湖南,short_call_duration 2s-3times-3days,104287,104287,1547,1547,15,15,0,0
+2025-12-04,zhongandai666,黑龙江,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,黑龙江,未触发黑名单部分,55479,0,1253,0,0,0,0,0
+2025-12-04,langshun16,吉林,short_call_duration 2s-3times-3days,3180,3180,39,39,0,0,0,0
+2025-12-04,baotai52,河北,未触发黑名单部分,1691,0,231,0,0,0,0,0
+2025-12-04,paipaidai661,吉林,short_call_duration 2s-3times-3days,624,624,21,21,0,0,0,0
+2025-12-04,YSH,宁夏,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,yuedaibao666,内蒙古,未触发黑名单部分,6170,0,683,0,0,0,0,0
+2025-12-04,cuncunhua888,天津,short_call_duration 2s-3times-3days,886,886,14,14,0,0,0,0
+2025-12-04,miduoduo888,上海,未触发黑名单部分,10304,0,755,0,0,0,0,0
+2025-12-04,fenqile888,四川,未触发黑名单部分,3800,0,505,0,5,0,0,0
+2025-12-04,weiqianbao888,海南,未触发黑名单部分,5229,0,613,0,1,0,0,0
+2025-12-04,huirong888,四川,short_call_duration 2s-3times-3days,14730,14730,218,218,0,0,0,0
+2025-12-04,weiqianbao333,海南,short_call_duration 2s-3times-3days,24274,24274,140,140,2,2,0,0
+2025-12-04,xiaohuifu666,浙江,未触发黑名单部分,9250,0,1230,0,0,0,0,0
+2025-12-04,youqian888,江西,未触发黑名单部分,1009,0,112,0,0,0,0,0
+2025-12-04,yunshenghua888,新疆,未触发黑名单部分,0,0,0,0,1,0,0,0
+2025-12-04,taoyirong666,黑龙江,short_call_duration 2s-3times-3days,7078,7078,98,98,0,0,0,0
+2025-12-04,taoyirong666,云南,未触发黑名单部分,2334,0,228,0,0,0,0,0
+2025-12-04,yunshenghua888,青海,未触发黑名单部分,6,0,0,0,0,0,0,0
+2025-12-04,langshun20,四川,short_call_duration 2s-3times-3days,16831,16831,221,221,0,0,0,0
+2025-12-04,taoyirong999,广东,short_call_duration 2s-3times-3days,127382,127382,1585,1585,6,6,0,0
+2025-12-04,xiaohuifu666,山西,未触发黑名单部分,2706,0,225,0,0,0,0,0
+2025-12-04,yuedaibao999,海南,short_call_duration 2s-3times-3days,83114,83114,2295,2295,4,4,0,0
+2025-12-04,yuedaibao666,吉林,未触发黑名单部分,8811,0,915,0,0,0,0,0
+2025-12-04,baotai27,福建,short_call_duration 2s-3times-3days,18108,18108,1013,1013,8,8,0,0
+2025-12-04,taoyirong999,山西,未触发黑名单部分,6523,0,318,0,0,0,0,0
+2025-12-04,yuedaibao999,宁夏,short_call_duration 2s-3times-3days,19367,19367,485,485,2,2,0,0
+2025-12-04,zhongandai666,江西,short_call_duration 2s-3times-3days,3017,3017,75,75,0,0,0,0
+2025-12-04,baotai10,湖北,short_call_duration 2s-3times-3days,25017,25017,624,624,0,0,0,0
+2025-12-04,weiqianbao333,陕西,未触发黑名单部分,9847,0,704,0,3,0,0,0
+2025-12-04,youqian888,吉林,未触发黑名单部分,19,0,0,0,0,0,0,0
+2025-12-04,baotai27,贵州,short_call_duration 2s-3times-3days,22424,22424,831,831,5,5,0,0
+2025-12-04,jixianghua888,广西,short_call_duration 2s-3times-3days,30624,30624,398,398,1,1,0,0
+2025-12-04,xinyongfei666,吉林,未触发黑名单部分,5202,0,359,0,0,0,1,0
+2025-12-04,baotai52,重庆,未触发黑名单部分,978,0,200,0,0,0,0,0
+2025-12-04,meixin888,河南,short_call_duration 2s-3times-3days,79166,79166,1609,1609,4,4,1,1
+2025-12-04,YSH,山东,short_call_duration 2s-3times-3days,3665,3665,84,84,0,0,0,0
+2025-12-04,baotai27,天津,未触发黑名单部分,8,0,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,河南,未触发黑名单部分,150395,0,3927,0,7,0,1,0
+2025-12-04,baotai10,云南,short_call_duration 2s-3times-3days,10742,10742,283,283,0,0,0,0
+2025-12-04,langshun06,青海,short_call_duration 2s-3times-3days,3957,3957,72,72,0,0,0,0
+2025-12-04,haihua888,山东,short_call_duration 2s-3times-3days,1096,1096,51,51,0,0,0,0
+2025-12-04,taoyirong666,湖南,short_call_duration 2s-3times-3days,13414,13414,196,196,0,0,0,0
+2025-12-04,weiqianbao888,河南,未触发黑名单部分,21336,0,3075,0,5,0,0,0
+2025-12-04,weiqianbao333,河北,未触发黑名单部分,12166,0,884,0,0,0,0,0
+2025-12-04,yunshenghua888,山东,未触发黑名单部分,74322,0,6715,0,5,0,1,0
+2025-12-04,fenqile888,广东,short_call_duration 2s-3times-3days,7658,7658,88,88,6,6,1,1
+2025-12-04,kaishi01,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,langshun08,吉林,未触发黑名单部分,3187,0,358,0,1,0,0,0
+2025-12-04,baotai10,江西,short_call_duration 2s-3times-3days,15422,15422,430,430,0,0,0,0
+2025-12-04,xinyongfei666,宁夏,未触发黑名单部分,2776,0,230,0,0,0,0,0
+2025-12-04,xinyongfei666,黑龙江,未触发黑名单部分,6072,0,352,0,0,0,0,0
+2025-12-04,qiansandai888,广东,未触发黑名单部分,14819,0,1885,0,0,0,0,0
+2025-12-04,yunshenghua888,福建,未触发黑名单部分,24,0,1,0,0,0,0,0
+2025-12-04,jirong666,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,haihua888,广东,short_call_duration 2s-3times-3days,17026,17026,649,649,1,1,0,0
+2025-12-04,langshun16,甘肃,short_call_duration 2s-3times-3days,2748,2748,52,52,0,0,0,0
+2025-12-04,baotai52,河南,未触发黑名单部分,2382,0,379,0,0,0,0,0
+2025-12-04,cuncunhua888,安徽,未触发黑名单部分,1477,0,249,0,0,0,0,0
+2025-12-04,langshun17,陕西,未触发黑名单部分,3380,0,288,0,0,0,0,0
+2025-12-04,xiaohuifu666,黑龙江,未触发黑名单部分,5,0,0,0,0,0,0,0
+2025-12-04,jirong666,河南,未触发黑名单部分,29753,0,3100,0,0,0,1,0
+2025-12-04,shuxunda01,云南,未触发黑名单部分,5332,0,798,0,0,0,0,0
+2025-12-04,haihua888,云南,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,cuncunhua888,宁夏,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,weiqianbao661,甘肃,short_call_duration 2s-3times-3days,17785,17785,207,207,0,0,0,0
+2025-12-04,meixin888,江苏,short_call_duration 2s-3times-3days,73654,73654,1064,1064,7,7,1,1
+2025-12-04,yuedaibao999,河南,short_call_duration 2s-3times-3days,241434,241434,5230,5230,5,5,2,2
+2025-12-04,langshun16,黑龙江,short_call_duration 2s-3times-3days,1362,1362,19,19,0,0,0,0
+2025-12-04,baotai52,山东,未触发黑名单部分,1790,0,237,0,0,0,0,0
+2025-12-04,weiqianbao661,浙江,未触发黑名单部分,15559,0,1939,0,7,0,0,0
+2025-12-04,langshun16,河北,short_call_duration 2s-3times-3days,2693,2693,45,45,0,0,0,0
+2025-12-04,weiqianbao661,陕西,未触发黑名单部分,8457,0,877,0,1,0,0,0
+2025-12-04,taoyirong999,安徽,short_call_duration 2s-3times-3days,27694,27694,359,359,1,1,1,1
+2025-12-04,meixin888,浙江,short_call_duration 2s-3times-3days,52647,52647,1742,1742,4,4,0,0
+2025-12-04,YSH,江苏,未触发黑名单部分,14685,0,3983,0,1,0,0,0
+2025-12-04,yuedaibao999,广东,short_call_duration 2s-3times-3days,557959,557959,11461,11461,5,5,2,2
+2025-12-04,yuedaibao999,山西,short_call_duration 2s-3times-3days,172095,172095,3865,3865,4,4,1,1
+2025-12-04,weiqianbao333,河南,未触发黑名单部分,14779,0,1202,0,3,0,0,0
+2025-12-04,taoyirong666,河南,short_call_duration 2s-3times-3days,33479,33479,505,505,0,0,0,0
+2025-12-04,meixin888,黑龙江,未触发黑名单部分,8430,0,1036,0,0,0,0,0
+2025-12-04,YSH,湖南,short_call_duration 2s-3times-3days,42,42,0,0,0,0,0,0
+2025-12-04,baotai27,云南,未触发黑名单部分,409480,0,33036,0,290,0,2,0
+2025-12-04,paipaidai661,黑龙江,short_call_duration 2s-3times-3days,471,471,17,17,0,0,0,0
+2025-12-04,langshun06,湖南,short_call_duration 2s-3times-3days,28664,28664,459,459,0,0,1,1
+2025-12-04,meixin888,陕西,short_call_duration 2s-3times-3days,59423,59423,908,908,8,8,1,1
+2025-12-04,weiqianbao555,安徽,short_call_duration 2s-3times-3days,103887,103887,1769,1769,2,2,0,0
+2025-12-04,langshun08,宁夏,short_call_duration 2s-3times-3days,1269,1269,39,39,0,0,0,0
+2025-12-04,taoyirong999,湖南,未触发黑名单部分,17817,0,1408,0,3,0,0,0
+2025-12-04,weiqianbao888,陕西,未触发黑名单部分,12357,0,1545,0,3,0,0,0
+2025-12-04,baotai04,浙江,short_call_duration 2s-3times-3days,1095,1095,51,51,1,1,0,0
+2025-12-04,taoyirong999,湖北,未触发黑名单部分,19130,0,1059,0,1,0,1,0
+2025-12-04,weiqianbao661,内蒙古,未触发黑名单部分,5672,0,640,0,1,0,0,0
+2025-12-04,langshun17,黑龙江,未触发黑名单部分,5,0,2,0,0,0,0,0
+2025-12-04,haozhouzhuan888,天津,short_call_duration 2s-3times-3days,31832,31832,118,118,0,0,0,0
+2025-12-04,haihua888,上海,short_call_duration 2s-3times-3days,10994,10994,246,246,0,0,0,0
+2025-12-04,langshun17,浙江,short_call_duration 2s-3times-3days,6971,6971,210,210,0,0,0,0
+2025-12-04,langshun08,陕西,short_call_duration 2s-3times-3days,7044,7044,119,119,1,1,1,1
+2025-12-04,jixianghua888,湖北,short_call_duration 2s-3times-3days,12248,12248,155,155,0,0,0,0
+2025-12-04,kaishi01,天津,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,江苏,未触发黑名单部分,120603,0,3325,0,4,0,1,0
+2025-12-04,YSH,广西,short_call_duration 2s-3times-3days,7,7,0,0,0,0,0,0
+2025-12-04,langshun08,云南,short_call_duration 2s-3times-3days,7399,7399,156,156,1,1,0,0
+2025-12-04,taoyirong666,陕西,short_call_duration 2s-3times-3days,15630,15630,199,199,2,2,0,0
+2025-12-04,shuxunda01,未知,未触发黑名单部分,12,0,3,0,0,0,0,0
+2025-12-04,paipaidai661,陕西,short_call_duration 2s-3times-3days,1883,1883,49,49,0,0,0,0
+2025-12-04,mayiprd01,云南,short_call_duration 2s-3times-3days,1929,1929,37,37,0,0,0,0
+2025-12-04,xinyongfei666,云南,short_call_duration 2s-3times-3days,5007,5007,88,88,0,0,0,0
+2025-12-04,weiqianbao333,湖南,未触发黑名单部分,19260,0,1638,0,3,0,0,0
+2025-12-04,miduoduo888,山东,未触发黑名单部分,47834,0,3764,0,1,0,0,0
+2025-12-04,jirong666,河南,short_call_duration 2s-3times-3days,83494,83494,1992,1992,1,1,0,0
+2025-12-04,xinyongfei666,安徽,short_call_duration 2s-3times-3days,6131,6131,149,149,0,0,0,0
+2025-12-04,taoyirong999,新疆,未触发黑名单部分,0,0,0,0,1,0,0,0
+2025-12-04,haihua888,安徽,short_call_duration 2s-3times-3days,4426,4426,125,125,0,0,0,0
+2025-12-04,baotai27,辽宁,short_call_duration 2s-3times-3days,5485,5485,250,250,2,2,0,0
+2025-12-04,baotai52,上海,short_call_duration 2s-3times-3days,316,316,7,7,0,0,0,0
+2025-12-04,yunshenghua888,重庆,未触发黑名单部分,15,0,4,0,0,0,0,0
+2025-12-04,langshun16,四川,short_call_duration 2s-3times-3days,13217,13217,177,177,0,0,0,0
+2025-12-04,taoyirong666,吉林,short_call_duration 2s-3times-3days,9532,9532,141,141,1,1,0,0
+2025-12-04,cuncunhua888,四川,未触发黑名单部分,2892,0,558,0,0,0,1,0
+2025-12-04,yuedaibao666,安徽,未触发黑名单部分,13116,0,1367,0,1,0,0,0
+2025-12-04,yuedaibao999,江西,未触发黑名单部分,47001,0,4345,0,4,0,0,0
+2025-12-04,jirong666,广西,未触发黑名单部分,9186,0,956,0,0,0,0,0
+2025-12-04,mayiprd01,江苏,未触发黑名单部分,49342,0,2237,0,15,0,1,0
+2025-12-04,weiqianbao333,河南,short_call_duration 2s-3times-3days,62823,62823,645,645,5,5,0,0
+2025-12-04,baotai04,新疆,未触发黑名单部分,280541,0,14631,0,134,0,0,0
+2025-12-04,haihua888,河南,未触发黑名单部分,20,0,0,0,0,0,0,0
+2025-12-04,jirong666,甘肃,未触发黑名单部分,6054,0,629,0,0,0,0,0
+2025-12-04,paipaidai661,河南,short_call_duration 2s-3times-3days,2557,2557,92,92,2,2,0,0
+2025-12-04,haihua888,四川,short_call_duration 2s-3times-3days,1415,1415,56,56,0,0,0,0
+2025-12-04,weiqianbao555,福建,未触发黑名单部分,109724,0,6763,0,3,0,0,0
+2025-12-04,YSH,上海,short_call_duration 2s-3times-3days,66750,66750,543,543,0,0,0,0
+2025-12-04,zhongandai666,山东,未触发黑名单部分,2610,0,331,0,0,0,0,0
+2025-12-04,taoyirong666,贵州,short_call_duration 2s-3times-3days,10083,10083,168,168,2,2,0,0
+2025-12-04,jiuwuhua888,海南,short_call_duration 2s-3times-3days,26906,26906,205,205,3,3,0,0
+2025-12-04,weiqianbao333,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,jirong666,宁夏,未触发黑名单部分,5,0,1,0,0,0,0,0
+2025-12-04,jirong666,广西,short_call_duration 2s-3times-3days,32543,32543,772,772,1,1,0,0
+2025-12-04,cuncunhua888,陕西,未触发黑名单部分,1704,0,271,0,0,0,0,0
+2025-12-04,qiansandai888,贵州,未触发黑名单部分,3060,0,384,0,0,0,0,0
+2025-12-04,shuxunda01,江苏,未触发黑名单部分,4949,0,905,0,0,0,0,0
+2025-12-04,jixianghua888,天津,未触发黑名单部分,1875,0,249,0,0,0,0,0
+2025-12-04,langshun17,甘肃,未触发黑名单部分,393,0,32,0,0,0,0,0
+2025-12-04,haofenqi888,湖南,未触发黑名单部分,23856,0,938,0,0,0,0,0
+2025-12-04,weiqianbao661,湖南,未触发黑名单部分,20512,0,2084,0,5,0,0,0
+2025-12-04,taoyirong666,海南,short_call_duration 2s-3times-3days,5309,5309,72,72,1,1,0,0
+2025-12-04,kaishi01,广东,未触发黑名单部分,64,0,13,0,0,0,0,0
+2025-12-04,xiaohuifu666,陕西,未触发黑名单部分,2631,0,232,0,0,0,0,0
+2025-12-04,fenqile888,江西,short_call_duration 2s-3times-3days,1346,1346,25,25,1,1,0,0
+2025-12-04,paipaidai661,吉林,未触发黑名单部分,743,0,75,0,0,0,0,0
+2025-12-04,baotaitest01,湖北,未触发黑名单部分,1,0,1,0,0,0,0,0
+2025-12-04,kaishi01,山西,未触发黑名单部分,2,0,1,0,0,0,0,0
+2025-12-04,weiqianbao555,河北,short_call_duration 2s-3times-3days,155863,155863,2787,2787,0,0,0,0
+2025-12-04,yunshenghua888,内蒙古,未触发黑名单部分,11684,0,1265,0,1,0,0,0
+2025-12-04,langshun16,山西,未触发黑名单部分,2552,0,146,0,0,0,0,0
+2025-12-04,zhongandai999,浙江,short_call_duration 2s-3times-3days,136281,136281,7494,7494,8,8,1,1
+2025-12-04,baotai52,山西,未触发黑名单部分,1010,0,142,0,0,0,0,0
+2025-12-04,weiqianbao888,上海,short_call_duration 2s-3times-3days,17432,17432,196,196,0,0,0,0
+2025-12-04,xiaohuifu888,河南,未触发黑名单部分,13218,0,824,0,1,0,0,0
+2025-12-04,taoyirong999,贵州,未触发黑名单部分,21078,0,1246,0,2,0,0,0
+2025-12-04,langshun17,辽宁,未触发黑名单部分,2533,0,172,0,1,0,0,0
+2025-12-04,cuncunhua888,辽宁,未触发黑名单部分,1087,0,184,0,1,0,0,0
+2025-12-04,youqian888,江苏,未触发黑名单部分,16168,0,1172,0,0,0,0,0
+2025-12-04,shuxunda01,福建,short_call_duration 2s-3times-3days,4089,4089,119,119,0,0,0,0
+2025-12-04,qiansandai888,广西,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,miduoduo888,陕西,short_call_duration 2s-3times-3days,133106,133106,2062,2062,7,7,0,0
+2025-12-04,weiqianbao555,上海,未触发黑名单部分,38443,0,1814,0,0,0,1,0
+2025-12-04,jiuwuhua888,辽宁,未触发黑名单部分,10964,0,905,0,2,0,0,0
+2025-12-04,weiqianbao888,辽宁,short_call_duration 2s-3times-3days,15928,15928,270,270,2,2,0,0
+2025-12-04,xinyongfei666,山西,short_call_duration 2s-3times-3days,7403,7403,158,158,0,0,0,0
+2025-12-04,haozhouzhuan888,浙江,short_call_duration 2s-3times-3days,166067,166067,1630,1630,3,3,0,0
+2025-12-04,langshun16,江苏,short_call_duration 2s-3times-3days,24435,24435,295,295,1,1,0,0
+2025-12-04,shuxunda01,贵州,未触发黑名单部分,3848,0,436,0,0,0,0,0
+2025-12-04,meixin888,湖北,未触发黑名单部分,19498,0,2324,0,1,0,1,0
+2025-12-04,langshun08,河南,short_call_duration 2s-3times-3days,4788,4788,102,102,0,0,0,0
+2025-12-04,xiaohuifu888,黑龙江,未触发黑名单部分,25,0,0,0,0,0,0,0
+2025-12-04,YSH,江苏,short_call_duration 2s-3times-3days,8223,8223,335,335,7,7,0,0
+2025-12-04,baotai27,河北,short_call_duration 2s-3times-3days,99,99,0,0,0,0,0,0
+2025-12-04,zhongandai999,湖北,未触发黑名单部分,28673,0,4479,0,0,0,0,0
+2025-12-04,langshun16,湖南,short_call_duration 2s-3times-3days,3706,3706,77,77,0,0,0,0
+2025-12-04,huirong888,安徽,未触发黑名单部分,255,0,36,0,0,0,0,0
+2025-12-04,langshun17,广西,short_call_duration 2s-3times-3days,3941,3941,77,77,0,0,0,0
+2025-12-04,weiqianbao888,吉林,未触发黑名单部分,5996,0,849,0,2,0,0,0
+2025-12-04,haozhouzhuan888,云南,未触发黑名单部分,14,0,2,0,0,0,0,0
+2025-12-04,yuedaibao666,四川,未触发黑名单部分,27539,0,2564,0,2,0,1,0
+2025-12-04,yuedaibao999,贵州,未触发黑名单部分,56565,0,4876,0,1,0,1,0
+2025-12-04,haihua888,福建,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,langshun06,云南,short_call_duration 2s-3times-3days,11826,11826,249,249,3,3,0,0
+2025-12-04,youqian888,河北,未触发黑名单部分,5204,0,415,0,0,0,0,0
+2025-12-04,langshun06,安徽,未触发黑名单部分,22544,0,1621,0,1,0,1,0
+2025-12-04,fenqile888,湖北,short_call_duration 2s-3times-3days,3120,3120,29,29,2,2,0,0
+2025-12-04,qiansandai888,山东,short_call_duration 2s-3times-3days,1136,1136,12,12,0,0,0,0
+2025-12-04,yunshenghua888,云南,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,baotai04,四川,未触发黑名单部分,52245,0,5170,0,21,0,0,0
+2025-12-04,zhongandai999,内蒙古,short_call_duration 2s-3times-3days,51288,51288,1782,1782,0,0,0,0
+2025-12-04,baotai10,吉林,short_call_duration 2s-3times-3days,8860,8860,192,192,0,0,0,0
+2025-12-04,huirong888,河北,short_call_duration 2s-3times-3days,16301,16301,279,279,0,0,0,0
+2025-12-04,xinyongfei666,湖南,short_call_duration 2s-3times-3days,7208,7208,181,181,0,0,0,0
+2025-12-04,YSH,浙江,short_call_duration 2s-3times-3days,8322,8322,486,486,3,3,0,0
+2025-12-04,qiansandai888,湖南,未触发黑名单部分,1011,0,91,0,0,0,0,0
+2025-12-04,yunshenghua888,江苏,short_call_duration 2s-3times-3days,112007,112007,1703,1703,7,7,0,0
+2025-12-04,miduoduo888,广东,未触发黑名单部分,190986,0,17384,0,5,0,1,0
+2025-12-04,weiqianbao661,山东,short_call_duration 2s-3times-3days,35576,35576,299,299,2,2,0,0
+2025-12-04,langshun16,上海,未触发黑名单部分,7531,0,398,0,0,0,0,0
+2025-12-04,fenqile888,辽宁,short_call_duration 2s-3times-3days,1117,1117,9,9,0,0,0,0
+2025-12-04,huirong888,河南,short_call_duration 2s-3times-3days,13323,13323,119,119,3,3,0,0
+2025-12-04,xiaohuifu666,安徽,未触发黑名单部分,3753,0,619,0,0,0,0,0
+2025-12-04,yuedaibao666,辽宁,未触发黑名单部分,12379,0,1391,0,1,0,0,0
+2025-12-04,fenqile888,河南,short_call_duration 2s-3times-3days,4379,4379,73,73,2,2,0,0
+2025-12-04,miduoduo888,福建,未触发黑名单部分,51648,0,3855,0,2,0,0,0
+2025-12-04,anying888,上海,未触发黑名单部分,5477,0,661,0,0,0,0,0
+2025-12-04,zhongandai999,湖南,short_call_duration 2s-3times-3days,108121,108121,3894,3894,1,1,1,1
+2025-12-04,zhongandai999,江苏,未触发黑名单部分,50140,0,7921,0,0,0,1,0
+2025-12-04,zhongandai999,云南,short_call_duration 2s-3times-3days,19474,19474,709,709,0,0,0,0
+2025-12-04,haihua888,广东,未触发黑名单部分,31339,0,5764,0,1,0,0,0
+2025-12-04,cuncunhua888,福建,未触发黑名单部分,1690,0,226,0,0,0,0,0
+2025-12-04,haozhouzhuan888,上海,short_call_duration 2s-3times-3days,69267,69267,158,158,0,0,1,1
+2025-12-04,jiuwuhua888,湖南,未触发黑名单部分,39507,0,4038,0,3,0,0,0
+2025-12-04,baotai10,江西,未触发黑名单部分,31274,0,3440,0,0,0,0,0
+2025-12-04,baotai10,四川,未触发黑名单部分,58227,0,6767,0,2,0,0,0
+2025-12-04,haofenqi888,广东,short_call_duration 2s-3times-3days,133128,133128,1197,1197,1,1,1,1
+2025-12-04,fenqile888,山西,short_call_duration 2s-3times-3days,2271,2271,29,29,1,1,1,1
+2025-12-04,zhongandai666,广西,short_call_duration 2s-3times-3days,697,697,16,16,0,0,0,0
+2025-12-04,xinyongfei666,天津,未触发黑名单部分,3593,0,221,0,0,0,0,0
+2025-12-04,YSH,天津,short_call_duration 2s-3times-3days,4730,4730,140,140,0,0,0,0
+2025-12-04,mayiprd01,四川,未触发黑名单部分,24260,0,1261,0,10,0,0,0
+2025-12-04,weiqianbao888,湖南,未触发黑名单部分,27043,0,3914,0,7,0,0,0
+2025-12-04,xinyongfei666,宁夏,short_call_duration 2s-3times-3days,984,984,21,21,0,0,0,0
+2025-12-04,baotai10,河北,short_call_duration 2s-3times-3days,33811,33811,910,910,0,0,0,0
+2025-12-04,langshun17,广西,未触发黑名单部分,3214,0,275,0,1,0,1,0
+2025-12-04,YSH,青海,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,huirong888,海南,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,miduoduo888,黑龙江,未触发黑名单部分,23594,0,1820,0,0,0,0,0
+2025-12-04,yuedaibao666,广东,short_call_duration 2s-3times-3days,124049,124049,2546,2546,1,1,0,0
+2025-12-04,xinyongfei666,河北,未触发黑名单部分,18599,0,1123,0,0,0,0,0
+2025-12-04,haofenqi888,陕西,未触发黑名单部分,18255,0,633,0,0,0,0,0
+2025-12-04,cuncunhua888,江西,short_call_duration 2s-3times-3days,2031,2031,58,58,1,1,0,0
+2025-12-04,taoyirong666,四川,short_call_duration 2s-3times-3days,16620,16620,210,210,0,0,0,0
+2025-12-04,baotai04,浙江,未触发黑名单部分,23968,0,1454,0,12,0,0,0
+2025-12-04,yuanxiaohua888,广东,未触发黑名单部分,24655,0,3785,0,8,0,0,0
+2025-12-04,yuedaibao999,山东,short_call_duration 2s-3times-3days,255201,255201,4801,4801,5,5,0,0
+2025-12-04,miduoduo888,辽宁,short_call_duration 2s-3times-3days,40407,40407,676,676,3,3,0,0
+2025-12-04,zhongandai999,内蒙古,未触发黑名单部分,12811,0,2165,0,0,0,0,0
+2025-12-04,taoyirong999,江苏,未触发黑名单部分,32619,0,1982,0,3,0,0,0
+2025-12-04,cuncunhua888,广西,short_call_duration 2s-3times-3days,7485,7485,164,164,0,0,1,1
+2025-12-04,qiansandai888,黑龙江,未触发黑名单部分,284,0,25,0,0,0,0,0
+2025-12-04,miduoduo888,贵州,short_call_duration 2s-3times-3days,113925,113925,1764,1764,3,3,0,0
+2025-12-04,xinyongfei666,湖北,未触发黑名单部分,14455,0,929,0,0,0,0,0
+2025-12-04,cuncunhua888,上海,未触发黑名单部分,755,0,108,0,0,0,0,0
+2025-12-04,weiqianbao661,广东,short_call_duration 2s-3times-3days,118680,118680,1235,1235,10,10,0,0
+2025-12-04,haozhouzhuan888,浙江,未触发黑名单部分,113463,0,5764,0,2,0,0,0
+2025-12-04,zhongandai999,甘肃,未触发黑名单部分,9802,0,1475,0,0,0,0,0
+2025-12-04,jirong666,福建,未触发黑名单部分,15756,0,1784,0,0,0,0,0
+2025-12-04,jirong666,辽宁,未触发黑名单部分,9355,0,1131,0,0,0,0,0
+2025-12-04,langshun20,江苏,short_call_duration 2s-3times-3days,37965,37965,505,505,1,1,0,0
+2025-12-04,youqian888,云南,short_call_duration 2s-3times-3days,9034,9034,113,113,1,1,0,0
+2025-12-04,xiaohuifu666,天津,未触发黑名单部分,862,0,63,0,0,0,0,0
+2025-12-04,baotai27,贵州,未触发黑名单部分,248276,0,13167,0,86,0,0,0
+2025-12-04,zhongandai999,广东,未触发黑名单部分,88128,0,14290,0,0,0,0,0
+2025-12-04,yuedaibao666,安徽,short_call_duration 2s-3times-3days,25207,25207,547,547,1,1,1,1
+2025-12-04,langshun06,河北,short_call_duration 2s-3times-3days,21241,21241,362,362,0,0,0,0
+2025-12-04,baotai52,四川,未触发黑名单部分,1097,0,154,0,0,0,0,0
+2025-12-04,kaishi01,吉林,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,taoyirong999,辽宁,未触发黑名单部分,7318,0,425,0,1,0,0,0
+2025-12-04,langshun20,浙江,short_call_duration 2s-3times-3days,16144,16144,498,498,2,2,0,0
+2025-12-04,xiaohuifu888,四川,short_call_duration 2s-3times-3days,4724,4724,102,102,0,0,0,0
+2025-12-04,weiqianbao661,福建,未触发黑名单部分,9810,0,970,0,1,0,0,0
+2025-12-04,cuncunhua888,浙江,未触发黑名单部分,2318,0,404,0,2,0,0,0
+2025-12-04,YSH,河南,未触发黑名单部分,84,0,1,0,0,0,0,0
+2025-12-04,baotai27,湖北,未触发黑名单部分,300013,0,20419,0,153,0,4,0
+2025-12-04,baotai04,海南,short_call_duration 2s-3times-3days,979,979,39,39,0,0,0,0
+2025-12-04,haozhouzhuan888,四川,未触发黑名单部分,105002,0,3588,0,2,0,0,0
+2025-12-04,yuedaibao999,重庆,short_call_duration 2s-3times-3days,83524,83524,1846,1846,3,3,2,2
+2025-12-04,jirong666,山东,未触发黑名单部分,23892,0,2257,0,0,0,0,0
+2025-12-04,weiqianbao661,辽宁,未触发黑名单部分,6178,0,633,0,1,0,0,0
+2025-12-04,anying888,安徽,未触发黑名单部分,3165,0,450,0,0,0,0,0
+2025-12-04,xiaohuifu888,黑龙江,short_call_duration 2s-3times-3days,5,5,0,0,0,0,0,0
+2025-12-04,youqian888,浙江,未触发黑名单部分,14857,0,1602,0,1,0,0,0
+2025-12-04,jiuwuhua888,江西,short_call_duration 2s-3times-3days,48396,48396,792,792,5,5,0,0
+2025-12-04,weiqianbao888,广东,未触发黑名单部分,59778,0,8726,0,6,0,0,0
+2025-12-04,weiqianbao888,陕西,short_call_duration 2s-3times-3days,44171,44171,513,513,5,5,0,0
+2025-12-04,haozhouzhuan888,福建,未触发黑名单部分,108147,0,2518,0,2,0,0,0
+2025-12-04,baotai10,黑龙江,未触发黑名单部分,25194,0,2314,0,0,0,0,0
+2025-12-04,huirong888,山东,short_call_duration 2s-3times-3days,7966,7966,97,97,0,0,0,0
+2025-12-04,yuanxiaohua888,四川,short_call_duration 2s-3times-3days,17798,17798,377,377,4,4,0,0
+2025-12-04,kaishi01,四川,未触发黑名单部分,15,0,0,0,0,0,0,0
+2025-12-04,meixin888,天津,short_call_duration 2s-3times-3days,10576,10576,191,191,0,0,0,0
+2025-12-04,YSH,甘肃,short_call_duration 2s-3times-3days,3,3,0,0,0,0,0,0
+2025-12-04,zhongandai666,山西,short_call_duration 2s-3times-3days,3981,3981,94,94,0,0,0,0
+2025-12-04,cuncunhua888,浙江,short_call_duration 2s-3times-3days,3971,3971,119,119,0,0,0,0
+2025-12-04,shuxunda01,甘肃,未触发黑名单部分,2027,0,283,0,0,0,0,0
+2025-12-04,yuedaibao999,甘肃,未触发黑名单部分,28202,0,3218,0,0,0,0,0
+2025-12-04,langshun06,天津,short_call_duration 2s-3times-3days,18602,18602,195,195,0,0,0,0
+2025-12-04,weiqianbao888,江苏,未触发黑名单部分,21139,0,2911,0,2,0,0,0
+2025-12-04,YSH,安徽,short_call_duration 2s-3times-3days,3607,3607,127,127,1,1,0,0
+2025-12-04,langshun06,海南,short_call_duration 2s-3times-3days,5598,5598,109,109,0,0,0,0
+2025-12-04,taoyirong999,甘肃,short_call_duration 2s-3times-3days,11470,11470,158,158,0,0,0,0
+2025-12-04,jixianghua888,青海,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,baotai10,广东,未触发黑名单部分,113592,0,13399,0,0,0,2,0
+2025-12-04,shuxunda01,广东,未触发黑名单部分,15937,0,2619,0,0,0,0,0
+2025-12-04,anying888,广西,未触发黑名单部分,343,0,30,0,0,0,0,0
+2025-12-04,yuedaibao999,江苏,未触发黑名单部分,77138,0,7026,0,3,0,0,0
+2025-12-04,shuxunda01,辽宁,short_call_duration 2s-3times-3days,2558,2558,80,80,1,1,0,0
+2025-12-04,taoyirong999,广西,未触发黑名单部分,18478,0,1003,0,1,0,1,0
+2025-12-04,shuxunda01,辽宁,未触发黑名单部分,2884,0,458,0,0,0,0,0
+2025-12-04,weiqianbao555,浙江,未触发黑名单部分,139076,0,16023,0,3,0,1,0
+2025-12-04,jirong666,河北,short_call_duration 2s-3times-3days,63066,63066,1370,1370,0,0,1,1
+2025-12-04,taoyirong666,天津,short_call_duration 2s-3times-3days,7334,7334,55,55,0,0,0,0
+2025-12-04,shuxunda01,天津,未触发黑名单部分,1078,0,121,0,0,0,0,0
+2025-12-04,fenqile888,天津,short_call_duration 2s-3times-3days,52,52,2,2,0,0,0,0
+2025-12-04,haofenqi888,福建,short_call_duration 2s-3times-3days,47018,47018,395,395,2,2,0,0
+2025-12-04,weiqianbao661,湖南,short_call_duration 2s-3times-3days,44058,44058,552,552,9,9,0,0
+2025-12-04,baotai10,山西,short_call_duration 2s-3times-3days,23957,23957,601,601,0,0,0,0
+2025-12-04,anying888,陕西,未触发黑名单部分,1803,0,239,0,1,0,0,0
+2025-12-04,zhongandai666,河南,short_call_duration 2s-3times-3days,5982,5982,168,168,2,2,0,0
+2025-12-04,langshun17,江苏,未触发黑名单部分,6153,0,428,0,0,0,0,0
+2025-12-04,yunshenghua888,海南,未触发黑名单部分,6,0,0,0,0,0,0,0
+2025-12-04,yunshenghua888,河南,未触发黑名单部分,63893,0,6559,0,10,0,1,0
+2025-12-04,baotai52,江苏,未触发黑名单部分,2279,0,328,0,0,0,0,0
+2025-12-04,miduoduo888,湖南,未触发黑名单部分,95386,0,8738,0,5,0,0,0
+2025-12-04,weiqianbao333,黑龙江,short_call_duration 2s-3times-3days,15964,15964,167,167,0,0,0,0
+2025-12-04,baotai27,陕西,未触发黑名单部分,352128,0,26064,0,204,0,2,0
+2025-12-04,jixianghua888,湖南,short_call_duration 2s-3times-3days,30473,30473,403,403,3,3,0,0
+2025-12-04,shuxunda01,黑龙江,short_call_duration 2s-3times-3days,1472,1472,53,53,0,0,0,0
+2025-12-04,youqian888,湖北,未触发黑名单部分,684,0,65,0,0,0,0,0
+2025-12-04,haozhouzhuan888,云南,short_call_duration 2s-3times-3days,9,9,0,0,0,0,0,0
+2025-12-04,haofenqi888,内蒙古,未触发黑名单部分,12782,0,421,0,0,0,0,0
+2025-12-04,baotaitest01,河北,未触发黑名单部分,2,0,2,0,0,0,0,0
+2025-12-04,jiuwuhua888,四川,short_call_duration 2s-3times-3days,93758,93758,1173,1173,2,2,1,1
+2025-12-04,taoyirong999,福建,未触发黑名单部分,19724,0,1008,0,1,0,0,0
+2025-12-04,baotai04,安徽,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,langshun08,上海,short_call_duration 2s-3times-3days,9439,9439,149,149,0,0,0,0
+2025-12-04,yuanxiaohua888,湖北,未触发黑名单部分,5524,0,632,0,1,0,0,0
+2025-12-04,meixin888,甘肃,未触发黑名单部分,9,0,0,0,0,0,0,0
+2025-12-04,youqian888,广西,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,zhongandai999,贵州,未触发黑名单部分,9,0,0,0,0,0,0,0
+2025-12-04,weiqianbao888,广西,short_call_duration 2s-3times-3days,78901,78901,1073,1073,4,4,0,0
+2025-12-04,yuedaibao666,江苏,未触发黑名单部分,28951,0,2586,0,1,0,0,0
+2025-12-04,weiqianbao888,吉林,short_call_duration 2s-3times-3days,14650,14650,241,241,2,2,0,0
+2025-12-04,jiuwuhua888,黑龙江,未触发黑名单部分,10700,0,836,0,0,0,0,0
+2025-12-04,langshun17,重庆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,jixianghua888,安徽,short_call_duration 2s-3times-3days,10903,10903,128,128,0,0,1,1
+2025-12-04,baotai04,河南,short_call_duration 2s-3times-3days,2614,2614,145,145,5,5,0,0
+2025-12-04,jixianghua888,宁夏,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,weiqianbao555,安徽,未触发黑名单部分,67420,0,5478,0,0,0,0,0
+2025-12-04,haihua888,上海,未触发黑名单部分,8160,0,1416,0,0,0,0,0
+2025-12-04,yuanxiaohua888,宁夏,short_call_duration 2s-3times-3days,2862,2862,79,79,0,0,0,0
+2025-12-04,huirong888,湖南,未触发黑名单部分,3883,0,433,0,2,0,0,0
+2025-12-04,zhongandai999,山东,short_call_duration 2s-3times-3days,168068,168068,5780,5780,0,0,1,1
+2025-12-04,weiqianbao661,陕西,short_call_duration 2s-3times-3days,30146,30146,356,356,9,9,0,0
+2025-12-04,langshun20,江苏,未触发黑名单部分,13057,0,986,0,1,0,0,0
+2025-12-04,weiqianbao333,浙江,未触发黑名单部分,13422,0,1230,0,3,0,0,0
+2025-12-04,yuedaibao999,江苏,short_call_duration 2s-3times-3days,267145,267145,4474,4474,7,7,1,1
+2025-12-04,zhongandai999,宁夏,short_call_duration 2s-3times-3days,15372,15372,644,644,0,0,0,0
+2025-12-04,jiuwuhua888,青海,未触发黑名单部分,4458,0,521,0,0,0,0,0
+2025-12-04,langshun20,湖北,未触发黑名单部分,2171,0,155,0,0,0,0,0
+2025-12-04,weiqianbao333,青海,short_call_duration 2s-3times-3days,6287,6287,101,101,1,1,0,0
+2025-12-04,haihua888,辽宁,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,weiqianbao333,宁夏,short_call_duration 2s-3times-3days,10149,10149,144,144,0,0,0,0
+2025-12-04,yuedaibao666,福建,未触发黑名单部分,20203,0,1672,0,0,0,0,0
+2025-12-04,paipaidai661,山东,short_call_duration 2s-3times-3days,4067,4067,144,144,0,0,0,0
+2025-12-04,weiqianbao333,四川,short_call_duration 2s-3times-3days,75461,75461,692,692,2,2,0,0
+2025-12-04,shuxunda01,宁夏,short_call_duration 2s-3times-3days,2112,2112,89,89,0,0,0,0
+2025-12-04,taoyirong666,宁夏,未触发黑名单部分,362,0,38,0,0,0,0,0
+2025-12-04,taoyirong999,河北,short_call_duration 2s-3times-3days,26990,26990,384,384,0,0,0,0
+2025-12-04,xinyongfei666,陕西,short_call_duration 2s-3times-3days,5330,5330,125,125,0,0,0,0
+2025-12-04,mayiprd01,陕西,未触发黑名单部分,28816,0,1831,0,13,0,1,0
+2025-12-04,langshun06,福建,short_call_duration 2s-3times-3days,10067,10067,160,160,0,0,0,0
+2025-12-04,paipaidai661,江苏,short_call_duration 2s-3times-3days,6783,6783,266,266,0,0,0,0
+2025-12-04,xiaohuifu888,江西,short_call_duration 2s-3times-3days,3526,3526,97,97,0,0,0,0
+2025-12-04,baotai10,宁夏,未触发黑名单部分,7424,0,844,0,0,0,0,0
+2025-12-04,langshun20,云南,未触发黑名单部分,2,0,1,0,0,0,0,0
+2025-12-04,weiqianbao333,贵州,short_call_duration 2s-3times-3days,69470,69470,584,584,2,2,0,0
+2025-12-04,taoyirong666,浙江,未触发黑名单部分,9292,0,1070,0,2,0,0,0
+2025-12-04,anying888,湖北,未触发黑名单部分,1716,0,195,0,1,0,0,0
+2025-12-04,shuxunda01,吉林,未触发黑名单部分,1481,0,228,0,0,0,0,0
+2025-12-04,anying888,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,miduoduo888,山东,short_call_duration 2s-3times-3days,144353,144353,1930,1930,4,4,0,0
+2025-12-04,weiqianbao555,黑龙江,short_call_duration 2s-3times-3days,21368,21368,459,459,0,0,0,0
+2025-12-04,langshun20,重庆,未触发黑名单部分,2177,0,166,0,0,0,0,0
+2025-12-04,meixin888,甘肃,short_call_duration 2s-3times-3days,8,8,2,2,0,0,0,0
+2025-12-04,jiuwuhua888,广东,short_call_duration 2s-3times-3days,245153,245153,3208,3208,13,13,1,1
+2025-12-04,anying888,贵州,未触发黑名单部分,9011,0,1010,0,0,0,0,0
+2025-12-04,baotai04,广西,short_call_duration 2s-3times-3days,2379,2379,140,140,2,2,0,0
+2025-12-04,jixianghua888,吉林,未触发黑名单部分,1674,0,210,0,1,0,0,0
+2025-12-04,jixianghua888,甘肃,未触发黑名单部分,6,0,0,0,0,0,0,0
+2025-12-04,baotai27,山东,未触发黑名单部分,177844,0,11170,0,85,0,0,0
+2025-12-04,yuedaibao666,辽宁,short_call_duration 2s-3times-3days,17636,17636,421,421,1,1,0,0
+2025-12-04,xiaohuifu888,山东,short_call_duration 2s-3times-3days,7448,7448,119,119,0,0,0,0
+2025-12-04,jixianghua888,陕西,未触发黑名单部分,3255,0,334,0,0,0,0,0
+2025-12-04,fenqile888,湖北,未触发黑名单部分,3311,0,301,0,1,0,0,0
+2025-12-04,anying888,海南,short_call_duration 2s-3times-3days,73,73,2,2,0,0,0,0
+2025-12-04,yuedaibao666,青海,未触发黑名单部分,5,0,0,0,0,0,0,0
+2025-12-04,cuncunhua888,广西,未触发黑名单部分,3595,0,531,0,3,0,0,0
+2025-12-04,meixin888,黑龙江,short_call_duration 2s-3times-3days,19973,19973,478,478,0,0,0,0
+2025-12-04,haihua888,天津,short_call_duration 2s-3times-3days,3988,3988,120,120,0,0,0,0
+2025-12-04,weiqianbao555,天津,未触发黑名单部分,15887,0,1011,0,0,0,0,0
+2025-12-04,weiqianbao888,甘肃,未触发黑名单部分,8797,0,1157,0,0,0,0,0
+2025-12-04,cuncunhua888,江苏,short_call_duration 2s-3times-3days,4936,4936,112,112,2,2,0,0
+2025-12-04,fenqile888,云南,未触发黑名单部分,4135,0,549,0,0,0,0,0
+2025-12-04,haihua888,青海,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,weiqianbao888,黑龙江,未触发黑名单部分,6761,0,950,0,0,0,0,0
+2025-12-04,youqian888,四川,未触发黑名单部分,35274,0,7588,0,3,0,0,0
+2025-12-04,haofenqi888,辽宁,未触发黑名单部分,16837,0,725,0,0,0,0,0
+2025-12-04,yunshenghua888,重庆,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,langshun06,浙江,未触发黑名单部分,72331,0,7338,0,4,0,1,0
+2025-12-04,paipaidai661,福建,未触发黑名单部分,2468,0,206,0,0,0,0,0
+2025-12-04,jixianghua888,江苏,short_call_duration 2s-3times-3days,44334,44334,457,457,4,4,0,0
+2025-12-04,yunshenghua888,天津,short_call_duration 2s-3times-3days,31827,31827,596,596,0,0,0,0
+2025-12-04,langshun08,江西,short_call_duration 2s-3times-3days,2536,2536,81,81,1,1,1,1
+2025-12-04,paipaidai661,重庆,short_call_duration 2s-3times-3days,544,544,17,17,0,0,0,0
+2025-12-04,meixin888,山东,short_call_duration 2s-3times-3days,68641,68641,1037,1037,3,3,0,0
+2025-12-04,baotai10,山东,short_call_duration 2s-3times-3days,38949,38949,1030,1030,0,0,0,0
+2025-12-04,jixianghua888,福建,short_call_duration 2s-3times-3days,9,9,0,0,0,0,0,0
+2025-12-04,haihua888,江苏,short_call_duration 2s-3times-3days,3422,3422,144,144,1,1,0,0
+2025-12-04,jirong666,陕西,未触发黑名单部分,11601,0,1135,0,0,0,0,0
+2025-12-04,haozhouzhuan888,海南,short_call_duration 2s-3times-3days,4,4,0,0,0,0,0,0
+2025-12-04,taoyirong999,海南,short_call_duration 2s-3times-3days,20553,20553,272,272,3,3,0,0
+2025-12-04,haozhouzhuan888,贵州,short_call_duration 2s-3times-3days,123944,123944,378,378,0,0,0,0
+2025-12-04,weiqianbao555,河南,未触发黑名单部分,126910,0,9568,0,8,0,2,0
+2025-12-04,taoyirong999,广西,short_call_duration 2s-3times-3days,38661,38661,461,461,1,1,0,0
+2025-12-04,taoyirong999,甘肃,未触发黑名单部分,4575,0,366,0,0,0,0,0
+2025-12-04,langshun06,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,weiqianbao888,海南,short_call_duration 2s-3times-3days,18589,18589,174,174,2,2,0,0
+2025-12-04,shuxunda01,江西,未触发黑名单部分,2187,0,326,0,0,0,0,0
+2025-12-04,baotai10,湖南,short_call_duration 2s-3times-3days,25005,25005,642,642,0,0,1,1
+2025-12-04,zhongandai999,安徽,未触发黑名单部分,29946,0,6847,0,0,0,0,0
+2025-12-04,qiansandai888,贵州,short_call_duration 2s-3times-3days,1154,1154,15,15,0,0,0,0
+2025-12-04,langshun17,安徽,未触发黑名单部分,876,0,48,0,0,0,0,0
+2025-12-04,shuxunda01,宁夏,未触发黑名单部分,1225,0,249,0,0,0,0,0
+2025-12-04,langshun16,广东,short_call_duration 2s-3times-3days,7,7,0,0,0,0,0,0
+2025-12-04,xiaohuifu666,河南,short_call_duration 2s-3times-3days,3633,3633,107,107,2,2,0,0
+2025-12-04,haofenqi888,黑龙江,未触发黑名单部分,12246,0,427,0,0,0,0,0
+2025-12-04,shuxunda01,安徽,未触发黑名单部分,2457,0,438,0,0,0,0,0
+2025-12-04,paipaidai661,内蒙古,short_call_duration 2s-3times-3days,1229,1229,35,35,0,0,0,0
+2025-12-04,fenqile888,宁夏,未触发黑名单部分,294,0,24,0,1,0,0,0
+2025-12-04,miduoduo888,四川,short_call_duration 2s-3times-3days,177359,177359,2744,2744,4,4,0,0
+2025-12-04,cuncunhua888,陕西,short_call_duration 2s-3times-3days,4398,4398,99,99,1,1,0,0
+2025-12-04,taoyirong666,陕西,未触发黑名单部分,4458,0,427,0,0,0,0,0
+2025-12-04,weiqianbao888,江西,未触发黑名单部分,11791,0,1382,0,5,0,0,0
+2025-12-04,yuanxiaohua888,吉林,未触发黑名单部分,1823,0,228,0,1,0,0,0
+2025-12-04,baotai10,陕西,未触发黑名单部分,38480,0,3846,0,1,0,0,0
+2025-12-04,haozhouzhuan888,辽宁,未触发黑名单部分,51725,0,1325,0,1,0,0,0
+2025-12-04,huirong888,陕西,未触发黑名单部分,1813,0,203,0,0,0,0,0
+2025-12-04,yuedaibao999,甘肃,short_call_duration 2s-3times-3days,80083,80083,2231,2231,0,0,0,0
+2025-12-04,shuxunda01,江苏,short_call_duration 2s-3times-3days,5147,5147,138,138,0,0,0,0
+2025-12-04,haozhouzhuan888,天津,未触发黑名单部分,12999,0,295,0,0,0,0,0
+2025-12-04,weiqianbao661,吉林,short_call_duration 2s-3times-3days,10938,10938,132,132,3,3,0,0
+2025-12-04,fenqile888,江西,未触发黑名单部分,2500,0,240,0,5,0,0,0
+2025-12-04,xiaohuifu888,内蒙古,short_call_duration 2s-3times-3days,2221,2221,52,52,0,0,0,0
+2025-12-04,baotai27,河北,未触发黑名单部分,271,0,1,0,0,0,0,0
+2025-12-04,youqian888,安徽,未触发黑名单部分,501,0,38,0,0,0,0,0
+2025-12-04,kaishi01,辽宁,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,langshun06,山东,short_call_duration 2s-3times-3days,47592,47592,553,553,1,1,0,0
+2025-12-04,weiqianbao661,江西,未触发黑名单部分,9917,0,934,0,1,0,0,0
+2025-12-04,meixin888,内蒙古,short_call_duration 2s-3times-3days,38,38,0,0,0,0,0,0
+2025-12-04,paipaidai661,福建,short_call_duration 2s-3times-3days,1624,1624,57,57,0,0,0,0
+2025-12-04,langshun08,辽宁,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,xiaohuifu666,广东,short_call_duration 2s-3times-3days,4557,4557,156,156,0,0,0,0
+2025-12-04,haozhouzhuan888,江西,未触发黑名单部分,62677,0,1720,0,3,0,0,0
+2025-12-04,weiqianbao888,贵州,未触发黑名单部分,17147,0,2196,0,1,0,0,0
+2025-12-04,haozhouzhuan888,四川,short_call_duration 2s-3times-3days,217158,217158,935,935,3,3,0,0
+2025-12-04,zhongandai999,山西,未触发黑名单部分,22124,0,2790,0,0,0,0,0
+2025-12-04,cuncunhua888,天津,未触发黑名单部分,414,0,85,0,0,0,0,0
+2025-12-04,weiqianbao555,青海,short_call_duration 2s-3times-3days,11651,11651,315,315,0,0,0,0
+2025-12-04,zhongandai666,浙江,未触发黑名单部分,4770,0,746,0,3,0,0,0
+2025-12-04,fenqile888,浙江,未触发黑名单部分,3986,0,572,0,1,0,0,0
+2025-12-04,langshun08,重庆,未触发黑名单部分,6490,0,586,0,1,0,0,0
+2025-12-04,yunshenghua888,天津,未触发黑名单部分,17349,0,2799,0,0,0,0,0
+2025-12-04,xiaohuifu666,吉林,未触发黑名单部分,1026,0,97,0,0,0,0,0
+2025-12-04,huirong888,江西,short_call_duration 2s-3times-3days,4784,4784,52,52,1,1,0,0
+2025-12-04,baotai52,海南,未触发黑名单部分,25,0,5,0,0,0,0,0
+2025-12-04,shuxunda01,上海,short_call_duration 2s-3times-3days,2137,2137,42,42,0,0,0,0
+2025-12-04,haofenqi888,吉林,short_call_duration 2s-3times-3days,20673,20673,204,204,0,0,0,0
+2025-12-04,langshun17,河北,未触发黑名单部分,1257,0,85,0,0,0,0,0
+2025-12-04,baotai10,贵州,short_call_duration 2s-3times-3days,4140,4140,169,169,0,0,0,0
+2025-12-04,qiansandai888,福建,未触发黑名单部分,887,0,73,0,0,0,0,0
+2025-12-04,miduoduo888,天津,short_call_duration 2s-3times-3days,20300,20300,252,252,0,0,0,0
+2025-12-04,paipaidai661,湖南,short_call_duration 2s-3times-3days,1959,1959,74,74,0,0,0,0
+2025-12-04,taoyirong999,福建,short_call_duration 2s-3times-3days,40452,40452,513,513,3,3,0,0
+2025-12-04,miduoduo888,江西,未触发黑名单部分,31221,0,2951,0,3,0,0,0
+2025-12-04,xinyongfei666,湖北,short_call_duration 2s-3times-3days,7419,7419,232,232,0,0,0,0
+2025-12-04,taoyirong999,江苏,short_call_duration 2s-3times-3days,68151,68151,753,753,9,9,0,0
+2025-12-04,weiqianbao888,天津,short_call_duration 2s-3times-3days,8014,8014,95,95,0,0,0,0
+2025-12-04,weiqianbao333,广东,未触发黑名单部分,47224,0,3861,0,6,0,1,0
+2025-12-04,anying888,江苏,short_call_duration 2s-3times-3days,10058,10058,171,171,1,1,0,0
+2025-12-04,haofenqi888,海南,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,langshun16,贵州,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,baotaitest01,上海,未触发黑名单部分,1,0,1,0,0,0,0,0
+2025-12-04,yuedaibao999,河北,未触发黑名单部分,86548,0,7964,0,1,0,0,0
+2025-12-04,langshun06,广东,未触发黑名单部分,41066,0,3442,0,0,0,0,0
+2025-12-04,jiuwuhua888,甘肃,short_call_duration 2s-3times-3days,37856,37856,562,562,0,0,0,0
+2025-12-04,weiqianbao888,四川,short_call_duration 2s-3times-3days,55288,55288,779,779,4,4,0,0
+2025-12-04,baotai10,天津,未触发黑名单部分,11545,0,1218,0,0,0,0,0
+2025-12-04,weiqianbao888,重庆,未触发黑名单部分,8024,0,1214,0,0,0,0,0
+2025-12-04,haozhouzhuan888,山西,short_call_duration 2s-3times-3days,144589,144589,773,773,0,0,1,1
+2025-12-04,baotai27,黑龙江,未触发黑名单部分,11,0,0,0,0,0,0,0
+2025-12-04,weiqianbao661,重庆,未触发黑名单部分,4767,0,535,0,0,0,0,0
+2025-12-04,baotai52,吉林,未触发黑名单部分,503,0,74,0,0,0,0,0
+2025-12-04,langshun08,甘肃,未触发黑名单部分,2541,0,347,0,0,0,0,0
+2025-12-04,weiqianbao888,湖南,short_call_duration 2s-3times-3days,68550,68550,1119,1119,9,9,0,0
+2025-12-04,yuanxiaohua888,河南,未触发黑名单部分,8587,0,1254,0,2,0,0,0
+2025-12-04,baotai27,吉林,short_call_duration 2s-3times-3days,7798,7798,285,285,3,3,0,0
+2025-12-04,xinyongfei666,重庆,short_call_duration 2s-3times-3days,1394,1394,31,31,0,0,0,0
+2025-12-04,miduoduo888,重庆,未触发黑名单部分,21892,0,1930,0,1,0,0,0
+2025-12-04,xiaohuifu888,安徽,未触发黑名单部分,8231,0,817,0,0,0,0,0
+2025-12-04,yuanxiaohua888,重庆,short_call_duration 2s-3times-3days,4117,4117,93,93,1,1,0,0
+2025-12-04,xiaohuifu666,四川,short_call_duration 2s-3times-3days,2287,2287,67,67,0,0,0,0
+2025-12-04,weiqianbao888,黑龙江,short_call_duration 2s-3times-3days,14232,14232,268,268,0,0,0,0
+2025-12-04,weiqianbao888,山东,short_call_duration 2s-3times-3days,45672,45672,614,614,1,1,0,0
+2025-12-04,langshun16,山东,未触发黑名单部分,13752,0,955,0,0,0,0,0
+2025-12-04,cuncunhua888,重庆,short_call_duration 2s-3times-3days,1919,1919,44,44,0,0,0,0
+2025-12-04,yunshenghua888,浙江,未触发黑名单部分,50095,0,6351,0,10,0,0,0
+2025-12-04,weiqianbao333,江苏,short_call_duration 2s-3times-3days,68396,68396,482,482,5,5,0,0
+2025-12-04,jirong666,云南,未触发黑名单部分,6261,0,838,0,0,0,0,0
+2025-12-04,MYtest01,浙江,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,yunshenghua888,陕西,short_call_duration 2s-3times-3days,19615,19615,285,285,1,1,0,0
+2025-12-04,mayiprd01,河南,未触发黑名单部分,37365,0,2038,0,9,0,0,0
+2025-12-04,youqian888,青海,未触发黑名单部分,2525,0,247,0,0,0,0,0
+2025-12-04,taoyirong666,吉林,未触发黑名单部分,3942,0,366,0,1,0,0,0
+2025-12-04,weiqianbao333,广西,short_call_duration 2s-3times-3days,102121,102121,910,910,2,2,0,0
+2025-12-04,jixianghua888,云南,short_call_duration 2s-3times-3days,11603,11603,146,146,2,2,0,0
+2025-12-04,zhongandai999,上海,未触发黑名单部分,17605,0,2137,0,0,0,0,0
+2025-12-04,fenqile888,山东,未触发黑名单部分,4790,0,431,0,1,0,0,0
+2025-12-04,baotai27,天津,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,miduoduo888,广东,short_call_duration 2s-3times-3days,394419,394419,6475,6475,10,10,2,2
+2025-12-04,weiqianbao661,江苏,short_call_duration 2s-3times-3days,40853,40853,419,419,6,6,0,0
+2025-12-04,YSH,四川,short_call_duration 2s-3times-3days,29563,29563,530,530,2,2,0,0
+2025-12-04,miduoduo888,云南,未触发黑名单部分,90411,0,9506,0,7,0,0,0
+2025-12-04,weiqianbao333,河北,short_call_duration 2s-3times-3days,53400,53400,476,476,0,0,0,0
+2025-12-04,fenqile888,吉林,short_call_duration 2s-3times-3days,1228,1228,23,23,0,0,0,0
+2025-12-04,paipaidai661,湖南,未触发黑名单部分,2395,0,231,0,0,0,0,0
+2025-12-04,mayiprd01,辽宁,short_call_duration 2s-3times-3days,407,407,18,18,0,0,0,0
+2025-12-04,haihua888,海南,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,baotai10,黑龙江,short_call_duration 2s-3times-3days,8662,8662,220,220,0,0,1,1
+2025-12-04,jiuwuhua888,山东,未触发黑名单部分,24064,0,1908,0,1,0,0,0
+2025-12-04,weiqianbao555,辽宁,short_call_duration 2s-3times-3days,39802,39802,746,746,1,1,0,0
+2025-12-04,langshun20,河南,short_call_duration 2s-3times-3days,7538,7538,156,156,0,0,0,0
+2025-12-04,mayiprd01,宁夏,未触发黑名单部分,2660,0,151,0,1,0,0,0
+2025-12-04,mayiprd01,重庆,short_call_duration 2s-3times-3days,1139,1139,26,26,1,1,0,0
+2025-12-04,xiaohuifu888,宁夏,short_call_duration 2s-3times-3days,661,661,19,19,0,0,0,0
+2025-12-04,baotaitest01,广东,未触发黑名单部分,1,0,1,0,0,0,0,0
+2025-12-04,yuedaibao999,黑龙江,short_call_duration 2s-3times-3days,44474,44474,1059,1059,0,0,0,0
+2025-12-04,haofenqi888,湖北,short_call_duration 2s-3times-3days,57068,57068,393,393,1,1,0,0
+2025-12-04,xiaohuifu666,江苏,short_call_duration 2s-3times-3days,6706,6706,182,182,0,0,0,0
+2025-12-04,yuedaibao666,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,baotai27,山东,short_call_duration 2s-3times-3days,14275,14275,290,290,5,5,0,0
+2025-12-04,haozhouzhuan888,重庆,未触发黑名单部分,48352,0,1729,0,1,0,0,0
+2025-12-04,mayiprd01,湖北,short_call_duration 2s-3times-3days,2616,2616,58,58,0,0,0,0
+2025-12-04,miduoduo888,辽宁,未触发黑名单部分,22783,0,2064,0,1,0,0,0
+2025-12-04,yuanxiaohua888,上海,未触发黑名单部分,1169,0,176,0,0,0,0,0
+2025-12-04,paipaidai661,河南,未触发黑名单部分,3043,0,299,0,0,0,0,0
+2025-12-04,yunshenghua888,山东,short_call_duration 2s-3times-3days,123099,123099,1933,1933,3,3,0,0
+2025-12-04,yuedaibao999,内蒙古,未触发黑名单部分,17682,0,1736,0,0,0,0,0
+2025-12-04,huirong888,山西,未触发黑名单部分,1639,0,195,0,0,0,0,0
+2025-12-04,zhongandai999,河北,未触发黑名单部分,35464,0,5461,0,0,0,0,0
+2025-12-04,jirong666,辽宁,short_call_duration 2s-3times-3days,27544,27544,635,635,0,0,0,0
+2025-12-04,xinyongfei666,青海,未触发黑名单部分,1930,0,133,0,0,0,0,0
+2025-12-04,baotai27,甘肃,short_call_duration 2s-3times-3days,2059,2059,60,60,0,0,0,0
+2025-12-04,taoyirong666,上海,未触发黑名单部分,3193,0,280,0,0,0,0,0
+2025-12-04,yuanxiaohua888,青海,未触发黑名单部分,882,0,133,0,0,0,0,0
+2025-12-04,jixianghua888,河南,short_call_duration 2s-3times-3days,6322,6322,111,111,0,0,0,0
+2025-12-04,langshun16,山西,short_call_duration 2s-3times-3days,3656,3656,44,44,0,0,0,0
+2025-12-04,kaishi01,广西,未触发黑名单部分,6,0,1,0,0,0,0,0
+2025-12-04,jiuwuhua888,广西,未触发黑名单部分,41601,0,3950,0,6,0,2,0
+2025-12-04,meixin888,山东,未触发黑名单部分,21443,0,2570,0,1,0,0,0
+2025-12-04,mayiprd01,宁夏,short_call_duration 2s-3times-3days,304,304,6,6,0,0,0,0
+2025-12-04,youqian888,湖南,未触发黑名单部分,979,0,97,0,0,0,0,0
+2025-12-04,baotai10,安徽,未触发黑名单部分,42637,0,5573,0,0,0,1,0
+2025-12-04,langshun16,安徽,未触发黑名单部分,2559,0,203,0,0,0,0,0
+2025-12-04,yuedaibao666,重庆,未触发黑名单部分,14903,0,1534,0,0,0,0,0
+2025-12-04,youqian888,吉林,short_call_duration 2s-3times-3days,16,16,0,0,0,0,0,0
+2025-12-04,yuedaibao999,天津,未触发黑名单部分,12075,0,1943,0,0,0,0,0
+2025-12-04,shuxunda01,海南,未触发黑名单部分,2288,0,345,0,0,0,0,0
+2025-12-04,xiaohuifu888,天津,未触发黑名单部分,2436,0,156,0,0,0,0,0
+2025-12-04,baotai04,贵州,未触发黑名单部分,24134,0,1019,0,9,0,0,0
+2025-12-04,langshun17,河南,short_call_duration 2s-3times-3days,3693,3693,75,75,0,0,0,0
+2025-12-04,fenqile888,福建,short_call_duration 2s-3times-3days,1910,1910,25,25,1,1,0,0
+2025-12-04,shuxunda01,重庆,未触发黑名单部分,1833,0,268,0,1,0,0,0
+2025-12-04,YSH,安徽,未触发黑名单部分,16204,0,3866,0,0,0,0,0
+2025-12-04,xiaohuifu666,海南,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,anying888,黑龙江,short_call_duration 2s-3times-3days,38,38,0,0,0,0,0,0
+2025-12-04,weiqianbao555,吉林,未触发黑名单部分,29463,0,2063,0,0,0,0,0
+2025-12-04,miduoduo888,海南,short_call_duration 2s-3times-3days,59442,59442,1086,1086,3,3,0,0
+2025-12-04,yunshenghua888,贵州,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,langshun06,陕西,未触发黑名单部分,37639,0,2727,0,6,0,0,0
+2025-12-04,yunshenghua888,浙江,short_call_duration 2s-3times-3days,78687,78687,2133,2133,2,2,1,1
+2025-12-04,yuedaibao666,河北,未触发黑名单部分,24334,0,2336,0,0,0,1,0
+2025-12-04,jiuwuhua888,重庆,short_call_duration 2s-3times-3days,27664,27664,295,295,3,3,1,1
+2025-12-04,langshun20,广东,short_call_duration 2s-3times-3days,5854,5854,82,82,0,0,0,0
+2025-12-04,fenqile888,辽宁,未触发黑名单部分,1956,0,176,0,0,0,0,0
+2025-12-04,mayiprd01,甘肃,short_call_duration 2s-3times-3days,302,302,4,4,0,0,0,0
+2025-12-04,haozhouzhuan888,宁夏,short_call_duration 2s-3times-3days,8,8,0,0,0,0,0,0
+2025-12-04,baotai52,贵州,short_call_duration 2s-3times-3days,11,11,0,0,0,0,0,0
+2025-12-04,langshun06,福建,未触发黑名单部分,13164,0,1127,0,0,0,0,0
+2025-12-04,langshun08,湖北,未触发黑名单部分,2365,0,174,0,1,0,0,0
+2025-12-04,yunshenghua888,江西,short_call_duration 2s-3times-3days,7,7,0,0,0,0,0,0
+2025-12-04,weiqianbao555,江苏,short_call_duration 2s-3times-3days,227140,227140,3019,3019,8,8,2,2
+2025-12-04,baotai52,河北,short_call_duration 2s-3times-3days,715,715,18,18,0,0,0,0
+2025-12-04,langshun20,陕西,short_call_duration 2s-3times-3days,5,5,0,0,0,0,0,0
+2025-12-04,haofenqi888,天津,short_call_duration 2s-3times-3days,13353,13353,118,118,0,0,0,0
+2025-12-04,haofenqi888,四川,short_call_duration 2s-3times-3days,51449,51449,466,466,0,0,0,0
+2025-12-04,taoyirong666,安徽,short_call_duration 2s-3times-3days,9039,9039,135,135,1,1,0,0
+2025-12-04,cuncunhua888,河北,short_call_duration 2s-3times-3days,3898,3898,86,86,0,0,0,0
+2025-12-04,haozhouzhuan888,甘肃,未触发黑名单部分,27,0,3,0,0,0,0,0
+2025-12-04,YSH,重庆,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,yunshenghua888,陕西,未触发黑名单部分,20314,0,2169,0,5,0,0,0
+2025-12-04,yuedaibao666,湖南,short_call_duration 2s-3times-3days,45995,45995,1075,1075,4,4,1,1
+2025-12-04,yuedaibao666,四川,short_call_duration 2s-3times-3days,44945,44945,965,965,2,2,0,0
+2025-12-04,youqian888,天津,未触发黑名单部分,3604,0,322,0,0,0,0,0
+2025-12-04,zhongandai999,江西,未触发黑名单部分,20845,0,3325,0,0,0,0,0
+2025-12-04,langshun17,吉林,未触发黑名单部分,383,0,42,0,0,0,0,0
+2025-12-04,xinyongfei666,海南,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,shuxunda01,河北,short_call_duration 2s-3times-3days,4079,4079,123,123,0,0,0,0
+2025-12-04,meixin888,辽宁,未触发黑名单部分,11373,0,2023,0,3,0,0,0
+2025-12-04,langshun16,四川,未触发黑名单部分,6966,0,582,0,1,0,0,0
+2025-12-04,langshun08,青海,short_call_duration 2s-3times-3days,1108,1108,48,48,0,0,0,0
+2025-12-04,xiaohuifu666,贵州,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,weiqianbao888,江苏,short_call_duration 2s-3times-3days,56788,56788,718,718,8,8,0,0
+2025-12-04,baotai10,宁夏,short_call_duration 2s-3times-3days,3440,3440,94,94,0,0,0,0
+2025-12-04,taoyirong666,江西,未触发黑名单部分,2365,0,189,0,0,0,0,0
+2025-12-04,taoyirong666,内蒙古,未触发黑名单部分,14,0,0,0,0,0,0,0
+2025-12-04,langshun16,广东,未触发黑名单部分,12,0,0,0,0,0,0,0
+2025-12-04,haofenqi888,青海,short_call_duration 2s-3times-3days,5475,5475,47,47,0,0,0,0
+2025-12-04,jixianghua888,重庆,未触发黑名单部分,7247,0,1011,0,1,0,0,0
+2025-12-04,zhongandai666,湖北,short_call_duration 2s-3times-3days,4353,4353,115,115,0,0,0,0
+2025-12-04,weiqianbao661,河北,未触发黑名单部分,11484,0,1223,0,0,0,0,0
+2025-12-04,weiqianbao333,天津,未触发黑名单部分,1293,0,104,0,0,0,0,0
+2025-12-04,jirong666,吉林,short_call_duration 2s-3times-3days,18871,18871,397,397,1,1,0,0
+2025-12-04,jirong666,湖北,未触发黑名单部分,14858,0,1383,0,0,0,0,0
+2025-12-04,baotai04,湖南,short_call_duration 2s-3times-3days,7430,7430,350,350,0,0,0,0
+2025-12-04,zhongandai666,山西,未触发黑名单部分,1290,0,132,0,0,0,0,0
+2025-12-04,huirong888,江苏,未触发黑名单部分,3544,0,459,0,1,0,0,0
+2025-12-04,xiaohuifu888,湖北,未触发黑名单部分,9183,0,646,0,0,0,0,0
+2025-12-04,langshun17,上海,short_call_duration 2s-3times-3days,8757,8757,92,92,0,0,0,0
+2025-12-04,baotai04,内蒙古,未触发黑名单部分,12318,0,1033,0,5,0,0,0
+2025-12-04,taoyirong999,浙江,未触发黑名单部分,26720,0,2274,0,3,0,0,0
+2025-12-04,xinyongfei666,青海,short_call_duration 2s-3times-3days,330,330,4,4,0,0,0,0
+2025-12-04,weiqianbao661,安徽,short_call_duration 2s-3times-3days,22689,22689,271,271,0,0,0,0
+2025-12-04,xinyongfei666,陕西,未触发黑名单部分,9881,0,560,0,0,0,0,0
+2025-12-04,paipaidai661,湖北,未触发黑名单部分,2562,0,264,0,0,0,0,0
+2025-12-04,jirong666,天津,未触发黑名单部分,3587,0,350,0,0,0,0,0
+2025-12-04,miduoduo888,山西,未触发黑名单部分,45938,0,4014,0,0,0,0,0
+2025-12-04,langshun06,内蒙古,short_call_duration 2s-3times-3days,10129,10129,145,145,1,1,0,0
+2025-12-04,yuanxiaohua888,海南,short_call_duration 2s-3times-3days,4654,4654,93,93,1,1,0,0
+2025-12-04,weiqianbao333,广西,未触发黑名单部分,21114,0,1632,0,2,0,0,0
+2025-12-04,huirong888,广西,short_call_duration 2s-3times-3days,26776,26776,313,313,1,1,0,0
+2025-12-04,yuanxiaohua888,江苏,short_call_duration 2s-3times-3days,13058,13058,235,235,7,7,1,1
+2025-12-04,langshun20,内蒙古,short_call_duration 2s-3times-3days,3,3,0,0,0,0,0,0
+2025-12-04,cuncunhua888,吉林,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,weiqianbao333,山东,short_call_duration 2s-3times-3days,54851,54851,357,357,1,1,0,0
+2025-12-04,weiqianbao555,江苏,未触发黑名单部分,133994,0,8550,0,8,0,0,0
+2025-12-04,meixin888,四川,未触发黑名单部分,29776,0,4095,0,5,0,0,0
+2025-12-04,langshun17,山东,short_call_duration 2s-3times-3days,3046,3046,49,49,0,0,0,0
+2025-12-04,langshun06,甘肃,short_call_duration 2s-3times-3days,14511,14511,225,225,1,1,0,0
+2025-12-04,langshun06,吉林,未触发黑名单部分,7447,0,545,0,1,0,0,0
+2025-12-04,yuedaibao666,陕西,short_call_duration 2s-3times-3days,33658,33658,645,645,5,5,0,0
+2025-12-04,haofenqi888,湖北,未触发黑名单部分,24672,0,885,0,0,0,0,0
+2025-12-04,langshun16,重庆,short_call_duration 2s-3times-3days,5059,5059,83,83,0,0,0,0
+2025-12-04,jiuwuhua888,云南,short_call_duration 2s-3times-3days,76066,76066,1170,1170,7,7,0,0
+2025-12-04,haozhouzhuan888,江西,short_call_duration 2s-3times-3days,74035,74035,377,377,2,2,0,0
+2025-12-04,jiuwuhua888,广东,未触发黑名单部分,103055,0,10241,0,7,0,0,0
+2025-12-04,weiqianbao661,广东,未触发黑名单部分,44242,0,4497,0,10,0,0,0
+2025-12-04,huirong888,浙江,未触发黑名单部分,2082,0,341,0,1,0,0,0
+2025-12-04,haihua888,江苏,未触发黑名单部分,3360,0,618,0,0,0,0,0
+2025-12-04,qiansandai888,江苏,未触发黑名单部分,1711,0,134,0,0,0,0,0
+2025-12-04,weiqianbao661,河南,short_call_duration 2s-3times-3days,40543,40543,459,459,8,8,0,0
+2025-12-04,anying888,青海,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,yunshenghua888,湖北,short_call_duration 2s-3times-3days,49029,49029,607,607,2,2,0,0
+2025-12-04,baotai10,安徽,short_call_duration 2s-3times-3days,21876,21876,653,653,0,0,0,0
+2025-12-04,miduoduo888,江苏,未触发黑名单部分,45375,0,3718,0,7,0,2,0
+2025-12-04,jiuwuhua888,江苏,未触发黑名单部分,26973,0,2624,0,6,0,0,0
+2025-12-04,zhongandai666,内蒙古,short_call_duration 2s-3times-3days,2392,2392,67,67,0,0,0,0
+2025-12-04,anying888,江西,未触发黑名单部分,409,0,32,0,0,0,0,0
+2025-12-04,youqian888,江西,short_call_duration 2s-3times-3days,953,953,14,14,0,0,0,0
+2025-12-04,paipaidai661,上海,未触发黑名单部分,4401,0,482,0,0,0,0,0
+2025-12-04,weiqianbao555,上海,short_call_duration 2s-3times-3days,64919,64919,634,634,0,0,0,0
+2025-12-04,cuncunhua888,海南,short_call_duration 2s-3times-3days,2366,2366,36,36,1,1,0,0
+2025-12-04,anying888,云南,short_call_duration 2s-3times-3days,2672,2672,50,50,0,0,0,0
+2025-12-04,miduoduo888,宁夏,未触发黑名单部分,8741,0,1038,0,1,0,0,0
+2025-12-04,baotai04,江西,未触发黑名单部分,32554,0,2427,0,17,0,0,0
+2025-12-04,baotai27,海南,short_call_duration 2s-3times-3days,8207,8207,321,321,4,4,0,0
+2025-12-04,xinyongfei666,云南,未触发黑名单部分,16269,0,1219,0,0,0,0,0
+2025-12-04,langshun08,陕西,未触发黑名单部分,6919,0,615,0,4,0,0,0
+2025-12-04,langshun20,重庆,short_call_duration 2s-3times-3days,7825,7825,114,114,0,0,0,0
+2025-12-04,weiqianbao888,山西,未触发黑名单部分,11535,0,1362,0,0,0,0,0
+2025-12-04,xiaohuifu666,广西,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,huirong888,天津,未触发黑名单部分,19,0,0,0,0,0,0,0
+2025-12-04,shuxunda01,河北,未触发黑名单部分,2857,0,483,0,0,0,0,0
+2025-12-04,paipaidai661,天津,short_call_duration 2s-3times-3days,677,677,20,20,0,0,0,0
+2025-12-04,huirong888,重庆,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,weiqianbao333,陕西,short_call_duration 2s-3times-3days,56617,56617,438,438,3,3,0,0
+2025-12-04,weiqianbao661,贵州,未触发黑名单部分,17204,0,1734,0,1,0,0,0
+2025-12-04,youqian888,山东,short_call_duration 2s-3times-3days,3304,3304,26,26,0,0,0,0
+2025-12-04,paipaidai661,广东,未触发黑名单部分,6420,0,625,0,0,0,0,0
+2025-12-04,yuedaibao999,青海,未触发黑名单部分,13,0,1,0,0,0,0,0
+2025-12-04,jirong666,广东,short_call_duration 2s-3times-3days,128322,128322,3312,3312,1,1,1,1
+2025-12-04,yuanxiaohua888,浙江,short_call_duration 2s-3times-3days,13435,13435,723,723,2,2,0,0
+2025-12-04,baotai27,广东,未触发黑名单部分,398462,0,19974,0,127,0,4,0
+2025-12-04,weiqianbao888,福建,short_call_duration 2s-3times-3days,40817,40817,547,547,2,2,0,0
+2025-12-04,shuxunda01,山西,未触发黑名单部分,1766,0,227,0,0,0,0,0
+2025-12-04,haozhouzhuan888,广西,short_call_duration 2s-3times-3days,28,28,0,0,0,0,0,0
+2025-12-04,shuxunda01,安徽,short_call_duration 2s-3times-3days,2682,2682,85,85,0,0,0,0
+2025-12-04,haozhouzhuan888,安徽,short_call_duration 2s-3times-3days,118969,118969,517,517,3,3,0,0
+2025-12-04,taoyirong666,甘肃,short_call_duration 2s-3times-3days,3216,3216,38,38,0,0,0,0
+2025-12-04,mayiprd01,浙江,未触发黑名单部分,51740,0,3095,0,14,0,0,0
+2025-12-04,baotai04,河南,未触发黑名单部分,44801,0,3478,0,26,0,0,0
+2025-12-04,zhongandai999,云南,未触发黑名单部分,6469,0,1124,0,1,0,0,0
+2025-12-04,langshun17,陕西,short_call_duration 2s-3times-3days,5470,5470,93,93,0,0,0,0
+2025-12-04,xiaohuifu888,山西,未触发黑名单部分,7269,0,424,0,0,0,0,0
+2025-12-04,haozhouzhuan888,湖北,short_call_duration 2s-3times-3days,170134,170134,682,682,6,6,0,0
+2025-12-04,jixianghua888,河北,short_call_duration 2s-3times-3days,23734,23734,330,330,0,0,0,0
+2025-12-04,langshun17,湖北,未触发黑名单部分,794,0,47,0,0,0,0,0
+2025-12-04,baotai27,安徽,short_call_duration 2s-3times-3days,10001,10001,262,262,2,2,0,0
+2025-12-04,baotaitest01,吉林,未触发黑名单部分,1,0,1,0,0,0,0,0
+2025-12-04,jixianghua888,江苏,未触发黑名单部分,10429,0,1131,0,3,0,0,0
+2025-12-04,weiqianbao333,山东,未触发黑名单部分,10609,0,744,0,0,0,0,0
+2025-12-04,taoyirong666,河北,short_call_duration 2s-3times-3days,13036,13036,172,172,0,0,0,0
+2025-12-04,xiaohuifu666,山东,short_call_duration 2s-3times-3days,4788,4788,97,97,0,0,0,0
+2025-12-04,langshun16,浙江,short_call_duration 2s-3times-3days,16450,16450,320,320,2,2,0,0
+2025-12-04,weiqianbao661,山西,未触发黑名单部分,8706,0,786,0,0,0,0,0
+2025-12-04,cuncunhua888,安徽,short_call_duration 2s-3times-3days,2867,2867,70,70,1,1,0,0
+2025-12-04,langshun08,天津,short_call_duration 2s-3times-3days,2910,2910,55,55,0,0,0,0
+2025-12-04,huirong888,江西,未触发黑名单部分,1002,0,99,0,1,0,0,0
+2025-12-04,haihua888,河北,short_call_duration 2s-3times-3days,9,9,0,0,0,0,0,0
+2025-12-04,weiqianbao661,辽宁,short_call_duration 2s-3times-3days,12520,12520,141,141,3,3,0,0
+2025-12-04,haozhouzhuan888,吉林,short_call_duration 2s-3times-3days,58126,58126,262,262,1,1,0,0
+2025-12-04,baotai52,广西,short_call_duration 2s-3times-3days,13,13,1,1,0,0,0,0
+2025-12-04,kaishi01,甘肃,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,weiqianbao888,四川,未触发黑名单部分,20004,0,3022,0,3,0,0,0
+2025-12-04,weiqianbao555,云南,short_call_duration 2s-3times-3days,150943,150943,3353,3353,6,6,1,1
+2025-12-04,jiuwuhua888,海南,未触发黑名单部分,10040,0,847,0,2,0,1,0
+2025-12-04,langshun16,黑龙江,未触发黑名单部分,3136,0,207,0,0,0,0,0
+2025-12-04,yuanxiaohua888,山西,short_call_duration 2s-3times-3days,14784,14784,220,220,2,2,0,0
+2025-12-04,taoyirong666,山西,未触发黑名单部分,3325,0,244,0,0,0,0,0
+2025-12-04,yuedaibao999,广西,未触发黑名单部分,118976,0,11146,0,4,0,0,0
+2025-12-04,taoyirong666,四川,未触发黑名单部分,5958,0,547,0,0,0,0,0
+2025-12-04,huirong888,四川,未触发黑名单部分,3839,0,596,0,2,0,0,0
+2025-12-04,taoyirong666,江苏,未触发黑名单部分,7500,0,667,0,3,0,0,0
+2025-12-04,zhongandai666,湖南,short_call_duration 2s-3times-3days,3943,3943,103,103,0,0,0,0
+2025-12-04,paipaidai661,黑龙江,未触发黑名单部分,868,0,100,0,0,0,0,0
+2025-12-04,shuxunda01,未知,short_call_duration 2s-3times-3days,7,7,0,0,0,0,0,0
+2025-12-04,weiqianbao333,内蒙古,short_call_duration 2s-3times-3days,18681,18681,254,254,1,1,0,0
+2025-12-04,youqian888,上海,short_call_duration 2s-3times-3days,11768,11768,97,97,0,0,1,1
+2025-12-04,weiqianbao333,广东,short_call_duration 2s-3times-3days,185641,185641,1776,1776,4,4,1,1
+2025-12-04,shuxunda01,海南,short_call_duration 2s-3times-3days,4415,4415,109,109,0,0,0,0
+2025-12-04,taoyirong999,江西,未触发黑名单部分,9358,0,558,0,2,0,0,0
+2025-12-04,xiaohuifu666,湖北,short_call_duration 2s-3times-3days,2634,2634,74,74,0,0,0,0
+2025-12-04,xiaohuifu666,陕西,short_call_duration 2s-3times-3days,2235,2235,50,50,0,0,0,0
+2025-12-04,huirong888,黑龙江,未触发黑名单部分,1031,0,138,0,0,0,0,0
+2025-12-04,baotai52,湖北,未触发黑名单部分,1134,0,167,0,0,0,0,0
+2025-12-04,xinyongfei666,福建,short_call_duration 2s-3times-3days,312,312,7,7,0,0,0,0
+2025-12-04,jiuwuhua888,安徽,short_call_duration 2s-3times-3days,50241,50241,616,616,2,2,0,0
+2025-12-04,meixin888,福建,未触发黑名单部分,21925,0,2392,0,2,0,0,0
+2025-12-04,jirong666,海南,未触发黑名单部分,2710,0,323,0,0,0,0,0
+2025-12-04,baotai52,青海,未触发黑名单部分,234,0,34,0,0,0,0,0
+2025-12-04,xinyongfei666,广西,未触发黑名单部分,10,0,0,0,0,0,0,0
+2025-12-04,zhongandai999,江西,short_call_duration 2s-3times-3days,69378,69378,2613,2613,0,0,1,1
+2025-12-04,meixin888,云南,未触发黑名单部分,26821,0,4206,0,4,0,1,0
+2025-12-04,baotai52,辽宁,未触发黑名单部分,726,0,124,0,0,0,0,0
+2025-12-04,weiqianbao555,河南,short_call_duration 2s-3times-3days,165890,165890,2970,2970,3,3,1,1
+2025-12-04,yuedaibao666,广东,未触发黑名单部分,66902,0,6423,0,1,0,0,0
+2025-12-04,YSH,河北,short_call_duration 2s-3times-3days,3589,3589,119,119,0,0,0,0
+2025-12-04,taoyirong666,河南,未触发黑名单部分,13037,0,1269,0,3,0,0,0
+2025-12-04,langshun17,四川,未触发黑名单部分,2579,0,271,0,1,0,0,0
+2025-12-04,youqian888,贵州,short_call_duration 2s-3times-3days,5322,5322,56,56,0,0,0,0
+2025-12-04,qiansandai888,河南,short_call_duration 2s-3times-3days,4,4,0,0,0,0,0,0
+2025-12-04,yuedaibao999,浙江,未触发黑名单部分,82828,0,11833,0,6,0,0,0
+2025-12-04,cuncunhua888,山西,short_call_duration 2s-3times-3days,3118,3118,63,63,0,0,0,0
+2025-12-04,haozhouzhuan888,广西,未触发黑名单部分,128,0,15,0,0,0,0,0
+2025-12-04,baotai52,甘肃,short_call_duration 2s-3times-3days,236,236,4,4,0,0,0,0
+2025-12-04,anying888,广西,short_call_duration 2s-3times-3days,121,121,3,3,0,0,0,0
+2025-12-04,anying888,吉林,未触发黑名单部分,102,0,7,0,0,0,0,0
+2025-12-04,miduoduo888,山西,short_call_duration 2s-3times-3days,110799,110799,1875,1875,2,2,0,0
+2025-12-04,yuanxiaohua888,山西,未触发黑名单部分,5014,0,576,0,0,0,0,0
+2025-12-04,qiansandai888,四川,未触发黑名单部分,1755,0,225,0,0,0,0,0
+2025-12-04,weiqianbao661,江苏,未触发黑名单部分,12723,0,1377,0,4,0,0,0
+2025-12-04,baotai27,青海,未触发黑名单部分,36946,0,3682,0,9,0,1,0
+2025-12-04,langshun20,湖南,short_call_duration 2s-3times-3days,16425,16425,344,344,1,1,0,0
+2025-12-04,baotai10,浙江,short_call_duration 2s-3times-3days,23841,23841,936,936,2,2,0,0
+2025-12-04,weiqianbao661,广西,未触发黑名单部分,18257,0,1887,0,4,0,1,0
+2025-12-04,jiuwuhua888,内蒙古,short_call_duration 2s-3times-3days,25887,25887,490,490,2,2,0,0
+2025-12-04,haihua888,山东,未触发黑名单部分,1710,0,305,0,0,0,0,0
+2025-12-04,baotai04,江苏,未触发黑名单部分,48592,0,3578,0,28,0,0,0
+2025-12-04,miduoduo888,四川,未触发黑名单部分,64968,0,5801,0,5,0,0,0
+2025-12-04,cuncunhua888,山西,未触发黑名单部分,1444,0,202,0,0,0,0,0
+2025-12-04,weiqianbao555,陕西,未触发黑名单部分,86259,0,6471,0,3,0,1,0
+2025-12-04,miduoduo888,重庆,short_call_duration 2s-3times-3days,53915,53915,784,784,0,0,2,2
+2025-12-04,langshun16,河南,未触发黑名单部分,13332,0,1069,0,0,0,0,0
+2025-12-04,fenqile888,青海,未触发黑名单部分,451,0,52,0,1,0,0,0
+2025-12-04,paipaidai661,安徽,未触发黑名单部分,4106,0,576,0,0,0,0,0
+2025-12-04,miduoduo888,湖北,未触发黑名单部分,43500,0,3577,0,1,0,0,0
+2025-12-04,weiqianbao555,宁夏,short_call_duration 2s-3times-3days,14251,14251,321,321,0,0,0,0
+2025-12-04,langshun17,山西,未触发黑名单部分,1474,0,133,0,0,0,0,0
+2025-12-04,youqian888,湖南,short_call_duration 2s-3times-3days,1136,1136,10,10,0,0,0,0
+2025-12-04,baotai27,海南,未触发黑名单部分,56193,0,4478,0,38,0,1,0
+2025-12-04,yuedaibao999,云南,未触发黑名单部分,57599,0,6809,0,0,0,1,0
+2025-12-04,cuncunhua888,湖北,未触发黑名单部分,1727,0,273,0,0,0,0,0
+2025-12-04,weiqianbao888,内蒙古,未触发黑名单部分,8865,0,1338,0,1,0,0,0
+2025-12-04,taoyirong666,重庆,未触发黑名单部分,3637,0,316,0,0,0,0,0
+2025-12-04,baotai10,河北,未触发黑名单部分,61958,0,6624,0,0,0,0,0
+2025-12-04,langshun08,山西,short_call_duration 2s-3times-3days,3808,3808,88,88,0,0,0,0
+2025-12-04,xinyongfei666,上海,未触发黑名单部分,10021,0,466,0,0,0,0,0
+2025-12-04,weiqianbao333,吉林,未触发黑名单部分,3808,0,288,0,1,0,0,0
+2025-12-04,huirong888,吉林,未触发黑名单部分,1019,0,128,0,1,0,0,0
+2025-12-04,baotaitest01,贵州,未触发黑名单部分,1,0,1,0,0,0,0,0
+2025-12-04,xiaohuifu666,四川,未触发黑名单部分,2771,0,276,0,0,0,0,0
+2025-12-04,yunshenghua888,上海,未触发黑名单部分,28533,0,2760,0,0,0,0,0
+2025-12-04,zhongandai666,江西,未触发黑名单部分,1483,0,180,0,0,0,0,0
+2025-12-04,YSH,湖南,未触发黑名单部分,65,0,0,0,0,0,0,0
+2025-12-04,youqian888,四川,short_call_duration 2s-3times-3days,22204,22204,245,245,0,0,0,0
+2025-12-04,yunshenghua888,上海,short_call_duration 2s-3times-3days,61071,61071,745,745,0,0,0,0
+2025-12-04,langshun06,广东,short_call_duration 2s-3times-3days,26463,26463,478,478,0,0,0,0
+2025-12-04,langshun06,黑龙江,short_call_duration 2s-3times-3days,9104,9104,155,155,0,0,0,0
+2025-12-04,cuncunhua888,山东,未触发黑名单部分,2461,0,360,0,0,0,0,0
+2025-12-04,kaishi01,黑龙江,未触发黑名单部分,5,0,0,0,0,0,0,0
+2025-12-04,jiuwuhua888,河南,short_call_duration 2s-3times-3days,87084,87084,1188,1188,9,9,3,3
+2025-12-04,yuedaibao999,湖南,未触发黑名单部分,110897,0,10355,0,2,0,0,0
+2025-12-04,weiqianbao661,四川,未触发黑名单部分,13630,0,1506,0,1,0,1,0
+2025-12-04,yuedaibao666,黑龙江,short_call_duration 2s-3times-3days,12212,12212,291,291,0,0,0,0
+2025-12-04,weiqianbao555,吉林,short_call_duration 2s-3times-3days,43867,43867,659,659,1,1,0,0
+2025-12-04,weiqianbao333,云南,未触发黑名单部分,14559,0,1143,0,2,0,0,0
+2025-12-04,baotai04,湖北,未触发黑名单部分,25341,0,1829,0,18,0,0,0
+2025-12-04,zhongandai666,广西,未触发黑名单部分,683,0,58,0,0,0,0,0
+2025-12-04,zhongandai999,江苏,short_call_duration 2s-3times-3days,191446,191446,7141,7141,3,3,2,2
+2025-12-04,cuncunhua888,河北,未触发黑名单部分,2093,0,352,0,0,0,0,0
+2025-12-04,baotai27,江西,short_call_duration 2s-3times-3days,20753,20753,1380,1380,10,10,0,0
+2025-12-04,yuedaibao666,湖北,未触发黑名单部分,20380,0,1607,0,0,0,0,0
+2025-12-04,langshun08,山东,short_call_duration 2s-3times-3days,7724,7724,140,140,0,0,0,0
+2025-12-04,taoyirong999,吉林,未触发黑名单部分,6998,0,473,0,1,0,0,0
+2025-12-04,baotai52,河南,short_call_duration 2s-3times-3days,1177,1177,28,28,0,0,0,0
+2025-12-04,haihua888,陕西,short_call_duration 2s-3times-3days,3611,3611,131,131,1,1,0,0
+2025-12-04,baotai10,青海,short_call_duration 2s-3times-3days,828,828,24,24,0,0,0,0
+2025-12-04,yuedaibao666,宁夏,未触发黑名单部分,1575,0,170,0,0,0,0,0
+2025-12-04,yuanxiaohua888,宁夏,未触发黑名单部分,1246,0,163,0,1,0,0,0
+2025-12-04,YSH,贵州,short_call_duration 2s-3times-3days,4,4,0,0,0,0,0,0
+2025-12-04,langshun16,河南,short_call_duration 2s-3times-3days,10898,10898,153,153,1,1,0,0
+2025-12-04,yuanxiaohua888,陕西,未触发黑名单部分,5051,0,719,0,2,0,0,0
+2025-12-04,kaishi01,北京,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,haihua888,内蒙古,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,haofenqi888,甘肃,short_call_duration 2s-3times-3days,26377,26377,229,229,0,0,0,0
+2025-12-04,anying888,山东,short_call_duration 2s-3times-3days,12538,12538,194,194,0,0,0,0
+2025-12-04,xiaohuifu666,浙江,short_call_duration 2s-3times-3days,5284,5284,330,330,0,0,1,1
+2025-12-04,taoyirong999,青海,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,langshun06,上海,未触发黑名单部分,32910,0,1925,0,0,0,0,0
+2025-12-04,weiqianbao555,福建,short_call_duration 2s-3times-3days,149762,149762,2366,2366,4,4,0,0
+2025-12-04,yuedaibao666,内蒙古,short_call_duration 2s-3times-3days,11805,11805,323,323,2,2,0,0
+2025-12-04,taoyirong999,吉林,short_call_duration 2s-3times-3days,12845,12845,164,164,1,1,0,0
+2025-12-04,langshun17,湖北,short_call_duration 2s-3times-3days,2785,2785,34,34,0,0,0,0
+2025-12-04,mayiprd01,山东,short_call_duration 2s-3times-3days,2125,2125,30,30,0,0,0,0
+2025-12-04,fenqile888,湖南,未触发黑名单部分,6957,0,877,0,2,0,0,0
+2025-12-04,taoyirong666,新疆,未触发黑名单部分,0,0,0,0,2,0,0,0
+2025-12-04,weiqianbao888,湖北,short_call_duration 2s-3times-3days,42900,42900,662,662,1,1,0,0
+2025-12-04,haofenqi888,河北,未触发黑名单部分,31101,0,1182,0,0,0,0,0
+2025-12-04,jixianghua888,天津,short_call_duration 2s-3times-3days,8740,8740,97,97,0,0,0,0
+2025-12-04,taoyirong666,重庆,short_call_duration 2s-3times-3days,8727,8727,87,87,0,0,0,0
+2025-12-04,mayiprd01,陕西,short_call_duration 2s-3times-3days,3071,3071,67,67,1,1,0,0
+2025-12-04,kaishi01,浙江,short_call_duration 2s-3times-3days,65,65,0,0,0,0,0,0
+2025-12-04,jiuwuhua888,山东,short_call_duration 2s-3times-3days,75041,75041,681,681,4,4,0,0
+2025-12-04,jirong666,贵州,short_call_duration 2s-3times-3days,19842,19842,496,496,0,0,0,0
+2025-12-04,xiaohuifu888,广东,short_call_duration 2s-3times-3days,7246,7246,159,159,0,0,0,0
+2025-12-04,xiaohuifu888,江西,未触发黑名单部分,7883,0,593,0,0,0,0,0
+2025-12-04,xiaohuifu888,海南,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,meixin888,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,jirong666,甘肃,short_call_duration 2s-3times-3days,22530,22530,577,577,0,0,0,0
+2025-12-04,haihua888,四川,未触发黑名单部分,2150,0,474,0,0,0,0,0
+2025-12-04,langshun17,内蒙古,未触发黑名单部分,785,0,92,0,0,0,0,0
+2025-12-04,weiqianbao333,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,xiaohuifu666,广东,未触发黑名单部分,6353,0,646,0,0,0,0,0
+2025-12-04,yuedaibao999,海南,未触发黑名单部分,38961,0,3741,0,3,0,0,0
+2025-12-04,weiqianbao333,海南,未触发黑名单部分,5451,0,332,0,1,0,1,0
+2025-12-04,cuncunhua888,贵州,未触发黑名单部分,2954,0,445,0,0,0,0,0
+2025-12-04,langshun16,陕西,short_call_duration 2s-3times-3days,7620,7620,100,100,0,0,0,0
+2025-12-04,baotai52,黑龙江,未触发黑名单部分,512,0,96,0,0,0,0,0
+2025-12-04,paipaidai661,青海,未触发黑名单部分,301,0,38,0,0,0,0,0
+2025-12-04,taoyirong666,湖北,未触发黑名单部分,6723,0,562,0,0,0,0,0
+2025-12-04,zhongandai999,湖北,short_call_duration 2s-3times-3days,102953,102953,3380,3380,1,1,0,0
+2025-12-04,weiqianbao661,青海,未触发黑名单部分,3841,0,483,0,0,0,0,0
+2025-12-04,youqian888,福建,short_call_duration 2s-3times-3days,11537,11537,82,82,0,0,0,0
+2025-12-04,qiansandai888,黑龙江,short_call_duration 2s-3times-3days,267,267,2,2,0,0,0,0
+2025-12-04,baotai04,广西,未触发黑名单部分,21532,0,1087,0,14,0,0,0
+2025-12-04,huirong888,贵州,short_call_duration 2s-3times-3days,21292,21292,176,176,0,0,0,0
+2025-12-04,mayiprd01,湖南,未触发黑名单部分,52446,0,2626,0,28,0,0,0
+2025-12-04,taoyirong666,福建,short_call_duration 2s-3times-3days,11870,11870,155,155,2,2,0,0
+2025-12-04,langshun20,内蒙古,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,jixianghua888,青海,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,weiqianbao555,辽宁,未触发黑名单部分,43357,0,3094,0,0,0,0,0
+2025-12-04,miduoduo888,吉林,未触发黑名单部分,16631,0,1340,0,0,0,0,0
+2025-12-04,miduoduo888,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,weiqianbao555,四川,short_call_duration 2s-3times-3days,220693,220693,4056,4056,6,6,0,0
+2025-12-04,langshun20,湖南,未触发黑名单部分,3984,0,549,0,1,0,0,0
+2025-12-04,baotai52,内蒙古,未触发黑名单部分,1029,0,181,0,0,0,0,0
+2025-12-04,anying888,福建,short_call_duration 2s-3times-3days,150,150,6,6,0,0,0,0
+2025-12-04,langshun16,内蒙古,short_call_duration 2s-3times-3days,3045,3045,64,64,1,1,0,0
+2025-12-04,shuxunda01,陕西,short_call_duration 2s-3times-3days,3828,3828,94,94,3,3,0,0
+2025-12-04,xiaohuifu666,重庆,未触发黑名单部分,2576,0,257,0,0,0,0,0
+2025-12-04,xiaohuifu888,陕西,未触发黑名单部分,7130,0,384,0,0,0,0,0
+2025-12-04,jiuwuhua888,内蒙古,未触发黑名单部分,12398,0,1361,0,1,0,0,0
+2025-12-04,langshun17,上海,未触发黑名单部分,2766,0,192,0,0,0,0,0
+2025-12-04,yuanxiaohua888,湖南,未触发黑名单部分,10909,0,1759,0,1,0,0,0
+2025-12-04,haofenqi888,吉林,未触发黑名单部分,9594,0,361,0,0,0,0,0
+2025-12-04,taoyirong666,广西,short_call_duration 2s-3times-3days,7130,7130,90,90,0,0,0,0
+2025-12-04,weiqianbao661,上海,short_call_duration 2s-3times-3days,12661,12661,134,134,0,0,1,1
+2025-12-04,yuanxiaohua888,贵州,未触发黑名单部分,8530,0,1061,0,0,0,0,0
+2025-12-04,mayiprd01,海南,未触发黑名单部分,2386,0,166,0,0,0,0,0
+2025-12-04,huirong888,云南,未触发黑名单部分,1968,0,203,0,0,0,0,0
+2025-12-04,yuanxiaohua888,四川,未触发黑名单部分,8211,0,1191,0,5,0,1,0
+2025-12-04,zhongandai666,陕西,未触发黑名单部分,1185,0,159,0,1,0,0,0
+2025-12-04,weiqianbao555,江西,short_call_duration 2s-3times-3days,57038,57038,1520,1520,3,3,0,0
+2025-12-04,mayiprd01,江苏,short_call_duration 2s-3times-3days,4223,4223,100,100,0,0,0,0
+2025-12-04,weiqianbao555,山西,未触发黑名单部分,86186,0,5839,0,1,0,0,0
+2025-12-04,youqian888,云南,未触发黑名单部分,21148,0,2166,0,2,0,0,0
+2025-12-04,zhongandai999,辽宁,short_call_duration 2s-3times-3days,58708,58708,2265,2265,0,0,0,0
+2025-12-04,qiansandai888,福建,short_call_duration 2s-3times-3days,1154,1154,8,8,0,0,0,0
+2025-12-04,langshun16,云南,short_call_duration 2s-3times-3days,4025,4025,94,94,1,1,0,0
+2025-12-04,anying888,陕西,short_call_duration 2s-3times-3days,3851,3851,49,49,0,0,0,0
+2025-12-04,zhongandai666,湖南,未触发黑名单部分,1924,0,255,0,0,0,0,0
+2025-12-04,jixianghua888,甘肃,short_call_duration 2s-3times-3days,5,5,0,0,0,0,0,0
+2025-12-04,YSH,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,MYtest01,上海,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,xinyongfei666,河南,未触发黑名单部分,21130,0,1406,0,0,0,0,0
+2025-12-04,langshun08,海南,short_call_duration 2s-3times-3days,5533,5533,119,119,1,1,0,0
+2025-12-04,cuncunhua888,上海,short_call_duration 2s-3times-3days,1750,1750,32,32,0,0,0,0
+2025-12-04,jixianghua888,云南,未触发黑名单部分,2949,0,335,0,0,0,0,0
+2025-12-04,fenqile888,重庆,未触发黑名单部分,1193,0,135,0,0,0,0,0
+2025-12-04,qiansandai888,河南,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,meixin888,湖南,未触发黑名单部分,35654,0,4619,0,5,0,0,0
+2025-12-04,YSH,湖北,short_call_duration 2s-3times-3days,4393,4393,142,142,0,0,0,0
+2025-12-04,xinyongfei666,海南,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,河北,未触发黑名单部分,124563,0,3484,0,0,0,0,0
+2025-12-04,xinyongfei666,安徽,未触发黑名单部分,14700,0,1350,0,0,0,0,0
+2025-12-04,YSH,辽宁,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,yuedaibao999,湖北,short_call_duration 2s-3times-3days,194925,194925,3774,3774,5,5,1,1
+2025-12-04,weiqianbao888,江西,short_call_duration 2s-3times-3days,30716,30716,568,568,0,0,0,0
+2025-12-04,yunshenghua888,河北,short_call_duration 2s-3times-3days,26818,26818,425,425,1,1,0,0
+2025-12-04,zhongandai999,辽宁,未触发黑名单部分,19441,0,3602,0,0,0,0,0
+2025-12-04,meixin888,广东,short_call_duration 2s-3times-3days,216901,216901,4659,4659,9,9,1,1
+2025-12-04,xinyongfei666,湖南,未触发黑名单部分,15427,0,1015,0,0,0,0,0
+2025-12-04,langshun06,天津,未触发黑名单部分,12062,0,862,0,0,0,0,0
+2025-12-04,langshun20,河北,short_call_duration 2s-3times-3days,5,5,0,0,0,0,0,0
+2025-12-04,MYtest01,江苏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,haofenqi888,河南,short_call_duration 2s-3times-3days,122409,122409,1067,1067,3,3,1,1
+2025-12-04,yuedaibao999,吉林,未触发黑名单部分,30062,0,2668,0,0,0,0,0
+2025-12-04,baotai52,黑龙江,short_call_duration 2s-3times-3days,148,148,4,4,0,0,0,0
+2025-12-04,jixianghua888,内蒙古,short_call_duration 2s-3times-3days,11,11,0,0,0,0,0,0
+2025-12-04,weiqianbao888,天津,未触发黑名单部分,2988,0,476,0,0,0,0,0
+2025-12-04,yunshenghua888,海南,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,taoyirong666,上海,short_call_duration 2s-3times-3days,10602,10602,78,78,0,0,0,0
+2025-12-04,jiuwuhua888,河南,未触发黑名单部分,32121,0,3232,0,7,0,0,0
+2025-12-04,meixin888,上海,short_call_duration 2s-3times-3days,19848,19848,281,281,0,0,1,1
+2025-12-04,paipaidai661,浙江,short_call_duration 2s-3times-3days,3787,3787,219,219,0,0,0,0
+2025-12-04,cuncunhua888,黑龙江,short_call_duration 2s-3times-3days,1156,1156,28,28,0,0,0,0
+2025-12-04,weiqianbao555,青海,未触发黑名单部分,15301,0,1204,0,0,0,0,0
+2025-12-04,shuxunda01,湖北,short_call_duration 2s-3times-3days,3671,3671,86,86,0,0,0,0
+2025-12-04,yunshenghua888,吉林,short_call_duration 2s-3times-3days,19,19,0,0,0,0,0,0
+2025-12-04,baotai10,四川,short_call_duration 2s-3times-3days,28988,28988,841,841,0,0,0,0
+2025-12-04,weiqianbao333,山西,short_call_duration 2s-3times-3days,43170,43170,416,416,1,1,0,0
+2025-12-04,yuedaibao666,吉林,short_call_duration 2s-3times-3days,17064,17064,351,351,2,2,0,0
+2025-12-04,baotai27,广东,short_call_duration 2s-3times-3days,27222,27222,487,487,14,14,0,0
+2025-12-04,paipaidai661,山东,未触发黑名单部分,5688,0,542,0,0,0,0,0
+2025-12-04,jixianghua888,广西,未触发黑名单部分,7304,0,823,0,2,0,1,0
+2025-12-04,youqian888,黑龙江,short_call_duration 2s-3times-3days,10,10,0,0,0,0,0,0
+2025-12-04,YSH,青海,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,haihua888,贵州,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,yuedaibao999,上海,short_call_duration 2s-3times-3days,83026,83026,1290,1290,0,0,1,1
+2025-12-04,shuxunda01,四川,未触发黑名单部分,5797,0,854,0,0,0,0,0
+2025-12-04,jirong666,海南,short_call_duration 2s-3times-3days,9929,9929,225,225,1,1,0,0
+2025-12-04,yuanxiaohua888,河北,short_call_duration 2s-3times-3days,13858,13858,291,291,0,0,0,0
+2025-12-04,mayiprd01,福建,未触发黑名单部分,9094,0,527,0,7,0,0,0
+2025-12-04,langshun16,天津,short_call_duration 2s-3times-3days,9804,9804,113,113,0,0,0,0
+2025-12-04,taoyirong666,广东,未触发黑名单部分,20083,0,1981,0,3,0,0,0
+2025-12-04,huirong888,安徽,short_call_duration 2s-3times-3days,71,71,0,0,0,0,0,0
+2025-12-04,haihua888,湖南,未触发黑名单部分,9,0,0,0,0,0,0,0
+2025-12-04,haihua888,江西,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,weiqianbao333,贵州,未触发黑名单部分,16388,0,1206,0,1,0,0,0
+2025-12-04,haihua888,河南,short_call_duration 2s-3times-3days,10,10,0,0,0,0,0,0
+2025-12-04,YSH,吉林,未触发黑名单部分,27,0,0,0,0,0,0,0
+2025-12-04,taoyirong999,湖北,short_call_duration 2s-3times-3days,41633,41633,497,497,2,2,0,0
+2025-12-04,yuanxiaohua888,湖南,short_call_duration 2s-3times-3days,25042,25042,601,601,9,9,1,1
+2025-12-04,shuxunda01,广西,short_call_duration 2s-3times-3days,4311,4311,130,130,0,0,0,0
+2025-12-04,yuedaibao666,甘肃,short_call_duration 2s-3times-3days,11229,11229,279,279,0,0,0,0
+2025-12-04,fenqile888,广西,未触发黑名单部分,6932,0,716,0,1,0,0,0
+2025-12-04,langshun16,贵州,未触发黑名单部分,6,0,0,0,0,0,0,0
+2025-12-04,jiuwuhua888,宁夏,short_call_duration 2s-3times-3days,12287,12287,261,261,1,1,0,0
+2025-12-04,baotai27,内蒙古,未触发黑名单部分,120393,0,11138,0,77,0,2,0
+2025-12-04,yuedaibao666,天津,未触发黑名单部分,6236,0,699,0,0,0,0,0
+2025-12-04,anying888,甘肃,未触发黑名单部分,267,0,19,0,0,0,0,0
+2025-12-04,yuedaibao999,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,baotai27,浙江,未触发黑名单部分,655573,0,60752,0,390,0,7,0
+2025-12-04,baotai10,福建,short_call_duration 2s-3times-3days,16942,16942,446,446,0,0,0,0
+2025-12-04,yuedaibao666,湖南,未触发黑名单部分,22011,0,2141,0,1,0,0,0
+2025-12-04,shuxunda01,贵州,short_call_duration 2s-3times-3days,6123,6123,154,154,0,0,0,0
+2025-12-04,baotai10,甘肃,未触发黑名单部分,20599,0,2082,0,0,0,0,0
+2025-12-04,yuedaibao999,黑龙江,未触发黑名单部分,27723,0,2284,0,0,0,0,0
+2025-12-04,langshun08,广西,short_call_duration 2s-3times-3days,5648,5648,102,102,0,0,0,0
+2025-12-04,anying888,重庆,未触发黑名单部分,213,0,20,0,0,0,0,0
+2025-12-04,jixianghua888,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,jixianghua888,上海,short_call_duration 2s-3times-3days,16138,16138,151,151,0,0,1,1
+2025-12-04,baotai04,广东,short_call_duration 2s-3times-3days,36518,36518,878,878,11,11,0,0
+2025-12-04,jiuwuhua888,四川,未触发黑名单部分,33813,0,3266,0,3,0,2,0
+2025-12-04,youqian888,海南,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,福建,short_call_duration 2s-3times-3days,137506,137506,570,570,2,2,1,1
+2025-12-04,weiqianbao333,福建,short_call_duration 2s-3times-3days,55741,55741,557,557,4,4,0,0
+2025-12-04,haofenqi888,河北,short_call_duration 2s-3times-3days,63589,63589,582,582,0,0,0,0
+2025-12-04,langshun06,湖北,未触发黑名单部分,16826,0,1015,0,0,0,1,0
+2025-12-04,langshun08,湖南,未触发黑名单部分,7399,0,812,0,2,0,1,0
+2025-12-04,weiqianbao333,湖北,short_call_duration 2s-3times-3days,51245,51245,468,468,0,0,0,0
+2025-12-04,jiuwuhua888,黑龙江,short_call_duration 2s-3times-3days,22007,22007,333,333,0,0,0,0
+2025-12-04,baotai52,云南,未触发黑名单部分,1597,0,254,0,0,0,0,0
+2025-12-04,weiqianbao888,广东,short_call_duration 2s-3times-3days,155547,155547,2308,2308,6,6,1,1
+2025-12-04,meixin888,贵州,未触发黑名单部分,28428,0,3227,0,4,0,0,0
+2025-12-04,yuedaibao999,山西,未触发黑名单部分,68892,0,5905,0,1,0,0,0
+2025-12-04,xinyongfei666,山东,short_call_duration 2s-3times-3days,8366,8366,208,208,0,0,0,0
+2025-12-04,yuanxiaohua888,浙江,未触发黑名单部分,9644,0,1616,0,6,0,0,0
+2025-12-04,langshun20,安徽,short_call_duration 2s-3times-3days,3646,3646,78,78,0,0,0,0
+2025-12-04,kaishi01,安徽,未触发黑名单部分,29,0,8,0,0,0,0,0
+2025-12-04,yuedaibao999,陕西,short_call_duration 2s-3times-3days,203077,203077,4103,4103,8,8,2,2
+2025-12-04,weiqianbao333,湖南,short_call_duration 2s-3times-3days,76214,76214,777,777,12,12,0,0
+2025-12-04,anying888,辽宁,short_call_duration 2s-3times-3days,1273,1273,42,42,0,0,0,0
+2025-12-04,weiqianbao555,四川,未触发黑名单部分,157996,0,13224,0,8,0,1,0
+2025-12-04,baotaitest01,山东,未触发黑名单部分,5,0,5,0,0,0,0,0
+2025-12-04,yuedaibao666,广西,未触发黑名单部分,19299,0,1908,0,2,0,2,0
+2025-12-04,cuncunhua888,甘肃,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,xiaohuifu666,广西,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,xiaohuifu888,福建,short_call_duration 2s-3times-3days,3821,3821,70,70,0,0,0,0
+2025-12-04,fenqile888,上海,未触发黑名单部分,591,0,58,0,0,0,0,0
+2025-12-04,meixin888,河北,short_call_duration 2s-3times-3days,63613,63613,1139,1139,0,0,0,0
+2025-12-04,baotai27,陕西,short_call_duration 2s-3times-3days,36177,36177,1170,1170,9,9,0,0
+2025-12-04,shuxunda01,福建,未触发黑名单部分,3295,0,437,0,0,0,0,0
+2025-12-04,zhongandai666,吉林,short_call_duration 2s-3times-3days,1327,1327,30,30,0,0,0,0
+2025-12-04,shuxunda01,内蒙古,未触发黑名单部分,2,0,1,0,0,0,0,0
+2025-12-04,anying888,湖南,未触发黑名单部分,435,0,39,0,0,0,0,0
+2025-12-04,jiuwuhua888,广西,short_call_duration 2s-3times-3days,106665,106665,1431,1431,2,2,0,0
+2025-12-04,langshun06,山西,未触发黑名单部分,11494,0,818,0,0,0,0,0
+2025-12-04,weiqianbao888,安徽,short_call_duration 2s-3times-3days,31993,31993,497,497,0,0,0,0
+2025-12-04,haofenqi888,青海,未触发黑名单部分,2807,0,128,0,0,0,0,0
+2025-12-04,fenqile888,天津,未触发黑名单部分,31,0,3,0,0,0,0,0
+2025-12-04,langshun17,云南,未触发黑名单部分,9,0,1,0,0,0,0,0
+2025-12-04,haozhouzhuan888,陕西,short_call_duration 2s-3times-3days,180728,180728,807,807,3,3,0,0
+2025-12-04,taoyirong999,上海,short_call_duration 2s-3times-3days,15806,15806,165,165,0,0,1,1
+2025-12-04,haofenqi888,天津,未触发黑名单部分,5693,0,219,0,0,0,0,0
+2025-12-04,anying888,山西,未触发黑名单部分,2681,0,361,0,0,0,0,0
+2025-12-04,weiqianbao333,青海,未触发黑名单部分,2068,0,202,0,0,0,0,0
+2025-12-04,baotai04,广东,未触发黑名单部分,584344,0,39075,0,177,0,4,0
+2025-12-04,xiaohuifu666,江苏,未触发黑名单部分,9647,0,889,0,0,0,0,0
+2025-12-04,baotai52,广东,short_call_duration 2s-3times-3days,1400,1400,57,57,0,0,0,0
+2025-12-04,jixianghua888,福建,未触发黑名单部分,4,0,0,0,0,0,0,0
+2025-12-04,qiansandai888,青海,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,weiqianbao661,宁夏,short_call_duration 2s-3times-3days,5907,5907,94,94,0,0,0,0
+2025-12-04,yuedaibao666,上海,short_call_duration 2s-3times-3days,21158,21158,370,370,0,0,0,0
+2025-12-04,shuxunda01,黑龙江,未触发黑名单部分,1022,0,168,0,0,0,0,0
+2025-12-04,jixianghua888,广东,short_call_duration 2s-3times-3days,103201,103201,1578,1578,6,6,1,1
+2025-12-04,weiqianbao555,天津,short_call_duration 2s-3times-3days,29726,29726,355,355,0,0,0,0
+2025-12-04,xiaohuifu666,湖南,short_call_duration 2s-3times-3days,2748,2748,87,87,0,0,0,0
+2025-12-04,yunshenghua888,广东,未触发黑名单部分,248,0,2,0,0,0,0,0
+2025-12-04,YSH,广东,short_call_duration 2s-3times-3days,57,57,0,0,0,0,0,0
+2025-12-04,haofenqi888,上海,short_call_duration 2s-3times-3days,29466,29466,348,348,0,0,0,0
+2025-12-04,jiuwuhua888,安徽,未触发黑名单部分,17615,0,1919,0,2,0,0,0
+2025-12-04,haofenqi888,江西,short_call_duration 2s-3times-3days,30761,30761,289,289,0,0,1,1
+2025-12-04,taoyirong999,湖南,short_call_duration 2s-3times-3days,37199,37199,516,516,2,2,0,0
+2025-12-04,taoyirong999,贵州,short_call_duration 2s-3times-3days,39115,39115,417,417,0,0,0,0
+2025-12-04,paipaidai661,上海,short_call_duration 2s-3times-3days,2609,2609,59,59,0,0,0,0
+2025-12-04,langshun06,重庆,short_call_duration 2s-3times-3days,28796,28796,416,416,2,2,0,0
+2025-12-04,fenqile888,广东,未触发黑名单部分,14666,0,1436,0,6,0,0,0
+2025-12-04,baotai52,青海,short_call_duration 2s-3times-3days,24,24,0,0,0,0,0,0
+2025-12-04,meixin888,辽宁,short_call_duration 2s-3times-3days,25473,25473,569,569,1,1,0,0
+2025-12-04,anying888,贵州,short_call_duration 2s-3times-3days,26582,26582,283,283,0,0,0,0
+2025-12-04,yunshenghua888,安徽,short_call_duration 2s-3times-3days,38386,38386,664,664,3,3,0,0
+2025-12-04,anying888,河北,short_call_duration 2s-3times-3days,177,177,3,3,0,0,0,0
+2025-12-04,weiqianbao333,上海,short_call_duration 2s-3times-3days,19113,19113,127,127,0,0,0,0
+2025-12-04,weiqianbao661,天津,short_call_duration 2s-3times-3days,5817,5817,50,50,0,0,0,0
+2025-12-04,langshun16,甘肃,未触发黑名单部分,1890,0,148,0,0,0,0,0
+2025-12-04,huirong888,重庆,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,meixin888,四川,short_call_duration 2s-3times-3days,90273,90273,1723,1723,9,9,0,0
+2025-12-04,taoyirong999,云南,short_call_duration 2s-3times-3days,36446,36446,404,404,4,4,0,0
+2025-12-04,langshun08,河南,未触发黑名单部分,7663,0,1113,0,1,0,0,0
+2025-12-04,taoyirong999,天津,未触发黑名单部分,2784,0,212,0,0,0,0,0
+2025-12-04,jiuwuhua888,吉林,short_call_duration 2s-3times-3days,22462,22462,267,267,3,3,0,0
+2025-12-04,jirong666,湖南,未触发黑名单部分,18369,0,2055,0,0,0,0,0
+2025-12-04,weiqianbao661,山东,未触发黑名单部分,11844,0,1047,0,1,0,0,0
+2025-12-04,langshun20,云南,short_call_duration 2s-3times-3days,8,8,0,0,0,0,0,0
+2025-12-04,xinyongfei666,广西,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,baotai52,甘肃,未触发黑名单部分,697,0,102,0,0,0,0,0
+2025-12-04,jiuwuhua888,上海,未触发黑名单部分,6617,0,569,0,0,0,0,0
+2025-12-04,youqian888,陕西,short_call_duration 2s-3times-3days,11167,11167,107,107,3,3,0,0
+2025-12-04,jirong666,福建,short_call_duration 2s-3times-3days,42405,42405,950,950,1,1,0,0
+2025-12-04,baotai27,青海,short_call_duration 2s-3times-3days,1969,1969,88,88,0,0,0,0
+2025-12-04,huirong888,内蒙古,short_call_duration 2s-3times-3days,12,12,0,0,0,0,0,0
+2025-12-04,yunshenghua888,云南,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,fenqile888,黑龙江,short_call_duration 2s-3times-3days,958,958,9,9,0,0,0,0
+2025-12-04,taoyirong999,内蒙古,short_call_duration 2s-3times-3days,26,26,0,0,0,0,0,0
+2025-12-04,miduoduo888,陕西,未触发黑名单部分,46701,0,3975,0,1,0,0,0
+2025-12-04,weiqianbao333,江苏,未触发黑名单部分,12879,0,900,0,1,0,1,0
+2025-12-04,xiaohuifu888,山西,short_call_duration 2s-3times-3days,3822,3822,66,66,0,0,0,0
+2025-12-04,zhongandai666,甘肃,short_call_duration 2s-3times-3days,1303,1303,38,38,0,0,0,0
+2025-12-04,baotai52,重庆,short_call_duration 2s-3times-3days,82,82,6,6,0,0,0,0
+2025-12-04,jixianghua888,山东,short_call_duration 2s-3times-3days,40471,40471,531,531,2,2,0,0
+2025-12-04,meixin888,河北,未触发黑名单部分,20916,0,2805,0,0,0,0,0
+2025-12-04,anying888,黑龙江,未触发黑名单部分,137,0,9,0,0,0,0,0
+2025-12-04,xiaohuifu888,内蒙古,未触发黑名单部分,4912,0,324,0,0,0,0,0
+2025-12-04,weiqianbao661,河北,short_call_duration 2s-3times-3days,32680,32680,402,402,0,0,1,1
+2025-12-04,haozhouzhuan888,湖南,未触发黑名单部分,194836,0,5592,0,10,0,0,0
+2025-12-04,weiqianbao661,海南,未触发黑名单部分,3969,0,362,0,1,0,1,0
+2025-12-04,weiqianbao661,黑龙江,未触发黑名单部分,4062,0,371,0,0,0,0,0
+2025-12-04,langshun06,内蒙古,未触发黑名单部分,24059,0,3241,0,1,0,0,0
+2025-12-04,baotai52,江西,未触发黑名单部分,1247,0,218,0,0,0,0,0
+2025-12-04,langshun17,浙江,未触发黑名单部分,4842,0,443,0,0,0,0,0
+2025-12-04,langshun17,天津,未触发黑名单部分,948,0,73,0,0,0,0,0
+2025-12-04,kaishi01,贵州,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,yuedaibao999,河南,未触发黑名单部分,107062,0,9524,0,6,0,1,0
+2025-12-04,qiansandai888,山东,未触发黑名单部分,1103,0,109,0,0,0,0,0
+2025-12-04,baotai52,四川,short_call_duration 2s-3times-3days,439,439,13,13,0,0,0,0
+2025-12-04,anying888,浙江,short_call_duration 2s-3times-3days,6197,6197,188,188,1,1,0,0
+2025-12-04,yuanxiaohua888,江西,未触发黑名单部分,5244,0,723,0,7,0,0,0
+2025-12-04,fenqile888,海南,未触发黑名单部分,1351,0,185,0,0,0,0,0
+2025-12-04,haofenqi888,内蒙古,short_call_duration 2s-3times-3days,39491,39491,371,371,1,1,0,0
+2025-12-04,langshun08,四川,short_call_duration 2s-3times-3days,9542,9542,184,184,1,1,0,0
+2025-12-04,baotai52,福建,未触发黑名单部分,1167,0,149,0,0,0,0,0
+2025-12-04,yuedaibao666,山西,short_call_duration 2s-3times-3days,47154,47154,967,967,1,1,0,0
+2025-12-04,weiqianbao888,贵州,short_call_duration 2s-3times-3days,53543,53543,628,628,1,1,0,0
+2025-12-04,weiqianbao555,湖北,未触发黑名单部分,100810,0,7085,0,5,0,0,0
+2025-12-04,jirong666,山东,short_call_duration 2s-3times-3days,70077,70077,1434,1434,0,0,1,1
+2025-12-04,yuedaibao666,海南,未触发黑名单部分,7438,0,654,0,0,0,0,0
+2025-12-04,fenqile888,海南,short_call_duration 2s-3times-3days,983,983,13,13,0,0,0,0
+2025-12-04,yuanxiaohua888,内蒙古,未触发黑名单部分,3217,0,421,0,2,0,0,0
+2025-12-04,langshun20,福建,short_call_duration 2s-3times-3days,1959,1959,34,34,0,0,0,0
+2025-12-04,yuedaibao666,广西,short_call_duration 2s-3times-3days,40460,40460,849,849,1,1,0,0
+2025-12-04,baotai52,内蒙古,short_call_duration 2s-3times-3days,448,448,30,30,0,0,0,0
+2025-12-04,yuedaibao999,广西,short_call_duration 2s-3times-3days,273432,273432,6529,6529,4,4,2,2
+2025-12-04,baotai27,湖北,short_call_duration 2s-3times-3days,27992,27992,1183,1183,10,10,0,0
+2025-12-04,huirong888,黑龙江,short_call_duration 2s-3times-3days,4155,4155,61,61,0,0,0,0
+2025-12-04,paipaidai661,山西,未触发黑名单部分,1786,0,166,0,0,0,0,0
+2025-12-04,haofenqi888,山西,未触发黑名单部分,25481,0,800,0,1,0,0,0
+2025-12-04,miduoduo888,海南,未触发黑名单部分,24854,0,2311,0,3,0,0,0
+2025-12-04,paipaidai661,浙江,未触发黑名单部分,6248,0,963,0,0,0,0,0
+2025-12-04,qiansandai888,上海,short_call_duration 2s-3times-3days,1433,1433,10,10,0,0,0,0
+2025-12-04,huirong888,甘肃,未触发黑名单部分,1251,0,161,0,0,0,0,0
+2025-12-04,haihua888,宁夏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,jirong666,青海,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,zhongandai999,河南,未触发黑名单部分,49155,0,8090,0,0,0,0,0
+2025-12-04,langshun06,山西,short_call_duration 2s-3times-3days,12937,12937,155,155,0,0,0,0
+2025-12-04,langshun08,上海,未触发黑名单部分,4829,0,381,0,0,0,0,0
+2025-12-04,yuanxiaohua888,天津,未触发黑名单部分,803,0,114,0,0,0,0,0
+2025-12-04,paipaidai661,湖北,short_call_duration 2s-3times-3days,2163,2163,57,57,0,0,0,0
+2025-12-04,jiuwuhua888,山西,未触发黑名单部分,18026,0,1575,0,1,0,0,0
+2025-12-04,anying888,湖南,short_call_duration 2s-3times-3days,185,185,4,4,0,0,0,0
+2025-12-04,zhongandai666,宁夏,未触发黑名单部分,273,0,36,0,0,0,0,0
+2025-12-04,weiqianbao555,湖北,short_call_duration 2s-3times-3days,162511,162511,2554,2554,3,3,0,0
+2025-12-04,huirong888,山东,未触发黑名单部分,1646,0,243,0,0,0,0,0
+2025-12-04,yuedaibao999,河北,short_call_duration 2s-3times-3days,209510,209510,4648,4648,0,0,2,2
+2025-12-04,miduoduo888,湖南,short_call_duration 2s-3times-3days,179662,179662,3600,3600,8,8,1,1
+2025-12-04,weiqianbao888,安徽,未触发黑名单部分,11106,0,1599,0,0,0,0,0
+2025-12-04,anying888,内蒙古,未触发黑名单部分,4307,0,647,0,0,0,0,0
+2025-12-04,taoyirong666,辽宁,未触发黑名单部分,4011,0,448,0,1,0,0,0
+2025-12-04,shuxunda01,广西,未触发黑名单部分,2297,0,423,0,0,0,0,0
+2025-12-04,jirong666,湖北,short_call_duration 2s-3times-3days,51806,51806,1010,1010,1,1,0,0
+2025-12-04,xiaohuifu888,河北,short_call_duration 2s-3times-3days,5027,5027,82,82,0,0,0,0
+2025-12-04,paipaidai661,辽宁,未触发黑名单部分,1715,0,179,0,0,0,1,0
+2025-12-04,huirong888,天津,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,langshun16,江苏,未触发黑名单部分,21307,0,1418,0,1,0,0,0
+2025-12-04,jirong666,上海,未触发黑名单部分,11170,0,1031,0,0,0,0,0
+2025-12-04,zhongandai666,云南,未触发黑名单部分,463,0,62,0,0,0,0,0
+2025-12-04,kaishi01,江西,未触发黑名单部分,47,0,16,0,0,0,0,0
+2025-12-04,baotai27,河南,short_call_duration 2s-3times-3days,35216,35216,1539,1539,18,18,0,0
+2025-12-04,weiqianbao555,贵州,未触发黑名单部分,154498,0,11114,0,1,0,0,0
+2025-12-04,yuedaibao999,上海,未触发黑名单部分,21635,0,2533,0,0,0,1,0
+2025-12-04,langshun17,江西,未触发黑名单部分,677,0,41,0,0,0,0,0
+2025-12-04,yuanxiaohua888,安徽,未触发黑名单部分,4414,0,662,0,2,0,0,0
+2025-12-04,baotai10,福建,未触发黑名单部分,43515,0,4096,0,0,0,1,0
+2025-12-04,huirong888,湖北,short_call_duration 2s-3times-3days,13364,13364,139,139,3,3,0,0
+2025-12-04,langshun08,云南,未触发黑名单部分,11031,0,1068,0,2,0,0,0
+2025-12-04,huirong888,浙江,short_call_duration 2s-3times-3days,5274,5274,75,75,1,1,0,0
+2025-12-04,taoyirong666,宁夏,short_call_duration 2s-3times-3days,1183,1183,23,23,1,1,0,0
+2025-12-04,yuanxiaohua888,广西,未触发黑名单部分,8272,0,1029,0,5,0,0,0
+2025-12-04,xiaohuifu888,辽宁,short_call_duration 2s-3times-3days,2176,2176,38,38,0,0,0,0
+2025-12-04,huirong888,河南,未触发黑名单部分,3074,0,341,0,0,0,0,0
+2025-12-04,baotai27,河南,未触发黑名单部分,462521,0,35416,0,255,0,8,0
+2025-12-04,shuxunda01,山东,short_call_duration 2s-3times-3days,4689,4689,126,126,0,0,0,0
+2025-12-04,fenqile888,甘肃,short_call_duration 2s-3times-3days,857,857,8,8,0,0,0,0
+2025-12-04,shuxunda01,吉林,short_call_duration 2s-3times-3days,1595,1595,49,49,1,1,0,0
+2025-12-04,baotai52,山西,short_call_duration 2s-3times-3days,529,529,13,13,0,0,0,0
+2025-12-04,xiaohuifu888,山东,未触发黑名单部分,16768,0,877,0,0,0,0,0
+2025-12-04,meixin888,安徽,未触发黑名单部分,13991,0,2360,0,2,0,0,0
+2025-12-04,xinyongfei666,上海,short_call_duration 2s-3times-3days,4868,4868,98,98,0,0,1,1
+2025-12-04,langshun17,内蒙古,short_call_duration 2s-3times-3days,821,821,12,12,0,0,0,0
+2025-12-04,langshun08,甘肃,short_call_duration 2s-3times-3days,1252,1252,32,32,0,0,0,0
+2025-12-04,haihua888,黑龙江,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,langshun20,广西,未触发黑名单部分,1,0,1,0,0,0,0,0
+2025-12-04,haozhouzhuan888,吉林,未触发黑名单部分,46033,0,1282,0,1,0,0,0
+2025-12-04,cuncunhua888,福建,short_call_duration 2s-3times-3days,3421,3421,51,51,2,2,0,0
+2025-12-04,langshun16,广西,未触发黑名单部分,24,0,1,0,0,0,0,0
+2025-12-04,jirong666,内蒙古,short_call_duration 2s-3times-3days,29486,29486,724,724,0,0,0,0
+2025-12-04,langshun06,浙江,short_call_duration 2s-3times-3days,57397,57397,1686,1686,3,3,1,1
+2025-12-04,weiqianbao661,山西,short_call_duration 2s-3times-3days,27633,27633,282,282,2,2,0,0
+2025-12-04,langshun16,江西,short_call_duration 2s-3times-3days,2045,2045,27,27,1,1,0,0
+2025-12-04,yuedaibao999,江西,short_call_duration 2s-3times-3days,94038,94038,2643,2643,4,4,0,0
+2025-12-04,yuedaibao666,云南,未触发黑名单部分,19086,0,2094,0,3,0,0,0
+2025-12-04,haihua888,广西,未触发黑名单部分,1500,0,229,0,0,0,0,0
+2025-12-04,baotai04,青海,short_call_duration 2s-3times-3days,201,201,13,13,1,1,0,0
+2025-12-04,haofenqi888,黑龙江,short_call_duration 2s-3times-3days,21850,21850,182,182,0,0,1,1
+2025-12-04,miduoduo888,安徽,short_call_duration 2s-3times-3days,86590,86590,1513,1513,2,2,0,0
+2025-12-04,jiuwuhua888,陕西,未触发黑名单部分,20286,0,1930,0,1,0,0,0
+2025-12-04,fenqile888,河北,未触发黑名单部分,4187,0,463,0,0,0,0,0
+2025-12-04,xinyongfei666,浙江,未触发黑名单部分,27554,0,2830,0,1,0,0,0
+2025-12-04,taoyirong999,陕西,未触发黑名单部分,17227,0,1061,0,0,0,0,0
+2025-12-04,langshun16,重庆,未触发黑名单部分,15165,0,1201,0,0,0,0,0
+2025-12-04,jiuwuhua888,云南,未触发黑名单部分,33920,0,3647,0,5,0,1,0
+2025-12-04,yuedaibao666,浙江,未触发黑名单部分,41099,0,5394,0,6,0,0,0
+2025-12-04,anying888,福建,未触发黑名单部分,368,0,25,0,0,0,0,0
+2025-12-04,YSH,内蒙古,short_call_duration 2s-3times-3days,12,12,0,0,0,0,0,0
+2025-12-04,baotai27,吉林,未触发黑名单部分,107130,0,9332,0,54,0,1,0
+2025-12-04,yuedaibao999,广东,未触发黑名单部分,231842,0,20905,0,0,0,1,0
+2025-12-04,langshun20,辽宁,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,zhongandai999,上海,short_call_duration 2s-3times-3days,59354,59354,2501,2501,0,0,1,1
+2025-12-04,haozhouzhuan888,陕西,未触发黑名单部分,85780,0,2961,0,5,0,0,0
+2025-12-04,weiqianbao661,河南,未触发黑名单部分,14964,0,1584,0,4,0,0,0
+2025-12-04,youqian888,河北,short_call_duration 2s-3times-3days,6126,6126,68,68,0,0,0,0
+2025-12-04,mayiprd01,青海,short_call_duration 2s-3times-3days,181,181,7,7,0,0,0,0
+2025-12-04,langshun06,河南,short_call_duration 2s-3times-3days,25573,25573,384,384,3,3,0,0
+2025-12-04,langshun08,广西,未触发黑名单部分,4014,0,339,0,0,0,0,0
+2025-12-04,xiaohuifu888,重庆,short_call_duration 2s-3times-3days,1118,1118,23,23,0,0,0,0
+2025-12-04,jixianghua888,山西,short_call_duration 2s-3times-3days,6885,6885,79,79,0,0,0,0
+2025-12-04,qiansandai888,山西,short_call_duration 2s-3times-3days,386,386,2,2,0,0,0,0
+2025-12-04,meixin888,宁夏,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,baotai27,重庆,short_call_duration 2s-3times-3days,11919,11919,420,420,3,3,1,1
+2025-12-04,haofenqi888,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,kaishi01,安徽,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,xiaohuifu888,广西,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,taoyirong999,广东,未触发黑名单部分,64296,0,3693,0,1,0,1,0
+2025-12-04,haozhouzhuan888,辽宁,short_call_duration 2s-3times-3days,54842,54842,239,239,0,0,0,0
+2025-12-04,taoyirong666,青海,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,langshun17,广东,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,xinyongfei666,广东,short_call_duration 2s-3times-3days,21320,21320,546,546,0,0,0,0
+2025-12-04,langshun16,天津,未触发黑名单部分,5120,0,313,0,0,0,0,0
+2025-12-04,langshun06,宁夏,short_call_duration 2s-3times-3days,4334,4334,115,115,0,0,0,0
+2025-12-04,qiansandai888,辽宁,未触发黑名单部分,573,0,78,0,0,0,0,0
+2025-12-04,xiaohuifu666,甘肃,未触发黑名单部分,1218,0,107,0,0,0,0,0
+2025-12-04,jixianghua888,上海,未触发黑名单部分,3350,0,393,0,0,0,0,0
+2025-12-04,zhongandai999,四川,未触发黑名单部分,47201,0,6961,0,0,0,0,0
+2025-12-04,anying888,浙江,未触发黑名单部分,5612,0,963,0,2,0,0,0
+2025-12-04,haihua888,内蒙古,未触发黑名单部分,4,0,0,0,0,0,0,0
+2025-12-04,haihua888,陕西,未触发黑名单部分,3028,0,491,0,0,0,0,0
+2025-12-04,weiqianbao333,内蒙古,未触发黑名单部分,5600,0,440,0,0,0,0,0
+2025-12-04,xinyongfei666,福建,未触发黑名单部分,1338,0,92,0,0,0,0,0
+2025-12-04,YSH,山东,未触发黑名单部分,6528,0,968,0,1,0,0,0
+2025-12-04,jiuwuhua888,天津,未触发黑名单部分,3173,0,336,0,0,0,0,0
+2025-12-04,baotai04,宁夏,未触发黑名单部分,3563,0,255,0,1,0,0,0
+2025-12-04,baotai27,山西,short_call_duration 2s-3times-3days,22184,22184,1258,1258,5,5,1,1
+2025-12-04,xiaohuifu888,重庆,未触发黑名单部分,5481,0,465,0,0,0,0,0
+2025-12-04,yuanxiaohua888,黑龙江,未触发黑名单部分,2398,0,285,0,0,0,0,0
+2025-12-04,paipaidai661,山西,short_call_duration 2s-3times-3days,1661,1661,53,53,0,0,1,1
+2025-12-04,xinyongfei666,河南,short_call_duration 2s-3times-3days,10399,10399,233,233,0,0,0,0
+2025-12-04,youqian888,甘肃,未触发黑名单部分,15796,0,1628,0,0,0,0,0
+2025-12-04,baotai52,广西,未触发黑名单部分,128,0,25,0,0,0,0,0
+2025-12-04,yuanxiaohua888,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,cuncunhua888,青海,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,jiuwuhua888,山西,short_call_duration 2s-3times-3days,58713,58713,695,695,2,2,0,0
+2025-12-04,langshun16,吉林,未触发黑名单部分,1986,0,208,0,0,0,0,0
+2025-12-04,huirong888,广西,未触发黑名单部分,5709,0,643,0,1,0,1,0
+2025-12-04,xiaohuifu888,宁夏,未触发黑名单部分,1662,0,134,0,0,0,0,0
+2025-12-04,youqian888,宁夏,short_call_duration 2s-3times-3days,3,3,0,0,0,0,0,0
+2025-12-04,weiqianbao555,广西,short_call_duration 2s-3times-3days,171128,171128,2961,2961,4,4,0,0
+2025-12-04,zhongandai999,福建,未触发黑名单部分,19079,0,2488,0,0,0,0,0
+2025-12-04,baotai04,福建,short_call_duration 2s-3times-3days,1538,1538,93,93,1,1,0,0
+2025-12-04,langshun17,广东,short_call_duration 2s-3times-3days,3,3,0,0,0,0,0,0
+2025-12-04,paipaidai661,河北,short_call_duration 2s-3times-3days,2349,2349,81,81,0,0,0,0
+2025-12-04,kaishi01,江苏,未触发黑名单部分,40,0,11,0,0,0,0,0
+2025-12-04,miduoduo888,内蒙古,short_call_duration 2s-3times-3days,62,62,1,1,0,0,0,0
+2025-12-04,huirong888,广东,未触发黑名单部分,16992,0,2173,0,4,0,0,0
+2025-12-04,langshun17,江苏,short_call_duration 2s-3times-3days,10403,10403,136,136,1,1,0,0
+2025-12-04,langshun16,陕西,未触发黑名单部分,6171,0,298,0,0,0,0,0
+2025-12-04,taoyirong999,内蒙古,未触发黑名单部分,52,0,0,0,0,0,0,0
+2025-12-04,taoyirong999,河南,未触发黑名单部分,25655,0,1597,0,5,0,0,0
+2025-12-04,shuxunda01,甘肃,short_call_duration 2s-3times-3days,2725,2725,95,95,0,0,0,0
+2025-12-04,langshun08,重庆,short_call_duration 2s-3times-3days,7220,7220,142,142,1,1,1,1
+2025-12-04,baotai04,辽宁,short_call_duration 2s-3times-3days,422,422,23,23,1,1,0,0
+2025-12-04,langshun17,四川,short_call_duration 2s-3times-3days,5911,5911,100,100,1,1,0,0
+2025-12-04,shuxunda01,四川,short_call_duration 2s-3times-3days,5850,5850,149,149,0,0,0,0
+2025-12-04,langshun16,云南,未触发黑名单部分,6715,0,520,0,1,0,0,0
+2025-12-04,jiuwuhua888,福建,short_call_duration 2s-3times-3days,64732,64732,649,649,3,3,0,0
+2025-12-04,jixianghua888,山西,未触发黑名单部分,1588,0,161,0,0,0,0,0
+2025-12-04,yuanxiaohua888,河北,未触发黑名单部分,5464,0,809,0,0,0,1,0
+2025-12-04,zhongandai999,天津,short_call_duration 2s-3times-3days,27085,27085,780,780,0,0,1,1
+2025-12-04,yuanxiaohua888,广东,short_call_duration 2s-3times-3days,46657,46657,1167,1167,9,9,1,1
+2025-12-04,xinyongfei666,内蒙古,short_call_duration 2s-3times-3days,3846,3846,115,115,0,0,0,0
+2025-12-04,qiansandai888,山西,未触发黑名单部分,286,0,32,0,0,0,0,0
+2025-12-04,yuanxiaohua888,云南,short_call_duration 2s-3times-3days,13859,13859,325,325,5,5,0,0
+2025-12-04,yuanxiaohua888,甘肃,short_call_duration 2s-3times-3days,7995,7995,179,179,0,0,0,0
+2025-12-04,YSH,湖北,未触发黑名单部分,6816,0,1453,0,2,0,1,0
+2025-12-04,zhongandai666,四川,未触发黑名单部分,2477,0,361,0,0,0,0,0
+2025-12-04,anying888,云南,未触发黑名单部分,1727,0,226,0,1,0,0,0
+2025-12-04,baotai10,贵州,未触发黑名单部分,19910,0,2333,0,1,0,0,0
+2025-12-04,youqian888,山西,short_call_duration 2s-3times-3days,3890,3890,43,43,0,0,0,0
+2025-12-04,baotai52,江苏,short_call_duration 2s-3times-3days,1029,1029,31,31,1,1,0,0
+2025-12-04,baotai10,河南,未触发黑名单部分,73702,0,7461,0,0,0,0,0
+2025-12-04,baotai10,江苏,short_call_duration 2s-3times-3days,42555,42555,1249,1249,0,0,0,0
+2025-12-04,weiqianbao888,重庆,short_call_duration 2s-3times-3days,18014,18014,249,249,2,2,0,0
+2025-12-04,kaishi01,上海,short_call_duration 2s-3times-3days,4,4,0,0,0,0,0,0
+2025-12-04,youqian888,重庆,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,mayiprd01,海南,short_call_duration 2s-3times-3days,360,360,5,5,0,0,0,0
+2025-12-04,baotai27,重庆,未触发黑名单部分,164397,0,16638,0,100,0,1,0
+2025-12-04,xiaohuifu888,辽宁,未触发黑名单部分,6005,0,435,0,0,0,0,0
+2025-12-04,xinyongfei666,内蒙古,未触发黑名单部分,7815,0,516,0,0,0,0,0
+2025-12-04,langshun20,江西,未触发黑名单部分,826,0,124,0,1,0,0,0
+2025-12-04,anying888,江西,short_call_duration 2s-3times-3days,121,121,8,8,0,0,0,0
+2025-12-04,mayiprd01,江西,short_call_duration 2s-3times-3days,1693,1693,31,31,0,0,0,0
+2025-12-04,baotai04,重庆,short_call_duration 2s-3times-3days,633,633,36,36,0,0,0,0
+2025-12-04,xiaohuifu666,重庆,short_call_duration 2s-3times-3days,761,761,16,16,0,0,0,0
+2025-12-04,jixianghua888,四川,未触发黑名单部分,4023,0,459,0,2,0,1,0
+2025-12-04,langshun08,山西,未触发黑名单部分,3615,0,332,0,0,0,0,0
+2025-12-04,taoyirong666,云南,short_call_duration 2s-3times-3days,5580,5580,93,93,1,1,0,0
+2025-12-04,langshun08,宁夏,未触发黑名单部分,1598,0,146,0,0,0,0,0
+2025-12-04,anying888,湖北,short_call_duration 2s-3times-3days,3187,3187,61,61,1,1,0,0
+2025-12-04,yuanxiaohua888,福建,未触发黑名单部分,5581,0,729,0,2,0,1,0
+2025-12-04,miduoduo888,河南,short_call_duration 2s-3times-3days,139250,139250,2447,2447,4,4,1,1
+2025-12-04,yuanxiaohua888,甘肃,未触发黑名单部分,3416,0,417,0,0,0,0,0
+2025-12-04,langshun17,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,cuncunhua888,四川,short_call_duration 2s-3times-3days,5561,5561,138,138,0,0,0,0
+2025-12-04,taoyirong999,宁夏,short_call_duration 2s-3times-3days,3447,3447,49,49,0,0,0,0
+2025-12-04,jixianghua888,辽宁,short_call_duration 2s-3times-3days,6017,6017,82,82,0,0,0,0
+2025-12-04,taoyirong666,河北,未触发黑名单部分,5347,0,457,0,0,0,0,0
+2025-12-04,zhongandai666,湖北,未触发黑名单部分,1930,0,298,0,1,0,0,0
+2025-12-04,taoyirong999,黑龙江,未触发黑名单部分,6212,0,323,0,0,0,0,0
+2025-12-04,langshun17,山西,short_call_duration 2s-3times-3days,1800,1800,28,28,0,0,0,0
+2025-12-04,anying888,四川,short_call_duration 2s-3times-3days,16170,16170,335,335,1,1,0,0
+2025-12-04,baotai52,天津,short_call_duration 2s-3times-3days,124,124,2,2,0,0,0,0
+2025-12-04,langshun08,青海,未触发黑名单部分,1458,0,114,0,0,0,0,0
+2025-12-04,anying888,安徽,short_call_duration 2s-3times-3days,4630,4630,98,98,0,0,0,0
+2025-12-04,baotai27,广西,未触发黑名单部分,341574,0,20996,0,168,0,1,0
+2025-12-04,zhongandai999,天津,未触发黑名单部分,7182,0,1036,0,0,0,0,0
+2025-12-04,weiqianbao661,云南,未触发黑名单部分,14057,0,1518,0,3,0,0,0
+2025-12-04,taoyirong666,福建,未触发黑名单部分,4947,0,449,0,1,0,0,0
+2025-12-04,haihua888,浙江,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,河南,short_call_duration 2s-3times-3days,191736,191736,983,983,5,5,3,3
+2025-12-04,zhongandai999,黑龙江,short_call_duration 2s-3times-3days,34030,34030,1234,1234,0,0,0,0
+2025-12-04,jiuwuhua888,吉林,未触发黑名单部分,8295,0,713,0,2,0,0,0
+2025-12-04,jixianghua888,内蒙古,未触发黑名单部分,21,0,0,0,0,0,0,0
+2025-12-04,jirong666,青海,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,zhongandai666,河北,short_call_duration 2s-3times-3days,4643,4643,128,128,0,0,0,0
+2025-12-04,langshun08,浙江,未触发黑名单部分,25635,0,3381,0,1,0,0,0
+2025-12-04,jirong666,重庆,short_call_duration 2s-3times-3days,18489,18489,537,537,0,0,0,0
+2025-12-04,jirong666,江苏,short_call_duration 2s-3times-3days,85332,85332,1640,1640,1,1,1,1
+2025-12-04,yuedaibao666,天津,short_call_duration 2s-3times-3days,11176,11176,224,224,0,0,0,0
+2025-12-04,shuxunda01,江西,short_call_duration 2s-3times-3days,3023,3023,113,113,0,0,0,0
+2025-12-04,yunshenghua888,河南,short_call_duration 2s-3times-3days,83572,83572,1604,1604,2,2,1,1
+2025-12-04,huirong888,山西,short_call_duration 2s-3times-3days,7162,7162,78,78,0,0,0,0
+2025-12-04,kaishi01,山东,未触发黑名单部分,17,0,2,0,0,0,0,0
+2025-12-04,weiqianbao333,安徽,short_call_duration 2s-3times-3days,38367,38367,378,378,0,0,1,1
+2025-12-04,taoyirong999,天津,short_call_duration 2s-3times-3days,6557,6557,72,72,0,0,0,0
+2025-12-04,fenqile888,吉林,未触发黑名单部分,1615,0,161,0,0,0,0,0
+2025-12-04,yunshenghua888,宁夏,未触发黑名单部分,8,0,1,0,0,0,0,0
+2025-12-04,jixianghua888,黑龙江,未触发黑名单部分,28,0,0,0,0,0,0,0
+2025-12-04,paipaidai661,内蒙古,未触发黑名单部分,1561,0,159,0,0,0,0,0
+2025-12-04,taoyirong666,天津,未触发黑名单部分,2501,0,250,0,0,0,0,0
+2025-12-04,mayiprd01,贵州,short_call_duration 2s-3times-3days,1753,1753,30,30,0,0,0,0
+2025-12-04,jiuwuhua888,青海,short_call_duration 2s-3times-3days,7475,7475,180,180,1,1,0,0
+2025-12-04,youqian888,天津,short_call_duration 2s-3times-3days,5349,5349,39,39,0,0,0,0
+2025-12-04,weiqianbao333,山西,未触发黑名单部分,9123,0,618,0,1,0,0,0
+2025-12-04,weiqianbao888,云南,未触发黑名单部分,13793,0,1735,0,1,0,0,0
+2025-12-04,jixianghua888,山东,未触发黑名单部分,10342,0,1173,0,0,0,0,0
+2025-12-04,zhongandai666,贵州,未触发黑名单部分,7,0,0,0,0,0,0,0
+2025-12-04,yunshenghua888,宁夏,short_call_duration 2s-3times-3days,4,4,0,0,0,0,0,0
+2025-12-04,miduoduo888,浙江,未触发黑名单部分,45223,0,5580,0,4,0,0,0
+2025-12-04,youqian888,辽宁,short_call_duration 2s-3times-3days,3859,3859,47,47,0,0,0,0
+2025-12-04,fenqile888,重庆,short_call_duration 2s-3times-3days,930,930,13,13,0,0,0,0
+2025-12-04,YSH,黑龙江,short_call_duration 2s-3times-3days,11,11,0,0,0,0,0,0
+2025-12-04,jixianghua888,四川,short_call_duration 2s-3times-3days,16176,16176,195,195,0,0,0,0
+2025-12-04,weiqianbao555,广西,未触发黑名单部分,100011,0,8611,0,6,0,0,0
+2025-12-04,qiansandai888,吉林,short_call_duration 2s-3times-3days,363,363,6,6,0,0,0,0
+2025-12-04,YSH,河南,short_call_duration 2s-3times-3days,78,78,0,0,0,0,0,0
+2025-12-04,qiansandai888,陕西,未触发黑名单部分,2446,0,281,0,0,0,0,0
+2025-12-04,zhongandai666,内蒙古,未触发黑名单部分,972,0,163,0,0,0,0,0
+2025-12-04,haofenqi888,海南,未触发黑名单部分,18,0,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,重庆,short_call_duration 2s-3times-3days,70922,70922,292,292,2,2,1,1
+2025-12-04,weiqianbao888,河北,short_call_duration 2s-3times-3days,46116,46116,686,686,0,0,2,2
+2025-12-04,anying888,四川,未触发黑名单部分,10241,0,1603,0,0,0,0,0
+2025-12-04,yunshenghua888,辽宁,short_call_duration 2s-3times-3days,2005,2005,55,55,0,0,0,0
+2025-12-04,mayiprd01,福建,short_call_duration 2s-3times-3days,962,962,33,33,0,0,0,0
+2025-12-04,qiansandai888,河北,short_call_duration 2s-3times-3days,453,453,7,7,0,0,0,0
+2025-12-04,haozhouzhuan888,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,youqian888,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,kaishi01,贵州,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,yuedaibao666,福建,short_call_duration 2s-3times-3days,36618,36618,734,734,4,4,0,0
+2025-12-04,taoyirong666,江苏,short_call_duration 2s-3times-3days,24116,24116,243,243,0,0,0,0
+2025-12-04,taoyirong999,重庆,未触发黑名单部分,11590,0,820,0,0,0,1,0
+2025-12-04,langshun20,山东,short_call_duration 2s-3times-3days,5485,5485,63,63,0,0,0,0
+2025-12-04,fenqile888,上海,short_call_duration 2s-3times-3days,891,891,8,8,0,0,0,0
+2025-12-04,yuedaibao999,内蒙古,short_call_duration 2s-3times-3days,32917,32917,939,939,1,1,0,0
+2025-12-04,weiqianbao555,甘肃,short_call_duration 2s-3times-3days,75829,75829,1527,1527,1,1,0,0
+2025-12-04,fenqile888,贵州,short_call_duration 2s-3times-3days,2754,2754,33,33,1,1,0,0
+2025-12-04,baotai10,吉林,未触发黑名单部分,18850,0,2021,0,0,0,0,0
+2025-12-04,taoyirong666,黑龙江,未触发黑名单部分,3192,0,305,0,0,0,0,0
+2025-12-04,jirong666,浙江,short_call_duration 2s-3times-3days,56356,56356,2575,2575,4,4,0,0
+2025-12-04,langshun08,河北,未触发黑名单部分,19060,0,2383,0,1,0,0,0
+2025-12-04,youqian888,浙江,short_call_duration 2s-3times-3days,13225,13225,310,310,1,1,0,0
+2025-12-04,huirong888,河北,未触发黑名单部分,4596,0,584,0,0,0,0,0
+2025-12-04,taoyirong999,山东,未触发黑名单部分,23823,0,1241,0,1,0,0,0
+2025-12-04,langshun17,吉林,short_call_duration 2s-3times-3days,879,879,11,11,0,0,0,0
+2025-12-04,anying888,广东,short_call_duration 2s-3times-3days,558,558,9,9,0,0,0,0
+2025-12-04,xiaohuifu666,河南,未触发黑名单部分,4468,0,515,0,1,0,0,0
+2025-12-04,youqian888,内蒙古,未触发黑名单部分,16,0,0,0,0,0,0,0
+2025-12-04,baotai27,江苏,short_call_duration 2s-3times-3days,46647,46647,2228,2228,19,19,0,0
+2025-12-04,YSH,山西,未触发黑名单部分,1747,0,349,0,0,0,0,0
+2025-12-04,zhongandai666,天津,short_call_duration 2s-3times-3days,1023,1023,24,24,0,0,0,0
+2025-12-04,shuxunda01,山西,short_call_duration 2s-3times-3days,2731,2731,85,85,0,0,0,0
+2025-12-04,paipaidai661,陕西,未触发黑名单部分,2274,0,203,0,0,0,0,0
+2025-12-04,miduoduo888,内蒙古,未触发黑名单部分,129,0,3,0,0,0,0,0
+2025-12-04,mayiprd01,吉林,未触发黑名单部分,5478,0,341,0,2,0,0,0
+2025-12-04,weiqianbao661,黑龙江,short_call_duration 2s-3times-3days,9706,9706,130,130,0,0,0,0
+2025-12-04,xinyongfei666,甘肃,未触发黑名单部分,5168,0,330,0,0,0,0,0
+2025-12-04,taoyirong999,河南,short_call_duration 2s-3times-3days,50283,50283,748,748,5,5,0,0
+2025-12-04,baotai52,浙江,short_call_duration 2s-3times-3days,782,782,68,68,0,0,0,0
+2025-12-04,langshun08,辽宁,short_call_duration 2s-3times-3days,0,0,0,0,0,0,0,0
+2025-12-04,miduoduo888,青海,未触发黑名单部分,12,0,2,0,0,0,0,0
+2025-12-04,baotai10,内蒙古,short_call_duration 2s-3times-3days,12461,12461,297,297,0,0,0,0
+2025-12-04,haozhouzhuan888,海南,未触发黑名单部分,17,0,0,0,0,0,0,0
+2025-12-04,jiuwuhua888,上海,short_call_duration 2s-3times-3days,22674,22674,122,122,0,0,0,0
+2025-12-04,fenqile888,广西,short_call_duration 2s-3times-3days,4900,4900,63,63,1,1,2,2
+2025-12-04,langshun16,湖北,未触发黑名单部分,9334,0,843,0,0,0,0,0
+2025-12-04,xiaohuifu888,吉林,未触发黑名单部分,2855,0,222,0,0,0,0,0
+2025-12-04,baotaitest01,河南,未触发黑名单部分,4,0,4,0,0,0,0,0
+2025-12-04,yunshenghua888,黑龙江,未触发黑名单部分,35,0,2,0,0,0,0,0
+2025-12-04,miduoduo888,吉林,short_call_duration 2s-3times-3days,35040,35040,586,586,0,0,1,1
+2025-12-04,huirong888,上海,未触发黑名单部分,4,0,0,0,0,0,0,0
+2025-12-04,meixin888,广西,未触发黑名单部分,38021,0,4803,0,3,0,1,0
+2025-12-04,langshun20,四川,未触发黑名单部分,6122,0,257,0,0,0,0,0
+2025-12-04,baotai52,陕西,未触发黑名单部分,1086,0,141,0,0,0,0,0
+2025-12-04,baotai04,吉林,short_call_duration 2s-3times-3days,189,189,7,7,0,0,0,0
+2025-12-04,haozhouzhuan888,青海,未触发黑名单部分,11,0,0,0,0,0,0,0
+2025-12-04,langshun20,江西,short_call_duration 2s-3times-3days,2817,2817,62,62,0,0,0,0
+2025-12-04,taoyirong999,四川,short_call_duration 2s-3times-3days,59940,59940,781,781,3,3,0,0
+2025-12-04,baotai10,山西,未触发黑名单部分,41884,0,3259,0,0,0,0,0
+2025-12-04,cuncunhua888,江苏,未触发黑名单部分,2303,0,384,0,1,0,0,0
+2025-12-04,xiaohuifu888,浙江,未触发黑名单部分,18351,0,1868,0,0,0,0,0
+2025-12-04,haihua888,甘肃,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,YSH,广东,未触发黑名单部分,115,0,0,0,0,0,0,0
+2025-12-04,kaishi01,辽宁,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,qiansandai888,辽宁,short_call_duration 2s-3times-3days,479,479,3,3,0,0,0,0
+2025-12-04,xiaohuifu666,甘肃,short_call_duration 2s-3times-3days,973,973,37,37,0,0,0,0
+2025-12-04,haihua888,辽宁,未触发黑名单部分,1,0,0,0,0,0,0,0
+2025-12-04,huirong888,新疆,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,baotai27,江苏,未触发黑名单部分,565852,0,40837,0,274,0,5,0
+2025-12-04,paipaidai661,广东,short_call_duration 2s-3times-3days,4651,4651,105,105,0,0,0,0
+2025-12-04,youqian888,河南,short_call_duration 2s-3times-3days,6415,6415,51,51,0,0,0,0
+2025-12-04,haofenqi888,云南,short_call_duration 2s-3times-3days,38832,38832,310,310,0,0,0,0
+2025-12-04,yunshenghua888,湖北,未触发黑名单部分,25623,0,2099,0,1,0,0,0
+2025-12-04,haofenqi888,重庆,short_call_duration 2s-3times-3days,18584,18584,175,175,0,0,0,0
+2025-12-04,jirong666,四川,未触发黑名单部分,21420,0,2369,0,0,0,0,0
+2025-12-04,qiansandai888,湖北,short_call_duration 2s-3times-3days,918,918,8,8,0,0,0,0
+2025-12-04,fenqile888,江苏,short_call_duration 2s-3times-3days,2763,2763,32,32,1,1,0,0
+2025-12-04,xinyongfei666,江苏,未触发黑名单部分,28109,0,1514,0,0,0,0,0
+2025-12-04,meixin888,贵州,short_call_duration 2s-3times-3days,71948,71948,1285,1285,3,3,0,0
+2025-12-04,baotai04,湖南,未触发黑名单部分,116730,0,9010,0,46,0,0,0
+2025-12-04,xinyongfei666,山西,未触发黑名单部分,13931,0,760,0,1,0,0,0
+2025-12-04,langshun08,贵州,未触发黑名单部分,7495,0,526,0,0,0,0,0
+2025-12-04,baotai04,宁夏,short_call_duration 2s-3times-3days,267,267,14,14,0,0,0,0
+2025-12-04,qiansandai888,天津,未触发黑名单部分,435,0,56,0,0,0,0,0
+2025-12-04,kaishi01,河南,short_call_duration 2s-3times-3days,2,2,1,1,0,0,0,0
+2025-12-04,haofenqi888,广西,未触发黑名单部分,44,0,6,0,0,0,0,0
+2025-12-04,haihua888,浙江,short_call_duration 2s-3times-3days,3,3,0,0,0,0,0,0
+2025-12-04,baotai27,辽宁,未触发黑名单部分,111698,0,9697,0,45,0,0,0
+2025-12-04,yunshenghua888,安徽,未触发黑名单部分,15998,0,1463,0,2,0,1,0
+2025-12-04,haozhouzhuan888,湖南,short_call_duration 2s-3times-3days,247382,247382,1099,1099,2,2,0,0
+2025-12-04,langshun06,云南,未触发黑名单部分,26820,0,3100,0,2,0,0,0
+2025-12-04,yuanxiaohua888,江西,short_call_duration 2s-3times-3days,10758,10758,263,263,3,3,0,0
+2025-12-04,zhongandai666,浙江,short_call_duration 2s-3times-3days,7032,7032,363,363,1,1,0,0
+2025-12-04,shuxunda01,山东,未触发黑名单部分,4155,0,486,0,0,0,1,0
+2025-12-04,cuncunhua888,江西,未触发黑名单部分,1395,0,242,0,0,0,0,0
+2025-12-04,jiuwuhua888,湖北,short_call_duration 2s-3times-3days,66458,66458,831,831,3,3,0,0
+2025-12-04,jixianghua888,重庆,short_call_duration 2s-3times-3days,24394,24394,440,440,2,2,1,1
+2025-12-04,yuedaibao999,安徽,未触发黑名单部分,51307,0,4936,0,4,0,0,0
+2025-12-04,xiaohuifu888,甘肃,short_call_duration 2s-3times-3days,1518,1518,43,43,0,0,0,0
+2025-12-04,yuanxiaohua888,内蒙古,short_call_duration 2s-3times-3days,7054,7054,154,154,2,2,0,0
+2025-12-04,qiansandai888,陕西,short_call_duration 2s-3times-3days,1260,1260,12,12,0,0,0,0
+2025-12-04,paipaidai661,江西,short_call_duration 2s-3times-3days,1677,1677,70,70,0,0,0,0
+2025-12-04,baotai52,湖南,short_call_duration 2s-3times-3days,553,553,21,21,0,0,0,0
+2025-12-04,mayiprd01,广西,未触发黑名单部分,59272,0,2833,0,14,0,0,0
+2025-12-04,yuedaibao666,江西,short_call_duration 2s-3times-3days,23028,23028,545,545,0,0,0,0
+2025-12-04,langshun08,江苏,未触发黑名单部分,15426,0,1394,0,1,0,0,0
+2025-12-04,weiqianbao333,四川,未触发黑名单部分,17280,0,1321,0,0,0,0,0
+2025-12-04,baotai52,山东,short_call_duration 2s-3times-3days,799,799,21,21,0,0,0,0
+2025-12-04,langshun08,湖南,short_call_duration 2s-3times-3days,7285,7285,191,191,0,0,0,0
+2025-12-04,cuncunhua888,吉林,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,langshun06,四川,short_call_duration 2s-3times-3days,59391,59391,809,809,2,2,1,1
+2025-12-04,yuedaibao666,湖北,short_call_duration 2s-3times-3days,42926,42926,812,812,2,2,0,0
+2025-12-04,langshun06,广西,未触发黑名单部分,24959,0,1883,0,3,0,1,0
+2025-12-04,youqian888,甘肃,short_call_duration 2s-3times-3days,3065,3065,45,45,0,0,0,0
+2025-12-04,haofenqi888,江西,未触发黑名单部分,15142,0,642,0,0,0,0,0
+2025-12-04,yunshenghua888,青海,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,zhongandai999,陕西,short_call_duration 2s-3times-3days,85500,85500,2673,2673,2,2,0,0
+2025-12-04,baotai04,陕西,未触发黑名单部分,32777,0,1863,0,21,0,0,0
+2025-12-04,anying888,河北,未触发黑名单部分,315,0,18,0,0,0,0,0
+2025-12-04,jirong666,安徽,short_call_duration 2s-3times-3days,42693,42693,938,938,0,0,0,0
+2025-12-04,langshun08,黑龙江,short_call_duration 2s-3times-3days,2045,2045,63,63,0,0,0,0
+2025-12-04,mayiprd01,山西,short_call_duration 2s-3times-3days,1229,1229,42,42,0,0,0,0
+2025-12-04,zhongandai666,天津,未触发黑名单部分,358,0,47,0,0,0,0,0
+2025-12-04,taoyirong666,辽宁,short_call_duration 2s-3times-3days,8574,8574,149,149,2,2,0,0
+2025-12-04,xinyongfei666,四川,未触发黑名单部分,13643,0,923,0,0,0,0,0
+2025-12-04,baotai04,内蒙古,short_call_duration 2s-3times-3days,841,841,56,56,1,1,0,0
+2025-12-04,langshun06,黑龙江,未触发黑名单部分,12331,0,989,0,0,0,0,0
+2025-12-04,baotai27,甘肃,未触发黑名单部分,24394,0,1363,0,11,0,1,0
+2025-12-04,fenqile888,黑龙江,未触发黑名单部分,1700,0,137,0,0,0,0,0
+2025-12-04,shuxunda01,河南,short_call_duration 2s-3times-3days,4721,4721,140,140,1,1,0,0
+2025-12-04,weiqianbao888,福建,未触发黑名单部分,13960,0,1703,0,2,0,0,0
+2025-12-04,weiqianbao555,山东,未触发黑名单部分,127961,0,7765,0,1,0,0,0
+2025-12-04,yuedaibao999,四川,short_call_duration 2s-3times-3days,277576,277576,6135,6135,2,2,0,0
+2025-12-04,mayiprd01,湖北,未触发黑名单部分,28732,0,1316,0,7,0,0,0
+2025-12-04,jirong666,安徽,未触发黑名单部分,13738,0,1744,0,1,0,1,0
+2025-12-04,youqian888,河南,未触发黑名单部分,5824,0,376,0,0,0,0,0
+2025-12-04,weiqianbao888,辽宁,未触发黑名单部分,7642,0,1137,0,1,0,0,0
+2025-12-04,weiqianbao661,广西,short_call_duration 2s-3times-3days,50090,50090,560,560,1,1,0,0
+2025-12-04,haofenqi888,贵州,short_call_duration 2s-3times-3days,7,7,0,0,0,0,0,0
+2025-12-04,langshun06,辽宁,short_call_duration 2s-3times-3days,11414,11414,155,155,0,0,0,0
+2025-12-04,yuanxiaohua888,辽宁,未触发黑名单部分,2323,0,310,0,1,0,0,0
+2025-12-04,jiuwuhua888,浙江,未触发黑名单部分,38239,0,4162,0,6,0,0,0
+2025-12-04,meixin888,山西,short_call_duration 2s-3times-3days,55442,55442,966,966,3,3,0,0
+2025-12-04,weiqianbao555,内蒙古,short_call_duration 2s-3times-3days,41494,41494,1012,1012,2,2,0,0
+2025-12-04,yuanxiaohua888,江苏,未触发黑名单部分,5517,0,818,0,3,0,0,0
+2025-12-04,paipaidai661,河北,未触发黑名单部分,2914,0,284,0,0,0,0,0
+2025-12-04,anying888,海南,未触发黑名单部分,132,0,10,0,0,0,0,0
+2025-12-04,yuedaibao666,河北,short_call_duration 2s-3times-3days,49029,49029,1034,1034,0,0,0,0
+2025-12-04,haozhouzhuan888,青海,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,miduoduo888,上海,short_call_duration 2s-3times-3days,46822,46822,418,418,0,0,0,0
+2025-12-04,weiqianbao333,湖北,未触发黑名单部分,10440,0,791,0,0,0,0,0
+2025-12-04,xiaohuifu888,安徽,short_call_duration 2s-3times-3days,3530,3530,78,78,0,0,0,0
+2025-12-04,jirong666,上海,short_call_duration 2s-3times-3days,29663,29663,585,585,0,0,0,0
+2025-12-04,xiaohuifu666,内蒙古,未触发黑名单部分,2013,0,225,0,0,0,0,0
+2025-12-04,youqian888,福建,未触发黑名单部分,8153,0,482,0,0,0,0,0
+2025-12-04,langshun16,内蒙古,未触发黑名单部分,6013,0,573,0,0,0,0,0
+2025-12-04,qiansandai888,内蒙古,short_call_duration 2s-3times-3days,1,1,0,0,0,0,0,0
+2025-12-04,meixin888,海南,未触发黑名单部分,9503,0,1234,0,0,0,0,0
+2025-12-04,xiaohuifu666,山西,short_call_duration 2s-3times-3days,2340,2340,66,66,0,0,0,0
+2025-12-04,weiqianbao661,宁夏,未触发黑名单部分,5527,0,609,0,1,0,0,0
+2025-12-04,weiqianbao555,河北,未触发黑名单部分,106397,0,8076,0,0,0,0,0
+2025-12-04,fenqile888,山东,short_call_duration 2s-3times-3days,4094,4094,40,40,1,1,0,0
+2025-12-04,weiqianbao333,安徽,未触发黑名单部分,8561,0,741,0,0,0,0,0
+2025-12-04,weiqianbao555,广东,未触发黑名单部分,264948,0,21460,0,6,0,1,0
+2025-12-04,mayiprd01,广东,未触发黑名单部分,79804,0,4897,0,21,0,0,0
+2025-12-04,taoyirong666,湖南,未触发黑名单部分,5129,0,484,0,1,0,0,0
+2025-12-04,mayiprd01,广东,short_call_duration 2s-3times-3days,4528,4528,68,68,2,2,0,0
+2025-12-04,baotai04,安徽,未触发黑名单部分,3,0,0,0,0,0,0,0
+2025-12-04,paipaidai661,贵州,未触发黑名单部分,22,0,0,0,0,0,0,0
+2025-12-04,qiansandai888,内蒙古,未触发黑名单部分,2,0,0,0,0,0,0,0
+2025-12-04,youqian888,山东,未触发黑名单部分,2572,0,144,0,0,0,0,0
+2025-12-04,qiansandai888,湖北,未触发黑名单部分,773,0,69,0,0,0,0,0
+2025-12-04,xiaohuifu666,内蒙古,short_call_duration 2s-3times-3days,1468,1468,45,45,0,0,0,0
+2025-12-04,haihua888,山西,short_call_duration 2s-3times-3days,933,933,48,48,0,0,1,1
+2025-12-04,langshun16,辽宁,未触发黑名单部分,4778,0,370,0,0,0,0,0
+2025-12-04,haozhouzhuan888,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,yuedaibao666,山东,short_call_duration 2s-3times-3days,60989,60989,1147,1147,2,2,0,0
+2025-12-04,kaishi01,湖南,未触发黑名单部分,8,0,4,0,0,0,0,0
+2025-12-04,xinyongfei666,吉林,short_call_duration 2s-3times-3days,2276,2276,64,64,0,0,0,0
+2025-12-04,baotai52,广东,未触发黑名单部分,3839,0,649,0,0,0,0,0
+2025-12-04,xiaohuifu666,湖南,未触发黑名单部分,3335,0,332,0,0,0,0,0
+2025-12-04,anying888,吉林,short_call_duration 2s-3times-3days,43,43,0,0,0,0,0,0
+2025-12-04,weiqianbao555,湖南,未触发黑名单部分,149513,0,12362,0,4,0,0,0
+2025-12-04,haofenqi888,辽宁,short_call_duration 2s-3times-3days,32194,32194,275,275,0,0,0,0
+2025-12-04,haihua888,湖南,short_call_duration 2s-3times-3days,15,15,0,0,0,0,0,0
+2025-12-04,yuedaibao999,吉林,short_call_duration 2s-3times-3days,62697,62697,1347,1347,0,0,0,0
+2025-12-04,taoyirong999,重庆,short_call_duration 2s-3times-3days,18987,18987,255,255,1,1,0,0
+2025-12-04,baotai52,云南,short_call_duration 2s-3times-3days,319,319,13,13,0,0,0,0
+2025-12-04,xiaohuifu888,甘肃,未触发黑名单部分,3625,0,243,0,0,0,0,0
+2025-12-04,meixin888,福建,short_call_duration 2s-3times-3days,64239,64239,1007,1007,5,5,1,1
+2025-12-04,fenqile888,内蒙古,未触发黑名单部分,694,0,57,0,0,0,0,0
+2025-12-04,yunshenghua888,广西,未触发黑名单部分,25,0,1,0,0,0,0,0
+2025-12-04,kaishi01,云南,未触发黑名单部分,4,0,0,0,0,0,0,0
+2025-12-04,haozhouzhuan888,黑龙江,short_call_duration 2s-3times-3days,45838,45838,211,211,0,0,0,0
+2025-12-04,fenqile888,湖南,short_call_duration 2s-3times-3days,4951,4951,77,77,5,5,0,0
+2025-12-04,miduoduo888,江苏,short_call_duration 2s-3times-3days,165035,165035,1919,1919,7,7,1,1
+2025-12-04,langshun17,河南,未触发黑名单部分,4140,0,380,0,0,0,0,0
+2025-12-04,anying888,山东,未触发黑名单部分,7619,0,809,0,0,0,0,0
+2025-12-04,haofenqi888,安徽,未触发黑名单部分,19177,0,853,0,0,0,0,0
+2025-12-04,baotai04,青海,未触发黑名单部分,3634,0,294,0,0,0,0,0
+2025-12-04,YSH,陕西,short_call_duration 2s-3times-3days,12,12,0,0,0,0,0,0
+2025-12-04,jiuwuhua888,甘肃,未触发黑名单部分,13725,0,1151,0,2,0,0,0
+2025-12-04,langshun08,内蒙古,short_call_duration 2s-3times-3days,1974,1974,40,40,0,0,0,0
+2025-12-04,baotai27,宁夏,short_call_duration 2s-3times-3days,3290,3290,124,124,1,1,0,0
+2025-12-04,baotai04,贵州,short_call_duration 2s-3times-3days,1870,1870,111,111,1,1,0,0
+2025-12-04,jirong666,宁夏,short_call_duration 2s-3times-3days,3,3,0,0,0,0,0,0
+2025-12-04,huirong888,云南,short_call_duration 2s-3times-3days,7901,7901,99,99,2,2,0,0
+2025-12-04,langshun08,贵州,short_call_duration 2s-3times-3days,5618,5618,90,90,2,2,0,0
+2025-12-04,baotai52,天津,未触发黑名单部分,288,0,39,0,0,0,0,0
+2025-12-04,YSH,江西,short_call_duration 2s-3times-3days,2,2,0,0,0,0,0,0
+2025-12-04,paipaidai661,江苏,未触发黑名单部分,9405,0,996,0,1,0,0,0
+2025-12-04,xinyongfei666,山东,未触发黑名单部分,17300,0,858,0,0,0,0,0
+2025-12-04,xiaohuifu888,广东,未触发黑名单部分,18269,0,1299,0,0,0,0,0
+2025-12-04,yuedaibao666,甘肃,未触发黑名单部分,5860,0,575,0,0,0,0,0
+2025-12-04,xiaohuifu666,河北,未触发黑名单部分,3641,0,336,0,0,0,0,0
+2025-12-04,haofenqi888,安徽,short_call_duration 2s-3times-3days,41514,41514,379,379,0,0,0,0
+2025-12-04,zhongandai666,江苏,未触发黑名单部分,3575,0,584,0,1,0,0,0
+2025-12-04,taoyirong999,西藏,未触发黑名单部分,0,0,0,0,0,0,0,0
+2025-12-04,anying888,山西,short_call_duration 2s-3times-3days,4362,4362,81,81,0,0,0,0
+2025-12-04,weiqianbao333,江西,未触发黑名单部分,12671,0,934,0,4,0,0,0
+2025-12-04,xinyongfei666,江西,short_call_duration 2s-3times-3days,5967,5967,162,162,0,0,0,0
+2025-12-04,cuncunhua888,广东,short_call_duration 2s-3times-3days,15725,15725,312,312,1,1,0,0
+2025-12-04,taoyirong999,江西,short_call_duration 2s-3times-3days,18581,18581,279,279,0,0,0,0
+2025-12-04,weiqianbao661,安徽,未触发黑名单部分,8150,0,959,0,1,0,0,0
+2025-12-04,langshun06,河北,未触发黑名单部分,35230,0,3049,0,0,0,0,0
+2025-12-04,zhongandai999,吉林,未触发黑名单部分,10592,0,1743,0,0,0,0,0
+2025-12-04,weiqianbao661,浙江,short_call_duration 2s-3times-3days,31523,31523,624,624,4,4,0,0
+2025-12-04,baotai10,山东,未触发黑名单部分,73119,0,7402,0,0,0,0,0
+2025-12-04,jixianghua888,河北,未触发黑名单部分,6054,0,697,0,0,0,0,0
+2025-12-04,haihua888,湖北,short_call_duration 2s-3times-3days,4,4,0,0,0,0,0,0
